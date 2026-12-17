@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this research software and its technical report (December 2026)."
+title: "Second Pass Lab: checking cross-agent code review feedback before a writer acts on it"
+type: software
+authors:
+  - family-names: Verma
+    given-names: Vansh
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/vanshverma0401-wq/second-pass-lab"
+abstract: "An exploratory research harness, developed collaboratively with AI assistance, in which Claude Code and Codex review each other's programs, each review claim is checked by execution, and revisions that receive all claims, confirmed claims only, or no feedback are compared on hidden tests."

@@ -1,0 +1,143 @@
+{
+  "blocks": 16,
+  "misses": {
+    "compat/dotenv-first_after_E": 0,
+    "compat/dotenv-first_after_H": 2048,
+    "compat/dotenv-first_after_base": 444,
+    "compat/dotenv-first_before_EM": 0,
+    "compat/dotenv-first_before_M": 444,
+    "compat/dotenv-first_before_base": 1207,
+    "dotenv-first/dotenv-first_after_E": 0,
+    "dotenv-first/dotenv-first_after_H": 444,
+    "dotenv-first/dotenv-first_after_base": 444,
+    "dotenv-first/dotenv-first_before_EM": 0,
+    "dotenv-first/dotenv-first_before_M": 444,
+    "dotenv-first/dotenv-first_before_base": 1207,
+    "dotenv-records/dotenv-records_after_E": 0,
+    "dotenv-records/dotenv-records_after_base": 451,
+    "dotenv-records/dotenv-records_before_L": 451,
+    "dotenv-records/dotenv-records_before_base": 710
+  },
+  "note": "Reference values for repair/quick.py, derived on 16 December 2026 from the private plan and the first 16 blocks of the frozen block chain of the recorded trial (started 2026-12-15T11:04:40+00:00). 'sources' are the program fingerprints locked in that plan. 'choices' are the patches each feedback route selected for each saved review. 'outputs' are SHA-256 digests over the per-block output fingerprints in block order.",
+  "outputs": {
+    "compat/dotenv-first_after_E": "83fa3c6262e182610a92f2cf271889cbc2ec2df6f27f7ab0281244283db8c246",
+    "compat/dotenv-first_after_H": "7413420424df523688f994bf1a760f34eafe7ef264fb831f0ef68a7e1f794fd4",
+    "compat/dotenv-first_after_base": "771c830baa663fb4c0b7860279a810ff25f43721501d37157cf3639e33e8b57b",
+    "compat/dotenv-first_before_EM": "83fa3c6262e182610a92f2cf271889cbc2ec2df6f27f7ab0281244283db8c246",
+    "compat/dotenv-first_before_M": "771c830baa663fb4c0b7860279a810ff25f43721501d37157cf3639e33e8b57b",
+    "compat/dotenv-first_before_base": "39e8b1ca36981ebd3374d2ef8af282317939cff1a100547150d468c1c8a5267e",
+    "dotenv-first/dotenv-first_after_E": "c96bbdec9d4af08f18c115948de8b8c9cccaf36b180585e96b59bb2618dea8a1",
+    "dotenv-first/dotenv-first_after_H": "6f959653c7afbb09ccd7223387ca67d0ed9128eb6a370397d1059a9a7334a296",
+    "dotenv-first/dotenv-first_after_base": "6f959653c7afbb09ccd7223387ca67d0ed9128eb6a370397d1059a9a7334a296",
+    "dotenv-first/dotenv-first_before_EM": "c96bbdec9d4af08f18c115948de8b8c9cccaf36b180585e96b59bb2618dea8a1",
+    "dotenv-first/dotenv-first_before_M": "6f959653c7afbb09ccd7223387ca67d0ed9128eb6a370397d1059a9a7334a296",
+    "dotenv-first/dotenv-first_before_base": "ab27ace5d7c3b95d98f2c4648a62d5d5d4c61dd51d2c2c39da1b28d507fe1a7a",
+    "dotenv-records/dotenv-records_after_E": "3e135be0dc713345a007488f7aaef970e23f57de3823a4e04f37e36afba5ce66",
+    "dotenv-records/dotenv-records_after_base": "4a231752691795758f2d164f31a40c9486bfd432b2971fa2903d83f8141c2696",
+    "dotenv-records/dotenv-records_before_L": "4a231752691795758f2d164f31a40c9486bfd432b2971fa2903d83f8141c2696",
+    "dotenv-records/dotenv-records_before_base": "7b14a4297436f7061fc7d1b3cdaa939b070cd85dfbc7e20903de46b72be19d06"
+  },
+  "plan_sha256": "8736a871b854c6216e71c33dc53e5d4595cfa939ef6acdc235d87a3277e79208",
+  "rows": [
+    {
+      "choices": {
+        "all": "dotenv-first_after_E",
+        "none": "dotenv-first_after_base",
+        "verified": "dotenv-first_after_E"
+      },
+      "job": "public-004",
+      "reviewer": "codex",
+      "side": "after",
+      "task": "dotenv-first"
+    },
+    {
+      "choices": {
+        "all": "dotenv-first_before_M",
+        "none": "dotenv-first_before_base",
+        "verified": "dotenv-first_before_M"
+      },
+      "job": "public-012",
+      "reviewer": "claude",
+      "side": "before",
+      "task": "dotenv-first"
+    },
+    {
+      "choices": {
+        "all": "dotenv-first_before_EM",
+        "none": "dotenv-first_before_base",
+        "verified": "dotenv-first_before_EM"
+      },
+      "job": "public-014",
+      "reviewer": "codex",
+      "side": "before",
+      "task": "dotenv-first"
+    },
+    {
+      "choices": {
+        "all": "dotenv-first_after_H",
+        "none": "dotenv-first_after_base",
+        "verified": "dotenv-first_after_base"
+      },
+      "job": "public-015",
+      "reviewer": "claude",
+      "side": "after",
+      "task": "dotenv-first"
+    },
+    {
+      "choices": {
+        "all": "dotenv-records_before_L",
+        "none": "dotenv-records_before_base",
+        "verified": "dotenv-records_before_L"
+      },
+      "job": "public-033",
+      "reviewer": "codex",
+      "side": "before",
+      "task": "dotenv-records"
+    },
+    {
+      "choices": {
+        "all": "dotenv-records_before_L",
+        "none": "dotenv-records_before_base",
+        "verified": "dotenv-records_before_L"
+      },
+      "job": "public-034",
+      "reviewer": "claude",
+      "side": "before",
+      "task": "dotenv-records"
+    },
+    {
+      "choices": {
+        "all": "dotenv-records_after_E",
+        "none": "dotenv-records_after_base",
+        "verified": "dotenv-records_after_E"
+      },
+      "job": "public-035",
+      "reviewer": "claude",
+      "side": "after",
+      "task": "dotenv-records"
+    },
+    {
+      "choices": {
+        "all": "dotenv-records_after_E",
+        "none": "dotenv-records_after_base",
+        "verified": "dotenv-records_after_E"
+      },
+      "job": "public-046",
+      "reviewer": "codex",
+      "side": "after",
+      "task": "dotenv-records"
+    }
+  ],
+  "sources": {
+    "dotenv-first_after_E": "fda06ef3105dc16fa2bcad85308c687d5a0bc8c00efecbf5dc2616fd144f4d5d",
+    "dotenv-first_after_H": "99c21654968df84e7b121d3ffe308a629aeb6f6fc3b5088fb5c6070e840ccd48",
+    "dotenv-first_after_base": "c2960426efb2c909f1486eeebc30086691ce3dfa6f3070f8d485c94f926dab18",
+    "dotenv-first_before_EM": "d16f4c0bccd25516932b68d4deba1cc9ddccc6e9e4a5a9058baa0bece2290f07",
+    "dotenv-first_before_M": "1aa3fc072dd85f93ec2f8d52043a22f7f2a1f4fbc553a88761c330401e159aa4",
+    "dotenv-first_before_base": "fa7af73170afe49e5d1524665132f112f7ff9eda7ddfbc633a2d13d282517344",
+    "dotenv-records_after_E": "3f184081a1368cf56cff62055626f90876ce343fb2321fbeb20d88eb43d4b289",
+    "dotenv-records_after_base": "0c69bd21b79b90c4ad1f38056864419ba524fb50cdf05cd8c76a50a53cdb1768",
+    "dotenv-records_before_L": "b62c3320d0895843c0259877f86244990dd7f40fc822f2004df58f9cef964691",
+    "dotenv-records_before_base": "de0479dca4ce5a2d34174b5e8be6a4f873c10f5035cdf613f8be84835d4d33b7"
+  }
+}

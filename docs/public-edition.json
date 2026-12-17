@@ -1,0 +1,229 @@
+{
+  "changed_files": 38,
+  "configurations": {
+    "interpreter": "3.12.16 (main, Nov 24 2026, 16:50:40) [Clang 23.1.3 ]",
+    "sealed_names_sha256": "72b0dddaca434cef3c97e990852280baddb722230ef0b0f77157f24a3e7d66a4",
+    "stages": {
+      "blind": {
+        "frozen_sha256": "b80a1ee7020a858dd346ccca1712d5836b5caf4b6ad4c1be638576da7bc04fb2",
+        "public_sha256": "5d873adfc332289582f46002257165083056d20e5f507fb6ae6fa00fb46b55ba",
+        "rebuilt_from_public_files": true,
+        "recorded_in": "docs/blind/v07-wave1.json (configuration_sha256)"
+      },
+      "hard": {
+        "frozen_sha256": "8ae9ac0583d9b64ebdd903f90f1e3e7eb9e7d8f2f8186a5b99745d46d9ccf552",
+        "public_sha256": "6383f541f10d50ba2ccbc13e37003e8efec7695e8b6937a334e1a81e46042fc6",
+        "rebuilt_from_public_files": true,
+        "recorded_in": "docs/hard/v06-analysis.json (snapshot_sha256)"
+      },
+      "natural": {
+        "frozen_sha256": "e68f1895daa1478f35908fb11918c9b0a465e923c4ee875fc89102df386ff065",
+        "needs": "The private list of the original names of the 16 withheld tasks: python3 -B -m public_edition --sealed-names FILE",
+        "public_sha256": "9d8714c45e526fb6b4561b94c246c185d51774bde2514c6959b7614b0a6eca71",
+        "rebuilt_from_public_files": false,
+        "recorded_in": "docs/natural/wave1.json (configuration_sha256)"
+      },
+      "pilot": {
+        "frozen_sha256": "76f1a55373bf492d5db25e073d2ec25b2cf43cb1f2260e3025eed00513852c65",
+        "public_sha256": "bcaf6cc373e458426a528a36493ea275f4d7c6d4cb62a4777cb244fca528759c",
+        "rebuilt_from_public_files": true,
+        "recorded_in": "docs/evidence/v05-analysis.json (snapshot_sha256)"
+      }
+    }
+  },
+  "files": {
+    "blind/calendarflow.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "73e0275c8dbacfa1eab13fbe2301a43e618d1445ae1487486c488d87fa57d3bb",
+      "public_sha256": "0279ad0ae40610dd611bc740afef776f9b4cf5ca4534084a742fc27201eda6aa"
+    },
+    "blind/fixtures.py": {
+      "change": "Reads the fingerprints of the withheld second-wave pairs.",
+      "frozen_sha256": "dc6e47a33b7926d12985aa5851f04870326ddc5a528e8b3519344968637cfb14",
+      "public_sha256": "d125cf6537c5f228fd14554eee8baf26c0c46b01e0ad510fb2e5f680ee094340"
+    },
+    "blind/matching.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "9220650f061ada960ba9646cbc9862676655bd3fb8941fa72259431cd11aa2ee",
+      "public_sha256": "b7e139944475cac1e5a548e656126c8e9518a17b7ba02f050aec2bfc028c006c"
+    },
+    "blind/parcel.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "676110176ca84ccdda78bafd04b54601d166e63c86fd8d8be5586a7586633bbe",
+      "public_sha256": "d1465cd0d6ff0cef746f6f6a8866675d577eebd5cfb5190ac63b82e4a78316d5"
+    },
+    "blind/transit.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "9a195b482e29332b10113069ab5d1c2f071e238f14281443caba9eff45ee5570",
+      "public_sha256": "bddf86358b2affeb68b0277c0ea358d3396e1f9c16b4679c3ec3a4761ad14e8c"
+    },
+    "docs/HANDOFF.md": {
+      "change": "Account, plan and usage-meter details removed from the text.",
+      "frozen_sha256": "e7f396aea6b37aedad99e0117a98eda1d86728ead1e53dcf7f2ccc27b2f49b3f",
+      "public_sha256": "93dc0cefe84d82c126b476d71f1102ceb37f311dbb74d524ef5a10494900d492"
+    },
+    "docs/PILOT-RESULTS.md": {
+      "change": "Account, plan and usage-meter details removed from the text.",
+      "frozen_sha256": "09f94043afac08489be2948fa957696fc6d5d6179e97409f5798d03f69361191",
+      "public_sha256": "82ab29cf12718b920b7d761d96b8b337557d27f0be77fe0b94704b69ce3a1837"
+    },
+    "docs/blind/RESULTS.md": {
+      "change": "Account, plan and usage-meter details removed from the text.",
+      "frozen_sha256": "38fc9bc84f99c6ad63dd151e483e1499e2b90e469d3bae4643dc29219ab6639e",
+      "public_sha256": "f57d8780d7ae3f6f86866010d30b9ab411740c2bc32e51373de2e6e4e971e44d"
+    },
+    "docs/blind/admission.json": {
+      "change": "Failing-input records and per-suite failure counts of the withheld second-wave faults removed; qualification status kept.",
+      "frozen_sha256": "8941d23b774f6e1f17b7333c84cc7f9c98a8a7605d54011cd531f60a0bc400da",
+      "public_sha256": "f37cc9b723da34668d1c3cc94149794cbded4389c5c8833d460ae82665e737c8"
+    },
+    "docs/blind/protocol.md": {
+      "change": "Account, plan and usage-meter details removed from the text.",
+      "frozen_sha256": "2959099de99b51a3e605f5caa53ccf4c8249db503a717a25bcc85c5dddfe9a4b",
+      "public_sha256": "85a976805c279a1740eb611910d6b104e777ef6f8bf09011d8ae685c99b133e5"
+    },
+    "docs/blind/v07-wave1.json": {
+      "change": "Usage-meter readings replaced by a pass or fail value.",
+      "frozen_sha256": "912e8ee9c4985c0de6713c0d0a2350932e536157d55adc1d5509f6fecc4f1660",
+      "public_sha256": "c6d52477131bfa3faf05a76cd451a6e57850f5d95b72af71080ae33bfa887524"
+    },
+    "docs/crosscheck/RESULTS.md": {
+      "change": "Account, plan and usage-meter details removed from the text.",
+      "frozen_sha256": "2760b92a834e5eb35558088d4ec9bb425963d1e0162c8ec0947315f56281b0b0",
+      "public_sha256": "d39f7423a2c955ec0275560c58c4179792ff72077bbbad133c403e4d30db3ed5"
+    },
+    "docs/evidence/v04-supervised.json": {
+      "change": "Usage-meter readings replaced by a pass or fail value.",
+      "frozen_sha256": "c178eee70b71b545663a2f84f961235993a1341dbc1896182e7f63ddb6175fed",
+      "public_sha256": "567cd2ec18ccc0cbbf8fffc354179dce44fc77c88753122ee8f7a38087f737c8"
+    },
+    "docs/evidence/v05-analysis.json": {
+      "change": "Usage-meter readings replaced by a pass or fail value.",
+      "frozen_sha256": "4e3649a4a07d7f9dab65a9d712d85d6ff39cb951d82923a95feb93c74461739b",
+      "public_sha256": "587a0d83175d4431804c8cb296e5681dcfdda65d1fdeb3ab968b40fe9f959625"
+    },
+    "docs/evidence/v05-ledger.json": {
+      "change": "Usage-meter readings replaced by a pass or fail value.",
+      "frozen_sha256": "551044aa70ed9b4265dc8a33754112075e98f2426b90b566049a9c3c22d48fa5",
+      "public_sha256": "d720ca99570ab01c5a728d283b9198d2022967fa3fabb8979d421abedc6d8ef8"
+    },
+    "docs/hard/RESULTS.md": {
+      "change": "Account, plan and usage-meter details removed from the text.",
+      "frozen_sha256": "df13ffb584ee8963a5c33e11793d6255575e24d15ded3a6d0cedc485ebc1c2dc",
+      "public_sha256": "a6d31d8b66d0494dec301b62a4ea5141d0f3b5b6c7ae72140a703494f6f5b479"
+    },
+    "docs/hard/protocol.md": {
+      "change": "Account, plan and usage-meter details removed from the text.",
+      "frozen_sha256": "5775b271b2ff1bc52deedb2d140de483efd4bfac9f66f3d59b4916859e8bd32b",
+      "public_sha256": "761ba005d46a9de22250691ba162e933a697e7cbd3223cafab6101926532b123"
+    },
+    "docs/hard/v06-analysis.json": {
+      "change": "Usage-meter readings replaced by a pass or fail value.",
+      "frozen_sha256": "94aa161e82cff94544abc3f4cfc11993047381f35d7562bc9729a130a30fe079",
+      "public_sha256": "23c23a955dc48a3aca61c725cd384dd169a8ce3a377ffdd73b6cdcf4c2e286f6"
+    },
+    "docs/hard/v06-ledger.json": {
+      "change": "Usage-meter readings replaced by a pass or fail value.",
+      "frozen_sha256": "f591454a49ffb24cf3f2fcfe07e854d5f937009bbc0c19feb969801b01bd80b0",
+      "public_sha256": "e629d65408c5ea3801af0d5ed4e4a25ff13c3d76431dca569ed6cd15be5a0559"
+    },
+    "docs/natural/RESULTS.md": {
+      "change": "Account, plan and usage-meter details removed from the text.",
+      "frozen_sha256": "88b2604ab45fec3ade4ae6a6570fdfcc37ecfb11586a788b26921207170ea00e",
+      "public_sha256": "9a41961d3ae557a9fda2a050f4ed5c1f81e1fad9496083fd190129d4b77b400b"
+    },
+    "docs/natural/admission.json": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "6341a6ffa625f9017284a4afe5b8283bd549b4758da25c9e9b13921becace881",
+      "public_sha256": "a6bbe8651b93591464ef684c8294c12ce31211e0de03a3527e42f64617300600"
+    },
+    "docs/natural/protocol.md": {
+      "change": "Account, plan and usage-meter details removed from the text.",
+      "frozen_sha256": "a4199aef3bd446b865cfd055bdff1045d42256e49461cdfba14bf92771c50765",
+      "public_sha256": "939340ff5632a399c717ac05742881b41c151a81a98cd240015d00833da69423"
+    },
+    "docs/natural/schedule.json": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "d6e0d09a5b50168227a68c33f7d9e45f365e11d2df09190ce5e8ff23a8acb6fb",
+      "public_sha256": "793013778eb7df655c2d890bb0e9adac742b7904010cac7cdf1034bd3f5eecae"
+    },
+    "docs/natural/wave1.json": {
+      "change": "Usage-meter readings replaced by a pass or fail value.",
+      "frozen_sha256": "b1ccc6109afe4066b676c499737b588aeb821993d0e51ae38757e6362f9b76ec",
+      "public_sha256": "949b4e7a86dc3c8c6d41b8aa9d95eea54b16d788488f826865e52ef5c41f3408"
+    },
+    "natural/boltons.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "c1279ab02befe9fad3f58300783ac8863ac8caaf82ff895497b985018e56ac09",
+      "public_sha256": "a563363b5a32c404ca45afb755bd0a59ec1dd40e77fcf0fbd6dd036acce2f140"
+    },
+    "natural/dotenv.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "bb4eae5f1d0fdc07ac954a1b1afa04aa029c80667a7bb59476e42e0a3a90114a",
+      "public_sha256": "5b0345037d05baebaace0cd4b1ddb2cdacee4a80e40a071ecbd87cf4649bfee1"
+    },
+    "natural/humanize.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "e302913e9c9203eafe94b7e9825a2655aea238a4d3a01e2d7d4d8f7bcb266699",
+      "public_sha256": "a11d50cbd78eddaa476606cb5e0301998539569b6bca119ac27e06253ae3a595"
+    },
+    "natural/iters.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "3899a7fe95b264c174b9384da8a4ea6ec5ff7192731c9168fc414dcb89ae750e",
+      "public_sha256": "30ced45e2ad58afdb205844e09cb043c22a4860620113e345ddcc4eb65df559e"
+    },
+    "natural/packaging.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "07672c53df64bc7e1b90886f1700aa8abfb584e6ebfc1e83fbc3a931021ffdff",
+      "public_sha256": "1526438b6d8f36148f76d5ecf539b95b6d886d6a537efb2cbe50d9b2920b9f42"
+    },
+    "natural/semver.py": {
+      "change": "Unused second-wave task pairs withheld; fingerprints kept.",
+      "frozen_sha256": "76aa4a74fe8c10a2cf498ab92e5963b054604e0fed8cd60ae438e8a4694d3dd2",
+      "public_sha256": "9ee33c6ec052d9457ad1d1c49bc8b9dbd7d75be2bf70cee76663fb04b9b9da10"
+    },
+    "pilot_provider.py": {
+      "change": "The required subscription plan is read from a local setting instead of being named in the code.",
+      "frozen_sha256": "4921b38855d185702542b87aea48d3709d363d2fb91accf680007ff41b94730d",
+      "public_sha256": "b6deaf7b6578f1245baf0e80dcbd7f8a8a39c65bbd957bfbb16e5620f013fd87"
+    },
+    "tests/test_blind.py": {
+      "change": "Test updated for the public edition.",
+      "frozen_sha256": "5632747eabf4a2a11c2bd1bb17fd2b8ca9c9e298c4613a9ee4e38a20068d7ba3",
+      "public_sha256": "868f01d41f4d96092dfa6d6b5feb3acf432ea235e8eff9bf46c8ff1cdb7e8791"
+    },
+    "tests/test_hard_evidence.py": {
+      "change": "Test updated for the public edition.",
+      "frozen_sha256": "9c13dae0ffcedd7c272e41f0a54b5698d520db1b4ae7aefa0110107e28c72f99",
+      "public_sha256": "7f3e8b016f391cc03a0436922337f43232027dad7a8d3b5bb7e74c292d3a588b"
+    },
+    "tests/test_natural.py": {
+      "change": "Test updated for the public edition.",
+      "frozen_sha256": "e905ab274afd40a5ae20103008c202cd93adaa6663bbfd90ef8b2b84a0fa0bb7",
+      "public_sha256": "2cfb242e87d6942621e5dcdb1dc2722ff9ff44b40cd4ea4831a61fd49869ce4a"
+    },
+    "tests/test_pilot_evidence.py": {
+      "change": "Test updated for the public edition.",
+      "frozen_sha256": "a098c973bf89c0e5d9e08adecebdddea0d9ecfd0f418c674ce2f2c4301946095",
+      "public_sha256": "aaefb25b21a3ba187d945af530cc88766bba66b3b294438ebe945ab658f216ef"
+    },
+    "tests/test_pilot_provider.py": {
+      "change": "Test updated for the public edition.",
+      "frozen_sha256": "27742f3df1e9d68e67bfd3ec9f6c2098fc64c8150df3b8e1b027c4ec65cfdd26",
+      "public_sha256": "463e72a2a859f738858335ff22c5f11137c87bb9e7900497d3d8df698c062eff"
+    },
+    "tests/test_verify_handoff.py": {
+      "change": "Test updated for the public edition.",
+      "frozen_sha256": "b9f3cb8177788383d2fb9bb9294753b4bdfafd2039f2c6031e750d6ca25c6fdb",
+      "public_sha256": "e7e9f566b636c787386ec20756bf4171bfc0498c4823214b25b9c855a20f2433"
+    },
+    "verify_handoff.py": {
+      "change": "Accepts the public ledger form, where usage readings are withheld.",
+      "frozen_sha256": "1866735c419967f89263ab5ccf08f0d8114e79b27ee50b484be9bdea98a06833",
+      "public_sha256": "82cfcb09335e9468c202293adf447b9a8a4807db510edb97bce005edf31424a2"
+    }
+  },
+  "frozen_files": 210,
+  "note": "Files of the frozen study that differ in this public edition. 'frozen_sha256' is the SHA-256 of the private original, 'public_sha256' of the file published here. 'originals_sha256' is the SHA-256 of the lines '<frozen_sha256>  <path>' in path order, a single fingerprint of the private originals. 'configurations' lists both fingerprints of each stage configuration: 'frozen_sha256' as recorded in the evidence, 'public_sha256' with every frozen file hash replaced by the public one. Check with: python3 -B -m public_edition. See docs/PUBLIC-EDITION.md.",
+  "originals_sha256": "e20b96d34545b6a26eced56cd415c7ce59745182c3863d30a00da60f52869ae4"
+}

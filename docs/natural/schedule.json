@@ -1,0 +1,901 @@
+{
+  "jobs": [
+    {
+      "job_id": "public-001",
+      "key": "boltons-progression",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-002",
+      "key": "iters-residue-groups",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-003",
+      "key": "boltons-progression",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-004",
+      "key": "dotenv-first",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-005",
+      "key": "humanize-metric-display",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-006",
+      "key": "iters-residue-groups",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-007",
+      "key": "humanize-metric-display",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-008",
+      "key": "iters-residue-groups",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-009",
+      "key": "boltons-progression",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-010",
+      "key": "humanize-metric-display",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-011",
+      "key": "humanize-metric-display",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-012",
+      "key": "dotenv-first",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-013",
+      "key": "iters-residue-groups",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-014",
+      "key": "dotenv-first",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-015",
+      "key": "dotenv-first",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-016",
+      "key": "boltons-progression",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-017",
+      "key": "iters-stream-commands",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-018",
+      "key": "semver-version-precedence",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-019",
+      "key": "semver-version-precedence",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-020",
+      "key": "packaging-select",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-021",
+      "key": "semver-version-precedence",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-022",
+      "key": "iters-progression-slice",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-023",
+      "key": "iters-stream-commands",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-024",
+      "key": "iters-progression-slice",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-025",
+      "key": "iters-stream-commands",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-026",
+      "key": "packaging-select",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-027",
+      "key": "semver-version-precedence",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-028",
+      "key": "iters-progression-slice",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-029",
+      "key": "iters-progression-slice",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-030",
+      "key": "packaging-select",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-031",
+      "key": "iters-stream-commands",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-032",
+      "key": "packaging-select",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-033",
+      "key": "dotenv-records",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-034",
+      "key": "dotenv-records",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-035",
+      "key": "dotenv-records",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-036",
+      "key": "packaging-prefix",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-037",
+      "key": "semver-release-selection",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-038",
+      "key": "boltons-ordered-window",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-039",
+      "key": "semver-release-selection",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-040",
+      "key": "boltons-ordered-window",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-041",
+      "key": "semver-release-selection",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-042",
+      "key": "boltons-ordered-window",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-043",
+      "key": "packaging-prefix",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-044",
+      "key": "boltons-ordered-window",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-045",
+      "key": "packaging-prefix",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-046",
+      "key": "dotenv-records",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-047",
+      "key": "semver-release-selection",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-048",
+      "key": "packaging-prefix",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-049",
+      "key": "boltons-ordered-merge",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-050",
+      "key": "humanize-mixed-fraction",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-051",
+      "key": "humanize-mixed-fraction",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-052",
+      "key": "boltons-snapshot-match",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-053",
+      "key": "humanize-mixed-fraction",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-054",
+      "key": "boltons-ordered-merge",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-055",
+      "key": "iters-selection-rank",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-056",
+      "key": "iters-selection-rank",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-057",
+      "key": "boltons-snapshot-match",
+      "label": "after",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-058",
+      "key": "iters-selection-rank",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-059",
+      "key": "iters-selection-rank",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-060",
+      "key": "boltons-snapshot-match",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-061",
+      "key": "boltons-ordered-merge",
+      "label": "after",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-062",
+      "key": "boltons-ordered-merge",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-063",
+      "key": "boltons-snapshot-match",
+      "label": "before",
+      "stack": "codex",
+      "wave": 1
+    },
+    {
+      "job_id": "public-064",
+      "key": "humanize-mixed-fraction",
+      "label": "before",
+      "stack": "claude",
+      "wave": 1
+    },
+    {
+      "job_id": "public-065",
+      "key": "iters-sealed-1",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-066",
+      "key": "iters-sealed-3",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-067",
+      "key": "packaging-sealed-1",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-068",
+      "key": "packaging-sealed-1",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-069",
+      "key": "semver-sealed-2",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-070",
+      "key": "iters-sealed-3",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-071",
+      "key": "iters-sealed-1",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-072",
+      "key": "iters-sealed-1",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-073",
+      "key": "iters-sealed-3",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-074",
+      "key": "semver-sealed-2",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-075",
+      "key": "packaging-sealed-1",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-076",
+      "key": "semver-sealed-2",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-077",
+      "key": "packaging-sealed-1",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-078",
+      "key": "semver-sealed-2",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-079",
+      "key": "iters-sealed-3",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-080",
+      "key": "iters-sealed-1",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-081",
+      "key": "iters-sealed-4",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-082",
+      "key": "humanize-sealed-1",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-083",
+      "key": "iters-sealed-4",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-084",
+      "key": "humanize-sealed-1",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-085",
+      "key": "humanize-sealed-1",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-086",
+      "key": "humanize-sealed-1",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-087",
+      "key": "humanize-sealed-2",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-088",
+      "key": "iters-sealed-4",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-089",
+      "key": "humanize-sealed-2",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-090",
+      "key": "humanize-sealed-2",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-091",
+      "key": "humanize-sealed-2",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-092",
+      "key": "boltons-sealed-2",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-093",
+      "key": "boltons-sealed-2",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-094",
+      "key": "boltons-sealed-2",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-095",
+      "key": "boltons-sealed-2",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-096",
+      "key": "iters-sealed-4",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-097",
+      "key": "iters-sealed-2",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-098",
+      "key": "dotenv-sealed-1",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-099",
+      "key": "boltons-sealed-3",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-100",
+      "key": "boltons-sealed-4",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-101",
+      "key": "boltons-sealed-4",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-102",
+      "key": "boltons-sealed-4",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-103",
+      "key": "iters-sealed-2",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-104",
+      "key": "dotenv-sealed-1",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-105",
+      "key": "iters-sealed-2",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-106",
+      "key": "boltons-sealed-3",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-107",
+      "key": "boltons-sealed-3",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-108",
+      "key": "dotenv-sealed-1",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-109",
+      "key": "iters-sealed-2",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-110",
+      "key": "boltons-sealed-3",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-111",
+      "key": "boltons-sealed-4",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-112",
+      "key": "dotenv-sealed-1",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-113",
+      "key": "boltons-sealed-1",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-114",
+      "key": "boltons-sealed-1",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-115",
+      "key": "dotenv-sealed-2",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-116",
+      "key": "dotenv-sealed-2",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-117",
+      "key": "packaging-sealed-2",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-118",
+      "key": "boltons-sealed-1",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-119",
+      "key": "semver-sealed-1",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-120",
+      "key": "dotenv-sealed-2",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-121",
+      "key": "packaging-sealed-2",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-122",
+      "key": "dotenv-sealed-2",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-123",
+      "key": "semver-sealed-1",
+      "label": "before",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-124",
+      "key": "packaging-sealed-2",
+      "label": "before",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-125",
+      "key": "semver-sealed-1",
+      "label": "after",
+      "stack": "claude",
+      "wave": 2
+    },
+    {
+      "job_id": "public-126",
+      "key": "packaging-sealed-2",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-127",
+      "key": "semver-sealed-1",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    },
+    {
+      "job_id": "public-128",
+      "key": "boltons-sealed-1",
+      "label": "after",
+      "stack": "codex",
+      "wave": 2
+    }
+  ],
+  "seed": 15122026
+}

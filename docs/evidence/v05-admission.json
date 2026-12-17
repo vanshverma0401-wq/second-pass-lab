@@ -1,0 +1,70 @@
+{
+  "code_sha256": "a02dc5fe55020ef64661d49ad54f0fb40d9326db13dcf8985bdf797f53e4c1df",
+  "fuel": 60000000000,
+  "guest": "656b769a310998d3b04093abf8e12c4356823388c58626aa80b2b5bdb0851288",
+  "memory_bytes": 134217728,
+  "probes": {
+    "fuel": true,
+    "memory": true,
+    "network": true,
+    "no_environment": true,
+    "no_new_file": true,
+    "no_runtime_write": true,
+    "no_shell": true,
+    "no_task_write": true,
+    "output": true,
+    "private_read": true,
+    "read_own": true,
+    "sibling_read": true,
+    "wall": true
+  },
+  "tasks": {
+    "pilot-001": {
+      "curated_differences": {
+        "base": 2,
+        "earliest_revision": 4,
+        "early_deletion": 1,
+        "inclusive_end": 4
+      },
+      "inputs": 12295,
+      "reference_differences": 0,
+      "visible": 3
+    },
+    "pilot-002": {
+      "curated_differences": {
+        "base": 2,
+        "duplicate_dependency": 1,
+        "later_wave_order": 1,
+        "omit_blocked": 2,
+        "same_wave": 5
+      },
+      "inputs": 11723,
+      "reference_differences": 0,
+      "visible": 3
+    },
+    "pilot-003": {
+      "curated_differences": {
+        "base": 3,
+        "latest_expiry": 2,
+        "missing_rollback": 3,
+        "requests_first": 2
+      },
+      "inputs": 12266,
+      "reference_differences": 0,
+      "visible": 3
+    },
+    "pilot-004": {
+      "curated_differences": {
+        "base": 4,
+        "ignore_workout": 2,
+        "reverse_conversion": 2,
+        "round_per_set": 3
+      },
+      "inputs": 11887,
+      "reference_differences": 0,
+      "visible": 3
+    }
+  },
+  "wall_seconds": 20,
+  "wasmtime": "51.0.0"
+}

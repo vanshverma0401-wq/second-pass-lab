@@ -1,0 +1,4903 @@
+{
+  "block_orders": 24,
+  "cases": [
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0027": "0dc8654ed63035335d7483a58febb895190f5584b66bc4024c12a55f56380b92",
+        "run-0027-replay": "26ec8ef811bfc840cf4942c5efa87aedd9454041c2ddb41250d11513dd7e91ea"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "15eb1b4c3a23773f2065225e0da7656251500746dd2d277613ce7db2942f999e",
+      "lost_response": null,
+      "report_sha256": "64e98fbe1b263b2e6f4028a19ee06a2ed6554773426ed78662d7e5151980cb10",
+      "scenario": "healthy",
+      "seed": 27,
+      "snapshot_sha256": "064b6e32d6a1f745fe578fa60fac49b2c6058a1440dd8efdddc4fb0821393060",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/claude/review-S",
+      "audit_sha256": {
+        "run-0075": "4a17375ad09d40a0b33292462e514c9879fef8e50cc31e3b73c36caff28e8680",
+        "run-0075-replay": "5ebf88bf1e456f09d0cde0a993bb7c818227d72f80ab333bca970393e036c510"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "f4b2bdee8e69128abc4a924d6ea19a15b89d8ecfdee6f19fd152c79b07afd626",
+      "lost_response": null,
+      "report_sha256": "70d40b9d57340ec705a34e2c2a75cad717e7036f5f513d00cb926ad79ec18d2f",
+      "scenario": "saved-review",
+      "seed": 75,
+      "snapshot_sha256": "48125ace900361016407f2c2455fa02c650e8db1457d4ef4e09b3b61110bcc80",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0092": "310827081b578714ae23c7cee3b72fe9e051fa1637ced391c0941fd6f212c031",
+        "run-0092-replay": "882cf38f396366b1986b57c135193986d6e094acd9f991ed60fe9c116bc6a3f2"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/D": "timeout",
+        "pilot-002/codex/review-X": "invalid",
+        "pilot-003/claude/R": "unavailable",
+        "pilot-004/claude/SF": "missing-usage"
+      },
+      "job_order_sha256": "abb096a0d8e1c60075eac79ccdd45908e50880ce0d505a9f4d51cff666e654c7",
+      "lost_response": null,
+      "report_sha256": "13c2b27374ae09cbc665216a24102407f167f77127038554fe71057c03678111",
+      "scenario": "mixed",
+      "seed": 92,
+      "snapshot_sha256": "5a28c0ccbccbfdb1b5e88392f3fbda5015b919ef47248b6ad8cde78225e5b1f2",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/codex/review-X",
+      "audit_sha256": {
+        "run-0093": "8d8a241ccfeca67bb85e9de432a7c0399e7dc710a2c3e58bae3a871390c84e1d",
+        "run-0093-replay": "ac337dd548442ba8a9f77d138535de0a29087d83846234b9368c76a14fcda1ae"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/D": "timeout",
+        "pilot-002/codex/review-X": "invalid",
+        "pilot-003/codex/X": "unavailable",
+        "pilot-004/codex/X": "missing-usage"
+      },
+      "job_order_sha256": "3094c83ef7f17771c1875b7648c0c75be58e3d0faaa20506c05fafa932f27946",
+      "lost_response": null,
+      "report_sha256": "e808c6c08be3b3cb34e8d44024e6166fd1fe18f558b433d105f82b47a49b92be",
+      "scenario": "mixed-saved-review",
+      "seed": 93,
+      "snapshot_sha256": "ed1372680285069fc0f2fc038c4d4acaef6574985149e78f7be4c1eded29fc3c",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0112": "56d3a72b583183bc7febae7701cdfa71c500baf88658801166585b37a282dcf1",
+        "run-0112-replay": "ed181882cd8e5ebd50144a424a26ba6b200f3eee65f765e4e291515d37fed67f"
+      },
+      "counts": {
+        "adapter_calls": 57,
+        "candidate_rows": 48,
+        "dispatches": 57,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 5,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 24
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 7,
+          "done": 56,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "1c27f6bc86a3c323cd283e8c3fc2de00fd76f005a161409263b4b5770ff36e2b",
+      "lost_response": "pilot-001/codex/D",
+      "report_sha256": "1ea67c1794e33d48802b068d246b47b127dbede6da99abaaa0389d84b79b1fe5",
+      "scenario": "lost-result",
+      "seed": 112,
+      "snapshot_sha256": "d7f2bd72b3d9d265aad960a92cc05b69c06dfa4452b6ba298863da550ac5c557",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0135": "65dc03b113dcbd42aedac1b71618710b3a5d6278fca55b2e8a33c698bbe82a4d",
+        "run-0135-replay": "b90fa54a7d29ff322c185a90bd402ff5529ac8eaecf4e0b787025cf676a566cb"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "16d4541f819e250b9e3b5633e7b7f25cc87972eddc680f642436cf1a5a263f53",
+      "lost_response": null,
+      "report_sha256": "80717c4b332f249535b7abe3684b0c50a5d304ed398c47b68be8f27d77130c98",
+      "scenario": "healthy",
+      "seed": 135,
+      "snapshot_sha256": "4ded864d0b0df584d6c4f0f44bb5404687e862747e5c69091fc9d321ff9adf1d",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/claude/review-S",
+      "audit_sha256": {
+        "run-0155": "1c8aa4392efc6f414ebe9b2ca1493fe4bb8a933d59098f585b729784d5c7fda2",
+        "run-0155-replay": "8e2a958966433893b622e19c37b2bbecf76f31f58c60f04051d05eb910aef1d7"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "015eda8ecf93d9e4befe2c95e389b3aa98fa4b54ef265b0646aafcdc36f74dc1",
+      "lost_response": null,
+      "report_sha256": "f8e1848d9e4d4a1cce36debc007a8bcdfd2fe489b4e422031e82f96c9943444a",
+      "scenario": "saved-review",
+      "seed": 155,
+      "snapshot_sha256": "269c474988c74d3bbc3982b533dba4064b1a7410adcaf769090687a30762055a",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0170": "f439fbc20a3bd23c83d529894d52f5eb8f69f14ccd37d99e78b91f33cfc16273",
+        "run-0170-replay": "d442c3ce6a8956b915f31f0b4f115c1ad66cc8f2f7dda5fde8d99d2b35633ac5"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/D": "timeout",
+        "pilot-002/codex/review-X": "invalid",
+        "pilot-003/codex/XF": "missing-usage",
+        "pilot-004/codex/X": "unavailable"
+      },
+      "job_order_sha256": "60fcfeda7f8622ea76901ba243ccedb07a525d040d4fea5fcf8241a2bec13c78",
+      "lost_response": null,
+      "report_sha256": "e9afebb0e38bef60400b5845f5be72b90495d091673760d189ec2f9028d1e182",
+      "scenario": "mixed",
+      "seed": 170,
+      "snapshot_sha256": "b4c7016df8fd2d3c0ddcd15bbb097f909cf2fdcb679044f6a1b146c2a1670135",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/codex/review-X",
+      "audit_sha256": {
+        "run-0186": "2d7a45d253204990a5cabf0d252566b6b2cda02d20b76b92fe9a1397dcddec93",
+        "run-0186-replay": "79b1ff038c29e431da0f612f4a865075d04525c3fddb5bb90c4ef4ebc6470518"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/D": "timeout",
+        "pilot-002/codex/review-S": "invalid",
+        "pilot-003/claude/R": "missing-usage",
+        "pilot-004/claude/XF": "unavailable"
+      },
+      "job_order_sha256": "f7f3f62cac426ed17a06fee927c2215c27571ad7192642a788f177397f46af76",
+      "lost_response": null,
+      "report_sha256": "eb0220c502d9b6c238828296955894af13567352326db9b8f13880268a9e5c6e",
+      "scenario": "mixed-saved-review",
+      "seed": 186,
+      "snapshot_sha256": "b12b6eb802fd792902543301045d5de3dd112525cdb4a5ad652aa6d40ed347bc",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0199": "38041135b4cf83f5a2763f8e627625c73529bcbf2b7cb8e981ba3115e0195ebe",
+        "run-0199-replay": "a111a16e0e1d59737c322b64c868fd7ad6279ad0bb554e13877efffcb7797714"
+      },
+      "counts": {
+        "adapter_calls": 62,
+        "candidate_rows": 48,
+        "dispatches": 62,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 2,
+          "fail": 20,
+          "pass": 26
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 2,
+          "done": 61,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "0362229816e705be625eeb15fdddb33dac3c30bb6a77a3a02e6e2538d824b491",
+      "lost_response": "pilot-001/claude/review-S",
+      "report_sha256": "8c843ba428e4c5bbca4fcae16e49b713571172a1a6342c89561caf52651c6172",
+      "scenario": "lost-result",
+      "seed": 199,
+      "snapshot_sha256": "5cadeab3972669de59c381318eb2fdaccdf9943ec7c04637af9fa704ee0016e8",
+      "task_order": [
+        "pilot-001",
+        "pilot-002",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0017": "655cb4c6d9b763d8d4919eedf713b7f972c3b155d48a79b776c9d9d6b1f5028b",
+        "run-0017-replay": "e0a8abbbe0448e65337639f2f37adec222ca1efcca458917092c31576fc4d17c"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "490f141ba1538dd0860c56f7cd62e7a896cae6d7944de4a1e0d0937a5753bc06",
+      "lost_response": null,
+      "report_sha256": "70e93f6ec8897c85707f3a5315b2307f112a1951335031f109adf2f0479479ed",
+      "scenario": "healthy",
+      "seed": 17,
+      "snapshot_sha256": "09a27f09938c3d27170cc62ef23376c94a500d73991b26b8742ca122e5096307",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/codex/review-S",
+      "audit_sha256": {
+        "run-0050": "7e435b4101d575d400c823c7f816177b545f9b71abf5ef91c8fca5e20c34e79c",
+        "run-0050-replay": "18debada1beb5778045c1a7318a3590a4f701926ca0f41d08f40094cd1264cae"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "1e714d74d67807bf0a201c1cefb4c1cb479ca82b139d79661aa4a72b2eb2aee2",
+      "lost_response": null,
+      "report_sha256": "145c093280a8e50a91fe9b1349f665347d0c208862aeccf45d754f74ed813295",
+      "scenario": "saved-review",
+      "seed": 50,
+      "snapshot_sha256": "68e3815d4943d46b8de3322fdf39c0dabd35382081ed62df577aa44ac413970f",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0063": "025081efb1e5dbbf46fcc023b5c1067436f2f4460f45f5f3c20105049a62e04d",
+        "run-0063-replay": "30b206303c949d93181a12207856ea263868460c4d76c7ae60ffcdbe19487c3d"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/D": "timeout",
+        "pilot-002/claude/SF": "unavailable",
+        "pilot-003/claude/review-S": "invalid",
+        "pilot-004/codex/XF": "missing-usage"
+      },
+      "job_order_sha256": "10faa62e4d62199b65336f21d394f02b3dd357c6ad90bca1f226790805da30b3",
+      "lost_response": null,
+      "report_sha256": "d1da5b46c8be17575f6efa17c024eab2404d99c56bc17767088a284e1298669a",
+      "scenario": "mixed",
+      "seed": 63,
+      "snapshot_sha256": "6e4c10e38506a49d463d707eccafbfecbe94a37db0999b33fbda5527949e35df",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/codex/review-X",
+      "audit_sha256": {
+        "run-0065": "b742cf723a8291db7e581291e8c2cac98d3698fa5acb5680b9e3c6dbad970eba",
+        "run-0065-replay": "e75d3ecc8152dfb002836545a45761b8573ca9d970c9d44114c5f3ba70871068"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/D": "timeout",
+        "pilot-002/claude/S": "unavailable",
+        "pilot-003/claude/review-X": "invalid",
+        "pilot-004/claude/R": "missing-usage"
+      },
+      "job_order_sha256": "dbe5c39dd69a4c4041d37d2fbc1e68c1d97fe2706cf6d1800d736d4b6f9e2917",
+      "lost_response": null,
+      "report_sha256": "c32dc18ca04619fa02ac47416a4f1270897c99f7dd2aa1fc15112495f8a0d6e8",
+      "scenario": "mixed-saved-review",
+      "seed": 65,
+      "snapshot_sha256": "4f8c5cde0d08fde7631eb29aaf7e46ca45fbb2d232c50db5a5d43f8cb0797607",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0081": "711febf9446367ea0a79ca0bcd9ae6c0a55c7fdb39961171426d935b84fced0c",
+        "run-0081-replay": "4ce82aa870331fa94cb8b0208142394b9386d3749e1132c1c340ad23aa2d9e22"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "invalid": 1,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 63,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "2847f954a46b3de2509fccf6745af3addebfc4bf9123229409cf2fb6024ee59c",
+      "lost_response": "pilot-001/codex/XF",
+      "report_sha256": "466765ec4348d775c927a2bd29f7af5912728d0b5e03131b8e511eef449521e2",
+      "scenario": "lost-result",
+      "seed": 81,
+      "snapshot_sha256": "3cf8e7ef30ec236ac9fc0f2a4f7cee9be17a8c67a84746e7ea51c1f9c0063a70",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0021": "01faa7a62237266ad99cfdffafe4ef6fddaebf24ada0a26eab0c07f1e7ca0853",
+        "run-0021-replay": "4d11f1438f6be481c21220e083d7d9e3a48f3938f83790b39bd9acf288a3aba4"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "f587cae6e1be4675b54832383ff184d489f8eb685b8c539f2c598c89448c1700",
+      "lost_response": null,
+      "report_sha256": "b74fb6fcc9df1038725fc36cf05c9a5b299721f3ecd932ef2165e13a5763eef5",
+      "scenario": "healthy",
+      "seed": 21,
+      "snapshot_sha256": "5487c041c65dd0c21237de8400e71b3376a2c190813f2acead042221cff5693a",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/codex/review-S",
+      "audit_sha256": {
+        "run-0039": "9bd749d14a624846ea5b039bb4a2a72f3ef98a38482ce223682e5b72bb8fcc8b",
+        "run-0039-replay": "81f1ef430a489c9484c24b9a1aacc1dc680025ddde7d79922e81ea9f649bedad"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "3079b49c81ece4b6620f48af2f6e8a83f5fb60a2f18ce1949c0b4f7c6268e1b9",
+      "lost_response": null,
+      "report_sha256": "2c7ec97a6f7d96751ce263c9216de561f77908d59c1e79833ac46680d8047d02",
+      "scenario": "saved-review",
+      "seed": 39,
+      "snapshot_sha256": "8ddb2809d1a1d169dead748f177abc3ca5db02e15d7d580f999f359a00687a79",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0053": "05430cc3b466a017fb1d5360fc50f4b55e8cc36790e53a515d7dc453bf9dad5c",
+        "run-0053-replay": "94af046243ff830518c49fbfb30684e4f82ee51d066f3c3d66f835d1e7d8ba65"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/D": "timeout",
+        "pilot-002/codex/X": "missing-usage",
+        "pilot-003/claude/review-X": "invalid",
+        "pilot-004/codex/XF": "unavailable"
+      },
+      "job_order_sha256": "74c9458eb7fa35b480c646198012dd354f7c655ef5b46e59a83539b8bc85c07f",
+      "lost_response": null,
+      "report_sha256": "607f73fbb23807c24a48c675219d55f5def7008c28ff63ab550e46c5628d2a9d",
+      "scenario": "mixed",
+      "seed": 53,
+      "snapshot_sha256": "b8178ec6d0316be3adf13d12f2662c1e18578b44d66895180ac80d706ff51ee3",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/claude/review-X",
+      "audit_sha256": {
+        "run-0054": "ae52e49976a84ebd8fa730fe4d00eb87ae7091aff1447352c4dd67a793c1e441",
+        "run-0054-replay": "cc27cd48bc235b1620e8072d047d453e1da50c666405851457ccd2057e8e41cd"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/D": "timeout",
+        "pilot-002/codex/S": "missing-usage",
+        "pilot-003/codex/review-S": "invalid",
+        "pilot-004/codex/XF": "unavailable"
+      },
+      "job_order_sha256": "b3a87d2d24b94288638f77346c6c08a12d34f78209ccf83ed6d7daeaa3fe9669",
+      "lost_response": null,
+      "report_sha256": "a04e90c593ae1fe4866ccca23bb0475e20144b3abd864f2c2cdc486ecb5d1a26",
+      "scenario": "mixed-saved-review",
+      "seed": 54,
+      "snapshot_sha256": "c449c582c5d40b8689fa7155ed60c6c22076e631b2372f21308a1ac5ea90c846",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0079": "b8d0b6a403fc959a78acc3078d06607e4b693471748bd90896272f9459ffa1b1",
+        "run-0079-replay": "afd07ae5f5438972d2566be247b8afcd5b7be6bd786c0215fa81fd98e3e5bb4f"
+      },
+      "counts": {
+        "adapter_calls": 57,
+        "candidate_rows": 48,
+        "dispatches": 57,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 5,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 26
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 7,
+          "done": 56,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "bb5eabbb66460b1d1e2b22e00e1207402545a3385696da8b2ae9bacc4068a604",
+      "lost_response": "pilot-003/claude/D",
+      "report_sha256": "b1788c7b0ee6e17485990a258bd252546e4588d7bb4ba00a5e968af12c24b334",
+      "scenario": "lost-result",
+      "seed": 79,
+      "snapshot_sha256": "5efc9acb376f87ed16ffcb7873cce2758cde62282bc5e446f7d24d81850af6c9",
+      "task_order": [
+        "pilot-001",
+        "pilot-003",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0045": "a8136374c7ab8645dc934f9f2d7c48bd81e32a0cd779264f28cc30b1f15dd3b8",
+        "run-0045-replay": "e173273d3ce1c9a67ff012665e200e493788c7b9cd39fc9e54c37922d2a410f3"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "4592c3fc73863ca8bb9efcfdfb966cf546335a0c5685c102dc491e6d140a7dbd",
+      "lost_response": null,
+      "report_sha256": "245f7202ae89d90197ff7b53afe5596b310974f3fc3ea5f7a47a0de2140c79c1",
+      "scenario": "healthy",
+      "seed": 45,
+      "snapshot_sha256": "e6309ea3fb396e4496a1b0649ebe7fdd0698ad9b1892cce86772e305163ed2f5",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/claude/review-S",
+      "audit_sha256": {
+        "run-0076": "263239e3e7a853430400344f9ffec58923a4f2b6d75ba5e6b3fc391aa7d14613",
+        "run-0076-replay": "5c1faceed04d780c22af48f1c6086d519c3cb1c1feae7128bb92a3541ce6334a"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "b55392c6677ae26e310df3af3d5f3fc0ccc9da080c3116cccf568decce60e5d4",
+      "lost_response": null,
+      "report_sha256": "0680d3d87766d5fb07692fab1ea0580dcc719b5b5293329282d4c1b3ddbc088d",
+      "scenario": "saved-review",
+      "seed": 76,
+      "snapshot_sha256": "591e6ff8c1b255b3eac7547b2ecd6d0042fa4392e6190cee292945c14a1950dc",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0080": "872180188f12a6f882c85b61b405bca012bed7daea2503487909575bec1c13e2",
+        "run-0080-replay": "dc5117a0de0f90c9e3584ece66def791fb9048d5cbc285c2376cef1adf430388"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/D": "timeout",
+        "pilot-002/codex/X": "unavailable",
+        "pilot-003/claude/XF": "missing-usage",
+        "pilot-004/claude/review-X": "invalid"
+      },
+      "job_order_sha256": "103da2dbfb657108a9687b1e54ad0235822320c36c7fa9334ec3841d3143355d",
+      "lost_response": null,
+      "report_sha256": "252399e2d5d4d8560449155d4ea0f46d1a34a60c2710039d4eaafc23a2bd5a07",
+      "scenario": "mixed",
+      "seed": 80,
+      "snapshot_sha256": "230bc218af4856d838f856ef2250c785b634c5332df9a9d68a5b5575a0cb0301",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/codex/review-X",
+      "audit_sha256": {
+        "run-0096": "990683ae1fa61b5f641a7468a2f533314d03345ecf605015ebadf06f728fb2b9",
+        "run-0096-replay": "ded3665d00b4789e014a01ebb79b7617d2b5c55dd525aa2371fb318e7f8070af"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 21,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/D": "timeout",
+        "pilot-002/claude/SF": "unavailable",
+        "pilot-003/claude/R": "missing-usage",
+        "pilot-004/claude/review-S": "invalid"
+      },
+      "job_order_sha256": "5ab0c231ac5b88b3b186698b2b2e64f367f5da76b81d3012ceb33ec4f80d44f2",
+      "lost_response": null,
+      "report_sha256": "eb7770dace379fe817c5b42c42c683ecd81e6abe898691cd287e3165960ae5aa",
+      "scenario": "mixed-saved-review",
+      "seed": 96,
+      "snapshot_sha256": "204370fe7f41e17cc22c5459c1ef5592fe0f93c52cd32b080ec794413cf049ed",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0173": "936d3e316348957bba87e52a5f8a76e81bab2677b987bf4599262ac55f5b86a5",
+        "run-0173-replay": "183988cc03d62af86d3d295a43c70f62bf47834041f8cb7eed22e4ac78c5a8a1"
+      },
+      "counts": {
+        "adapter_calls": 62,
+        "candidate_rows": 48,
+        "dispatches": 62,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 2,
+          "fail": 20,
+          "pass": 26
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 2,
+          "done": 61,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "8373960db4ca75d4a7c23d12d49a44cba93c68199e29816238fb3eba65a07470",
+      "lost_response": "pilot-004/codex/review-X",
+      "report_sha256": "9161f17104d3ec4c2b30e3bec9913f6d887d75a8d734bf8d65d8d86807d6cd49",
+      "scenario": "lost-result",
+      "seed": 173,
+      "snapshot_sha256": "4d7b19865339bc7ce6cef7ec1634a0397aebfa8ddb4ae6f4fa526033cdabf21b",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0101": "ebc8557c2f49849b1601614915c44149a2a2b7ee4e95d62ab8303f51f117f7e4",
+        "run-0101-replay": "e0e2ee3cda54dbb7dbadc4d642b9825a71fa8df24c55a9d44bc06a3196433233"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "f720ad98ac4fe17d7755bd6ea7c1c924c677f241fb885b444df3cc1b01664b2c",
+      "lost_response": null,
+      "report_sha256": "aa1bd76bb50887e6235ed237dbb0c30776695664ba9dd78f69d98d38545659b3",
+      "scenario": "healthy",
+      "seed": 101,
+      "snapshot_sha256": "0d4a29cb5e246b2df64914ecac1c1ac7563f82693ce3a9ec90bb48fba70bb9a9",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-004/claude/review-S",
+      "audit_sha256": {
+        "run-0102": "7cf50db8eca5fc80e445b2a9bdbb6e76e4d622c3cd2acb8637d57023c649097c",
+        "run-0102-replay": "f6bd967786e72cae0ddf46ebbd692362e4038b8685de7fca21489433f477ad76"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "fce74de7c1a6b3b0a74d3649a9b974f415c4ec12026f0d47bc238ad968a72c0a",
+      "lost_response": null,
+      "report_sha256": "9e3752db4a27fb081d50ac9bbcc0b3bd7b17ef55701cd1f87770a28f8be42cc1",
+      "scenario": "saved-review",
+      "seed": 102,
+      "snapshot_sha256": "cafb35432de3c52fa64264b18fbe62fdbcd2c807964c1fc8048f6cf21bff899e",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0107": "92c1eed5b8006e16d0cf1b9b91cd6d62b8d17dc218b5084d5004ae388e64468f",
+        "run-0107-replay": "832a397fd2831b7a02f54148e50884ae19a72b4dbfe47dacee77ec472e06712a"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/D": "timeout",
+        "pilot-002/codex/S": "missing-usage",
+        "pilot-003/claude/SF": "unavailable",
+        "pilot-004/claude/review-S": "invalid"
+      },
+      "job_order_sha256": "9c86129ada4478f9811dd81fbbae5900b71ce8b9ef18f5ad6db43fb7865b4dbb",
+      "lost_response": null,
+      "report_sha256": "7de2efcff84656c8150d47e16dd14930fc80ba7cf4e8d5fd1393806eadd1c8b0",
+      "scenario": "mixed",
+      "seed": 107,
+      "snapshot_sha256": "c825e83bbfc5b8ecbf4fd8f4266ec54ac80f581344d710815761bdcc2799adcc",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-004/codex/review-S",
+      "audit_sha256": {
+        "run-0122": "05bc5ef4e302ec14937a4cb2924ce6c7a1dcc5bd7703508d65b021b5080435c8",
+        "run-0122-replay": "62f40bcaf4f86370bd7ff8ff08c6356fbcaf628372d8590a65a9af445a4a445b"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 21,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/D": "timeout",
+        "pilot-002/claude/S": "missing-usage",
+        "pilot-003/codex/S": "unavailable",
+        "pilot-004/claude/review-S": "invalid"
+      },
+      "job_order_sha256": "bfcf621b38a5f9c461f1f123e4b3021344e7b26b8210578e6407d7db34e2f3fc",
+      "lost_response": null,
+      "report_sha256": "72dbffcf35acb3acd89ccf1a4303bbe8e64f4d326af560a0093d78ca7d9d0436",
+      "scenario": "mixed-saved-review",
+      "seed": 122,
+      "snapshot_sha256": "327e846fec2ba738cfdd76fbe15bd15093644f3de8cb81cc67d08e5e4982c047",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0166": "846af8af78c5fb1096b437e0f3dada43eb1a7946a094f5cb819d9e0fadece64a",
+        "run-0166-replay": "71dd9a17f5840183c3c2c71b320c50195829df07a609ccbe6fc085c796e1f884"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 19,
+          "invalid": 1,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 63,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "d9f4e5522045f091e4ed734c12fb8366c62144b04265e23aaf44d79d390a3f48",
+      "lost_response": "pilot-004/codex/R",
+      "report_sha256": "eb8784d62dc031045e3fdcd64656bda2d52a9b82c12367cb47637cbcd10a6dfd",
+      "scenario": "lost-result",
+      "seed": 166,
+      "snapshot_sha256": "aa90e5d3a5129169233e7852b106714f2f008b5982fb498955ff262359374a8a",
+      "task_order": [
+        "pilot-001",
+        "pilot-004",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0024": "a36e860030a40a1c340a4c2917977645b69c08ae18b1951339e0b8a7e1c0a7d9",
+        "run-0024-replay": "19d1efe2ae698d926c1df18657726620a6f661b23a04d5621d52924ff92566fc"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "f76c803d14304236f9b2e34f2bd30aa26c8b3a0cd9a9a7a33cfcb7e25dcb338b",
+      "lost_response": null,
+      "report_sha256": "b6ebf9f7d1e69e1fbee14a59a52333fdf1fa98bed0658833c31c34044e602579",
+      "scenario": "healthy",
+      "seed": 24,
+      "snapshot_sha256": "501ebaf36d5ba32efcdfd1220640346d5828fab24142167022c0fc52fbc10db8",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/codex/review-X",
+      "audit_sha256": {
+        "run-0040": "c41100033669a2a945ddf801d4c79901d140eb9caef83949d697bab41f220d75",
+        "run-0040-replay": "1f20cbfb631660fbf64e4633114626e0ab7da8982dfde5012182faccda4be036"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "418bc50fa1f51c31cdc43f662c64a5ef6688782b1a164c2f93682cb073e80a81",
+      "lost_response": null,
+      "report_sha256": "6d6a26e8cb4fb51d62757b1b0aa2a9b22ebf7bff392963fae04c190c712cc348",
+      "scenario": "saved-review",
+      "seed": 40,
+      "snapshot_sha256": "33ed0c77eefd8db2e5075d7e5c9da0220c2091f4ff7aafe98df15785938ec58a",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0044": "f97c5d1815ed5b319b6947d6347646edee66d2840a10b33bcfec61ddcc2391d0",
+        "run-0044-replay": "c64ada085d87e55740530c7b625f2d047078251e510ecd80b12fe0f0755e07e1"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 21,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/review-S": "invalid",
+        "pilot-002/claude/D": "timeout",
+        "pilot-003/codex/S": "unavailable",
+        "pilot-004/claude/XF": "missing-usage"
+      },
+      "job_order_sha256": "4456bc787cd6365be6da71eef9ee3c9263a6fb7ca5c7f08ab1745fd11aac5225",
+      "lost_response": null,
+      "report_sha256": "f6eb49107f70e89ffef390418584f193110d630f7b579a4d2174112bddc09410",
+      "scenario": "mixed",
+      "seed": 44,
+      "snapshot_sha256": "e04bc8bbfbb2d29befd9aca68477ac08f8ab9fe8cccc8402b994bd8cf0e01f4d",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/codex/review-X",
+      "audit_sha256": {
+        "run-0068": "3c09a829cf8b56227ecc26e2de22071a9bebb310ae367ed0985f42511a04119e",
+        "run-0068-replay": "22c1731d3a0478825f65f2d1c2e1195808e2df64526911a05cec2632b7d3448e"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/review-X": "invalid",
+        "pilot-002/claude/D": "timeout",
+        "pilot-003/codex/XF": "unavailable",
+        "pilot-004/codex/XF": "missing-usage"
+      },
+      "job_order_sha256": "9e3b3efb8786b72a26154f84a44d690d7e3405942810bde0e3fc82394053ac72",
+      "lost_response": null,
+      "report_sha256": "1dc3ebf68d9485edfb20efa5d4fb0c16ab1c285a6d1d87935c1e5313f12d4d8a",
+      "scenario": "mixed-saved-review",
+      "seed": 68,
+      "snapshot_sha256": "b6c247b9acd7dd8833d956654c5ebc67b73ba1e26e1cc65e8b8f1d82a27e93b7",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0103": "d2f43d80d4f16ac69cb935caae2b283cb13827177dfd3aa0f2f18120700c3328",
+        "run-0103-replay": "ad04efc038fed6b079878d937fbf177c4e9739cbee5cd90e4d2d978ed2d3fb42"
+      },
+      "counts": {
+        "adapter_calls": 57,
+        "candidate_rows": 48,
+        "dispatches": 57,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 5,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 26
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 7,
+          "done": 56,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "46da156dd236ff2fd277f133c9561d5326c6514bef6723e53634110c78687bd7",
+      "lost_response": "pilot-003/claude/D",
+      "report_sha256": "7fbc280be7dafb19f98bc7c6ec0ee2d5ffa04b859579fc0f14b0a76dff1fca80",
+      "scenario": "lost-result",
+      "seed": 103,
+      "snapshot_sha256": "b46b95d880591587717c6e6b7696805778719152754a49e9aa0f66fb252ccc35",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-003",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0030": "949787f91285642cc8f6ce33f10cc6689d98d1e81597910fffd95456997ff593",
+        "run-0030-replay": "0fc73b6c5954d1cf166f1ae3bf2dd28421f707775614de0c4e926aa9c3d4c0c6"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "db084d59b86fc9c96b0e8de5256be3bc74aee8dad52d8f3cc593690b24909604",
+      "lost_response": null,
+      "report_sha256": "67a800c531c4f2e0f42b16e709a66fa97d1f5272c1d2d872471c7fde9b24a0ff",
+      "scenario": "healthy",
+      "seed": 30,
+      "snapshot_sha256": "dd7c91f7d55acb295adde9fb2f6ddda7355e656435953d366c589989c9b88fe1",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/claude/review-S",
+      "audit_sha256": {
+        "run-0034": "963647679e03089a482f7895bf62adea4fc79b86ed6c33666a67892892f28046",
+        "run-0034-replay": "0b0fa5c8b53f1c9d3c1c3746f1cb1464d7bdff6a72c0cc462da19c97daf72262"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "b388855be89b52e76282d818ada61f4c3064152de6424301fe04cc49118c92f5",
+      "lost_response": null,
+      "report_sha256": "7b2253bf65ef79a0ccd08b4f3bdc3f312e4536f25db04a0944f8c4b4ab9b4171",
+      "scenario": "saved-review",
+      "seed": 34,
+      "snapshot_sha256": "69305195690a8fbf50bbce368c1ed49fa545886e5081fbcc3a961b2b724d31bd",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0071": "0da3862f230a7805ae55a784db10dbc9a341409c843658ac558dc2bd47477bd9",
+        "run-0071-replay": "d79fd70ec33e5b7eb47fe75ebfc6a0e8845796e85da07ee0c26dd391d89d3612"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 21,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/review-X": "invalid",
+        "pilot-002/codex/D": "timeout",
+        "pilot-003/claude/R": "missing-usage",
+        "pilot-004/claude/SF": "unavailable"
+      },
+      "job_order_sha256": "f1ddd14051c456b39dabb3a27c34a84e6f0d44da95b605677081491ace945ad7",
+      "lost_response": null,
+      "report_sha256": "60cc8b59e943061b0feffa9ef21914d4232ecbc05246f4da16f6a5c5ce7fd2f5",
+      "scenario": "mixed",
+      "seed": 71,
+      "snapshot_sha256": "48796b2b130a56a1bc1da28a00baee270c2dc2394a03bd947babc06ac9e47fbb",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/codex/review-X",
+      "audit_sha256": {
+        "run-0098": "bad1f2bcba6b32cdc1b9d3ea3ee38088d12c0e2aa6bc4d125330021de8f38544",
+        "run-0098-replay": "89fa3a98be227ebe7d8a658c3fd8d1e611f1e42e523b7838b60a514fd76b3604"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/review-S": "invalid",
+        "pilot-002/codex/D": "timeout",
+        "pilot-003/codex/S": "missing-usage",
+        "pilot-004/codex/R": "unavailable"
+      },
+      "job_order_sha256": "8ff089aceef311c20a7e05089c180328045e6ec70fd6b8ca5dad05a92e73909d",
+      "lost_response": null,
+      "report_sha256": "f0e97cabaffab9e7055946a73154cf9570c8d4a8ea612d7101b1b70d51ffdef2",
+      "scenario": "mixed-saved-review",
+      "seed": 98,
+      "snapshot_sha256": "f84918f27d768d7720a37a072593f77d6cc9980c65516ca7db532e5f92291d07",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0105": "1d65b4298ba5ab4e2ab4548ebe47410121af2998ed693a13f226679b9d1d90db",
+        "run-0105-replay": "8c383f2c6018704b699dbbd9485af5c2f0bfc30cb4646fd6188de07d8a0d12ef"
+      },
+      "counts": {
+        "adapter_calls": 62,
+        "candidate_rows": 48,
+        "dispatches": 62,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 2,
+          "fail": 20,
+          "pass": 26
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 2,
+          "done": 61,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "940c3129f6dc76d729da4de166ce96950d127d851315c6e62a9b26516497e3a6",
+      "lost_response": "pilot-004/codex/review-S",
+      "report_sha256": "0c67119a7c8fe5a620fc7dc073623badec150157a3dd2c742e927219605886cf",
+      "scenario": "lost-result",
+      "seed": 105,
+      "snapshot_sha256": "236cebae4d9685b360b49ac7b2198501c2d2d7d6dddb1e7cf2cd89d28409d477",
+      "task_order": [
+        "pilot-002",
+        "pilot-001",
+        "pilot-004",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0025": "b46b6ec3f0af98e98ccd10b52130a89c9dcc60e1ecb2675c83b3d380802adf41",
+        "run-0025-replay": "c06b1338fb5dca0a94e6add97416fb46c711634ae4ec1fb3a86aa7ed938f2804"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "5eec3e0cb66bdcd4a4699a9253f27d402343563e5c33eb04712d25bcf947e2b4",
+      "lost_response": null,
+      "report_sha256": "737444a471d83f266cf857efd53faa0cab3d30f182abf605ed14c10746df1fa6",
+      "scenario": "healthy",
+      "seed": 25,
+      "snapshot_sha256": "5f6d21212c15c0cfed7a31b68c1c62455a59709a6597211cb428accc7cc29319",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/claude/review-S",
+      "audit_sha256": {
+        "run-0061": "c7c20e0df919fe0a8d3a5688190872f590218b038783e03173015f31ddd6950e",
+        "run-0061-replay": "1988caf4f8f94a61ed4654cabb421589321f3a490ea5bdbbaef9e0764770e084"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "ef0b9ff7e989418de1cdb48777b59d683a476e2540a2e9b66d8e6d2c6edb9212",
+      "lost_response": null,
+      "report_sha256": "6399cf47687083252b85e13b725b9e095d7754d6d6b78b040f2ebca7028d4365",
+      "scenario": "saved-review",
+      "seed": 61,
+      "snapshot_sha256": "070d8bba53c39292dd5d8f8d8fa07fca2c958066fefe201c8484445e7d2e6bc8",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0153": "4051bc0dd493f61490a5f668d80c2bc995c2ab82ff837490b16d7210dfdd1eb8",
+        "run-0153-replay": "b4a7e596f22f316db9858461f5b495c4a2a5f565f2ebe98b1dad258733d75a70"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/R": "unavailable",
+        "pilot-002/codex/D": "timeout",
+        "pilot-003/claude/review-S": "invalid",
+        "pilot-004/codex/SF": "missing-usage"
+      },
+      "job_order_sha256": "4691857ab94666fd9de22249835e7c1d65d983be00d498dd79bd95da5086cb62",
+      "lost_response": null,
+      "report_sha256": "92d7227ebc48b4eeb16e7349a9508c59fbd02bf4e1ebcb86003abd0dd4a97eb1",
+      "scenario": "mixed",
+      "seed": 153,
+      "snapshot_sha256": "5de24daa76d14631fc10a24b682bedc37dadf87062f42ea64fcdc9cf0f655cd4",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/codex/review-X",
+      "audit_sha256": {
+        "run-0157": "820691ab9bc766eded772b81aa1f17200fcaf3d303d5f763ec145e63ae61f809",
+        "run-0157-replay": "fc3eb4ec3deb349336e24ab3e677ebd96dee9ad31d1ce06d02d177b3e3b8cef0"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/S": "unavailable",
+        "pilot-002/claude/D": "timeout",
+        "pilot-003/codex/review-S": "invalid",
+        "pilot-004/codex/R": "missing-usage"
+      },
+      "job_order_sha256": "e7471ef9392821bd3350db2656647fc6f49c473f9fc63cb02be6892aa3158399",
+      "lost_response": null,
+      "report_sha256": "978b5200c86091cfdddbf6b8a75450437877455e8864f7d9bedea27d0cb7d248",
+      "scenario": "mixed-saved-review",
+      "seed": 157,
+      "snapshot_sha256": "6d6f9c1dfdde78a552245705647f0b307ff3abdcf467c6440fff4e576bfc8984",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0175": "550366d99b8aaf8d065381552f48b4524c97d02736e68d183f8366f9d6c7e0dd",
+        "run-0175-replay": "b26cbaa4545744acf743015c826e9d8b2e61af045f6b70ed34ba6f261402c235"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "invalid": 1,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 63,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "9427985ac894b53f6d61cd8c272da179a4664544811eeac4f633df4d4d9e7f2b",
+      "lost_response": "pilot-001/claude/S",
+      "report_sha256": "998b791f1457d71812b01c63150c55e2446fa4ee0928056a969d595b4b7ddc88",
+      "scenario": "lost-result",
+      "seed": 175,
+      "snapshot_sha256": "f4e531443815d2774033d0f582dffd45873ed803416abe2412b75ab1ddb0fc41",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0032": "7285ab80d3e2e190d488002c332cf31de430f51ef77fb0b6f79da6d4f265a9dc",
+        "run-0032-replay": "09538a9a5c68c7aa7b9356d6b7122fdf869f1d54ad8a4fb60f7db05de0e9fc18"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "568db4012ff97b8bb3760ae77f5197d4158d7c7fc3d0ddb0d2db2f441e74d469",
+      "lost_response": null,
+      "report_sha256": "e2d1b950fdcf176d1584c57e5192db02c525f6931d4eb9e35682b942293bddc2",
+      "scenario": "healthy",
+      "seed": 32,
+      "snapshot_sha256": "c2ee68ce064eed9463291decb783318205b69c467c9b62ce8ad2ebe488871308",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/codex/review-X",
+      "audit_sha256": {
+        "run-0055": "825af00a8752a9939cac1cd336224e36770f0b37f768a3d008b3944e20c8d684",
+        "run-0055-replay": "def79b2ef24ca640569f59c84dcfee41bacbfeca0a18c32a8fdc330bad4bf25f"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "942aa0dc2a2cdeb0756a297c9306cbf6c9c7a135f735624b06ca2a536f8a3f8a",
+      "lost_response": null,
+      "report_sha256": "24290410975356255b3e3179f3d6ee2d4cf3779b19b681b3b5bf731cb9cf9798",
+      "scenario": "saved-review",
+      "seed": 55,
+      "snapshot_sha256": "2f271f5eae6ade3ae45ee10bf5e7971dad64815ef0692f93dd505313b9718f05",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0069": "4eda93b26ee0336fc2c3a67006122f4bf8a86baf3f939fd173e6ef802ab18f53",
+        "run-0069-replay": "bf6f976b7c1477cee215d8b9a6402133e42bfd37bbc849b7c835260f0b3a638a"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/X": "missing-usage",
+        "pilot-002/claude/D": "timeout",
+        "pilot-003/claude/review-S": "invalid",
+        "pilot-004/codex/SF": "unavailable"
+      },
+      "job_order_sha256": "f3b9425b305fe394487fb38f8c7c930cf6d5c3a145f40f4ec62d49376856b29e",
+      "lost_response": null,
+      "report_sha256": "80b906a38ea5d78b3cb32ec8997a2d123989eb7dcd647d2d08f04835579995bf",
+      "scenario": "mixed",
+      "seed": 69,
+      "snapshot_sha256": "f85dd0257cfa755fc8a50c733953f11f77ecd4e44fd9ff74f8848d84db0dc8de",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/claude/review-S",
+      "audit_sha256": {
+        "run-0104": "1591b3a4368b7baa99d859420182bdfa08eab4dbd2ceb708fa943b3e2ba5328d",
+        "run-0104-replay": "7839f8e651502198b19e4764b7079db26062f34e769e63de2cf64529fd6182f4"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/X": "missing-usage",
+        "pilot-002/codex/D": "timeout",
+        "pilot-003/codex/review-S": "invalid",
+        "pilot-004/codex/XF": "unavailable"
+      },
+      "job_order_sha256": "8e125eedf69675acf11e361151e2e21df1011b5984f7368cc1b263bcbbcd09ad",
+      "lost_response": null,
+      "report_sha256": "36b7aa1bd58d01979af7330afdb715c18100ba76efead81e5c93d4c755ddb11b",
+      "scenario": "mixed-saved-review",
+      "seed": 104,
+      "snapshot_sha256": "1a8440c131f4cd3f0bc625f2d424ff3bc0ff338da5922943f75233622bfcd763",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0176": "3937a93b56394035ca03e3723b37d2883bf68b2e9fc3fed4a62d35c45ea0ee33",
+        "run-0176-replay": "b8b126380fef5a3fb4b2df1b54276142e99a747b095301cd401bdd357a89abcb"
+      },
+      "counts": {
+        "adapter_calls": 57,
+        "candidate_rows": 48,
+        "dispatches": 57,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 5,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 24
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 7,
+          "done": 56,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "a2deadca55cc1ae10151b0098d36992592e0c92611e8796a271ab5dc74dbcef4",
+      "lost_response": "pilot-001/codex/D",
+      "report_sha256": "b50ef54e1b6cbf77492f5f4fd99616c3000b1abff1b0ae744ea7906837d5a87d",
+      "scenario": "lost-result",
+      "seed": 176,
+      "snapshot_sha256": "624b4de9ce9104ac3779600d4cf871f016aa3904060fd2869a9affdbf434c8a0",
+      "task_order": [
+        "pilot-002",
+        "pilot-003",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0023": "7a27e42e41d1b244f91e23e7f50929341de1c1733702fcde2f4bcff7fa429b59",
+        "run-0023-replay": "682481b49a41b3d22ab78e1d1497d9ecd5a4874dbdae5bb495a02663860f4ad9"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "820eeaac801e61970099c9854ce5bc667716fde372310bb02e8ecd8537a0af8b",
+      "lost_response": null,
+      "report_sha256": "121c20cf50baf8be878a57ee76211a4da73671062500783c9ec650dd99d8573a",
+      "scenario": "healthy",
+      "seed": 23,
+      "snapshot_sha256": "f678e383578e2d1409b0f26dc383bba8a8c0740031290b79983349d1424e63e4",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/codex/review-S",
+      "audit_sha256": {
+        "run-0036": "006ac66c8763d16dc2de45bca82a3d32e970594e284efd71960c860bbb34661a",
+        "run-0036-replay": "c50965e4eedffb840750beff3d94de0279df4d0a875439c1364f16acdb7b141f"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "a3a299c5070072d30f0ed200d6898cadc4cd4b70f587740dc945af305de9148c",
+      "lost_response": null,
+      "report_sha256": "fde61114db748858a50e84284f064fe752f52e16098c585be24446fe1207974d",
+      "scenario": "saved-review",
+      "seed": 36,
+      "snapshot_sha256": "fb2a1ee4e271cf8155086127c6b4cd533c05eb54f4db1f357f9c0c942ebd6c2b",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0115": "1a477120126e26db419ae0d2c3fb0111755f408bcd74fa0ec305e2de38d18727",
+        "run-0115-replay": "65648d1c2035a3500bcf1d66cef21b94987d2866c3af37ed63eaee5a4e878da2"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/R": "unavailable",
+        "pilot-002/claude/D": "timeout",
+        "pilot-003/codex/S": "missing-usage",
+        "pilot-004/claude/review-X": "invalid"
+      },
+      "job_order_sha256": "162d39960aac3cc569b4378bd3e9ca9a7dbd4125f753d18ac66cf21c48794ab9",
+      "lost_response": null,
+      "report_sha256": "bd8de066d5caad57563b4a76a923508383d134bf6145b66731dba39cd76b94c2",
+      "scenario": "mixed",
+      "seed": 115,
+      "snapshot_sha256": "6af5d1f4835156bd438848e6fa67af42c1addaa58d9ebb6283a246dd874a0d7f",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/codex/review-S",
+      "audit_sha256": {
+        "run-0116": "e0771a30cc80dad859fd18e41dd01a72f6977ae9464812dd6599b64cedadb424",
+        "run-0116-replay": "541f0e449e3883c49d566334e6d4aca21cd54c237ba1c4fd545e2f4914402f01"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 21,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/S": "unavailable",
+        "pilot-002/claude/D": "timeout",
+        "pilot-003/codex/XF": "missing-usage",
+        "pilot-004/codex/review-X": "invalid"
+      },
+      "job_order_sha256": "7e1b9aa73ed91ff1128971b26003df26849fdb4a3d4d8191b01d07776de3e942",
+      "lost_response": null,
+      "report_sha256": "7de8f347b83dcf124d1bc125a0cfd158bbd1188ff48c83146a5db0a5868c317d",
+      "scenario": "mixed-saved-review",
+      "seed": 116,
+      "snapshot_sha256": "16189ab282b8e851eea80c69e93cddf5ab18b4873419075a03c539d544108c88",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0172": "364debe3c01a28e13bdb8427c0dadb87431274f36c90d3b1c72b942e14b95680",
+        "run-0172-replay": "84a1e0f3f79b3179f3521d2b5dcafbe2406f25793f434eb371e9c9a8d56d99d4"
+      },
+      "counts": {
+        "adapter_calls": 62,
+        "candidate_rows": 48,
+        "dispatches": 62,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 2,
+          "fail": 19,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 2,
+          "done": 61,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "c1c84075a8f3bdd32c70e8585a0517a6eb667212733ad560788436e4820d9445",
+      "lost_response": "pilot-003/codex/review-S",
+      "report_sha256": "f8a34a7a73654a7a3ce175a26945be89b715cad49b89eb2918364f1e44d0d1d4",
+      "scenario": "lost-result",
+      "seed": 172,
+      "snapshot_sha256": "3fe2d97ab35380b85563419827c4bfc6b2ed72a717be448adbc6b5b17f4be017",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0019": "e09e46f9ce7bb299461d1ab22b0353e7cb86e7eca835071ec8c7003f1c552859",
+        "run-0019-replay": "a29bf2d7e0939c3e2fd7542ad04ac7578eeb189992f8d3bd656a78a95de39acb"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "6a4b229a1512bcfec128c67e05de939ed1c1136d1f80d8aef45526bb63a9873f",
+      "lost_response": null,
+      "report_sha256": "0d71ffbf19ce3baa106866a968f65910b5f64cf03c40a654fe4b129478a8e68b",
+      "scenario": "healthy",
+      "seed": 19,
+      "snapshot_sha256": "480399a2e0b7edec2a5a2bd05be5f5b411feb1d727e5ce75f30a00a2f0976271",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/claude/review-X",
+      "audit_sha256": {
+        "run-0028": "b7d24b604da471df5daea482c870b6854d01bb343f8eba1dd8ef7012f376de30",
+        "run-0028-replay": "071283d330a101b7968e1ef6020efce98e487c6939cd1c6ff574a0c169e4bd46"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "ac2ebee050bc1239b6b479b0771e4e00f29a94fdd1cc889c4ab1e5b9134bc259",
+      "lost_response": null,
+      "report_sha256": "cbc90396eb07594dd7f8753af48064411a6d0e5c2fc3d2be058fd12fdb17ed29",
+      "scenario": "saved-review",
+      "seed": 28,
+      "snapshot_sha256": "8b79047d7d539e8dff8c6bcdf58ec6a9f21c84392bc109914263724fb1c56865",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0037": "04812d60d709b05b1e95665b4447101a59087a3b02ac2e39043a1c7699695aec",
+        "run-0037-replay": "1815bff1553e45abfba6f966c734c4621bc8bb41c7055a972686e70adba586c7"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 21,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/XF": "missing-usage",
+        "pilot-002/codex/D": "timeout",
+        "pilot-003/codex/X": "unavailable",
+        "pilot-004/claude/review-S": "invalid"
+      },
+      "job_order_sha256": "5d31cc90cca3e81f70ae5b1caea591a64d31775d0c21a8645ea2861597fb614e",
+      "lost_response": null,
+      "report_sha256": "0d1df7e21d11f3a36f0b13a522156825d011fc9a6b3effc18bb2977d1302e8dd",
+      "scenario": "mixed",
+      "seed": 37,
+      "snapshot_sha256": "cf4ca9052ae195af3d3de1f41a3b4f48b5f0af0c4432fd08fb46869159c867a2",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/claude/review-X",
+      "audit_sha256": {
+        "run-0072": "2cdda81b50ed5734778a9fc65675feacded7a830ad4f0d0d4920e882b9f9a9b7",
+        "run-0072-replay": "bf70cf6af2ea4ee51138ef408b6ae27b1ce2781ee6dfb8f6a03afed8bc1c35d7"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/X": "missing-usage",
+        "pilot-002/codex/D": "timeout",
+        "pilot-003/claude/SF": "unavailable",
+        "pilot-004/claude/review-X": "invalid"
+      },
+      "job_order_sha256": "53e4fc113b247ffce4b18d22bb7208d92740760e79cfd258e67b8432b64914f5",
+      "lost_response": null,
+      "report_sha256": "fe6be6b43b799dd3ddede5d72a9b72d3319f6f9de1237c499b8c7d68e7a58db1",
+      "scenario": "mixed-saved-review",
+      "seed": 72,
+      "snapshot_sha256": "ed9c1f6476655968b743433d66fdc85aa339adbeb367dac9449ba6ea8f770ecd",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0091": "a4620bf2a57ee0cdc4316fb19c9d4cf4f22a64e71069a1e9843dfca3f826cf0d",
+        "run-0091-replay": "d1153d5dda52ef35735a3fdd3c116390f7924064299bf8155eeb79e9886f9d59"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 19,
+          "invalid": 1,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 63,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "ab0aea437f8bce08302c21c736b14f1eeb9aa577ab7de691bfb0788f324cadab",
+      "lost_response": "pilot-001/codex/R",
+      "report_sha256": "723c2b22cabfdd3ebcf57fbfca36d426529792df964e59b800fc6e7415b9e59a",
+      "scenario": "lost-result",
+      "seed": 91,
+      "snapshot_sha256": "14e4fcd154c14344d6503d1f79300b1c0db2cced65cf147b08a014aeec4e430a",
+      "task_order": [
+        "pilot-002",
+        "pilot-004",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0038": "10497094de795b9691c61006a7d8d0d1a9c917a553cb5b115bd52c44d2491c73",
+        "run-0038-replay": "499269d1ab073317c8990225ccc81a21ae958b4a0b2b918df2a2c2a78ceda7f0"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "c18f7f8b59df254a7c5abec6bd59446872bb2493fd3bfa304b938628e1426f86",
+      "lost_response": null,
+      "report_sha256": "bfeea28589b55c44fabd1e469357d36eb765f6b6f61c26ce3fe831473f10428c",
+      "scenario": "healthy",
+      "seed": 38,
+      "snapshot_sha256": "879a86372c9bb412db94c41d24792d6327698046a03bfda6deaa670f428b1851",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/codex/review-S",
+      "audit_sha256": {
+        "run-0041": "6596fa0fbfe6f53ba2ccfb9838229635a8c912cc5a54512a822fbf0de95c09cd",
+        "run-0041-replay": "bf8f815a554a4d897daba99c6a88089ecb7011ae868786ec0d6ac6da5f1e9bc1"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "0215a9a070c8dbb3db811a8d4d0cd06e276c7d0c038b0a501fe3993fa8d2538b",
+      "lost_response": null,
+      "report_sha256": "18a121d6a58a4de2b23978f1d14186d77b38d5d6a80b55d78a92b940be75080a",
+      "scenario": "saved-review",
+      "seed": 41,
+      "snapshot_sha256": "f881d3803b41ff5e2e60d0e441f31a1c8d5fbe9162a2fbc8f91b19cf176bef18",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0083": "ed8b8e03b56d6a8b751b87fec601d416df49a1eeaed4bde7ca958b52440930a8",
+        "run-0083-replay": "99fde43b5af803e635d904f3da4707b2e64fe3cd0ab7729f71d45d57c3b63d72"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/review-X": "invalid",
+        "pilot-002/codex/XF": "unavailable",
+        "pilot-003/claude/D": "timeout",
+        "pilot-004/claude/SF": "missing-usage"
+      },
+      "job_order_sha256": "aaf95db579d0be007d6d7034688d4fea4fb88f208943a8fc549f6b24d8f53209",
+      "lost_response": null,
+      "report_sha256": "f62862084e186f48811abe6099522a5fc6f1fce9808b6f1496bcceaf8af6b410",
+      "scenario": "mixed",
+      "seed": 83,
+      "snapshot_sha256": "58c1dcad1edb694465fdd4ad3b961a5225687ed4e069805ea1d554def5e3e367",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/codex/review-S",
+      "audit_sha256": {
+        "run-0099": "89295d7c7da8ae70c09640f1e4ecd30bfa7da49b6df935dd6f603f14a7d17351",
+        "run-0099-replay": "c3e62d3f1cfbe35f10b227eabe175d949b7856722a32dbdc02ca700e7e9ebbef"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/review-X": "invalid",
+        "pilot-002/claude/SF": "unavailable",
+        "pilot-003/claude/D": "timeout",
+        "pilot-004/claude/SF": "missing-usage"
+      },
+      "job_order_sha256": "a01ad41251d8d8bc627547fdf2b2dc3819d7fd8d7ed5c9bc98da91335c475085",
+      "lost_response": null,
+      "report_sha256": "2327a1a6ab4ded802da6cd55f60fa485dedfbcfea798f2cb8c2b82a42ea34cb5",
+      "scenario": "mixed-saved-review",
+      "seed": 99,
+      "snapshot_sha256": "4c62f71528240ae849a7f2ea6c91e4256a11efb1753d0d2678babd1f9adfa09a",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0156": "3ae047be15cac45c623864ebdc3eabbf2add677e0f83af86dbfb4112029ef782",
+        "run-0156-replay": "62dc5fdec9433f38015701f91a632388a08c370de95b13485fce44b46f6f462d"
+      },
+      "counts": {
+        "adapter_calls": 57,
+        "candidate_rows": 48,
+        "dispatches": 57,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 5,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 26
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 7,
+          "done": 56,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "65c6c9609172b8a5dec2198f52e903c6dfb0184c5c328e3d53e571f20f99a03b",
+      "lost_response": "pilot-003/codex/D",
+      "report_sha256": "652d9c9fdcb48caf55631d6de6bf02a57a1986cbf09d8e236e71e3fe908f1218",
+      "scenario": "lost-result",
+      "seed": 156,
+      "snapshot_sha256": "dff027bda177422c48d2ea8a00ba211e93d907036d5e69d3ef44e07775e623a7",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-002",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0020": "1bab97aa25a4024c24be8c817802fc593d1f3005bf3980d54e732c142c92a9fb",
+        "run-0020-replay": "4c7216b72dfe5b94a5f06963c2e5be54f551642b0f5b0b222fa8a41d2ee5743b"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "2441a7f667913f58ee18238a6b257f494c953cfe19f8d3c507f401500de5f3cd",
+      "lost_response": null,
+      "report_sha256": "bfdcfbf9180e05751455f9de3284b8918eb2ea5032470078569a27cf9a6892cf",
+      "scenario": "healthy",
+      "seed": 20,
+      "snapshot_sha256": "0b8b8054c8f09ab5a191878e8a3b7a6ba9c9b4feeaa30fac7b75fd643d98ecc1",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/codex/review-S",
+      "audit_sha256": {
+        "run-0095": "f443e7e24028d0bb40bf218a1cd907321e97998b7a7b1978aea6dc06cfe376ea",
+        "run-0095-replay": "217f4ae8b8ae70c921161b24aa65bf113ff63ffd7604a65a3203b122da9091b6"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "defec27ea28ac2a93cdd50dd91673ec80476fc36b6636d22a2609c16691e1524",
+      "lost_response": null,
+      "report_sha256": "74cf7e597cde7673e91574750a70591acc3607f4cfea87194709f3816e15a031",
+      "scenario": "saved-review",
+      "seed": 95,
+      "snapshot_sha256": "c95e848f3eb166f904658da3a49f8a80bee8b687d1264e6f846d6e1d166fa693",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0118": "7934a006a447e956c30605dab957df1a8f6f866e666e8822819e8fbbae11bb49",
+        "run-0118-replay": "36269ad59f21d5dc07b79579fbcad36fcd7654a789f3f710f044c5ce1b788eeb"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 15,
+          "invalid": 1,
+          "pass": 24,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/review-S": "invalid",
+        "pilot-002/codex/X": "missing-usage",
+        "pilot-003/codex/D": "timeout",
+        "pilot-004/claude/R": "unavailable"
+      },
+      "job_order_sha256": "a4bee385d0664c557606fde1b2455164068cf6f1e7afb6a5445429355d288274",
+      "lost_response": null,
+      "report_sha256": "6be0ec36673a34c65713e42afde5a085f43d6f74ea2f75f3853917c21793d215",
+      "scenario": "mixed",
+      "seed": 118,
+      "snapshot_sha256": "bfaa56a8720c18abd234090c7b848db9cf02470abf69ccc5645cca39f955d3d6",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/claude/review-S",
+      "audit_sha256": {
+        "run-0188": "5ce7c6137ba2d4b57d8e5fc16bb78525b421a269dc7593961f1eb744e0bb3408",
+        "run-0188-replay": "1ac2093aac863c440840dd36835a1b6a0552eff2e8bdfa69f09c87c18c81806d"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/review-X": "invalid",
+        "pilot-002/codex/SF": "missing-usage",
+        "pilot-003/claude/D": "timeout",
+        "pilot-004/claude/X": "unavailable"
+      },
+      "job_order_sha256": "08c1de8559f9c86cea2e4a5b6f4083872910b60a48f5b83e85fd4b6f055fda7b",
+      "lost_response": null,
+      "report_sha256": "c8402acbcf88b1227a5853642b2956a5e7240f2c30b88c6138a5c59acff8c185",
+      "scenario": "mixed-saved-review",
+      "seed": 188,
+      "snapshot_sha256": "73bbaa6177b154b4f7f23ba6f5c26c111e6e71421929118eff23a29c203f7e2f",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0213": "768afd9ff0ffc5be0277da1a3717ddb820bcb7fd447b22d5902f5d30fc735d0c",
+        "run-0213-replay": "df8c6cb5fca87dc889c7536c94bbd515a21ada59c164f786fbb682b326a8c01a"
+      },
+      "counts": {
+        "adapter_calls": 62,
+        "candidate_rows": 48,
+        "dispatches": 62,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 2,
+          "fail": 19,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 2,
+          "done": 61,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "ef1ea19507edb6c6016cd7e177ef703450d0bc6cd24a5d91c7a5b1a8a5858a6f",
+      "lost_response": "pilot-003/claude/review-X",
+      "report_sha256": "2e829111928e23db369f6f86d51ce1064fcb1746e81a9f91bdc7a385a346e0ab",
+      "scenario": "lost-result",
+      "seed": 213,
+      "snapshot_sha256": "49a747d2bb87624356b51a3e25b77ae8c14c3ba321ea86dfd3166fa9e67469ed",
+      "task_order": [
+        "pilot-003",
+        "pilot-001",
+        "pilot-004",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0064": "3a344a214fc8d76d0b42d7097a83b214b0d30169211265b42a783e7ab36017e5",
+        "run-0064-replay": "75182b66d8d0cb82ca8fe3545cfe3b41e8c4c9507260eb3fd9d6dee87dae241c"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "3692f288a2b0ad350e1de5ae79588b694e666f11c0deb4f2d87f8dede49b858c",
+      "lost_response": null,
+      "report_sha256": "22e6e873f5d16197c19cb1368bced8cba3f1a3e9936cfed8f132c6c613373d39",
+      "scenario": "healthy",
+      "seed": 64,
+      "snapshot_sha256": "c2809a734ea33de6f56ff7e054a5aa11b42e1166ef6f12a601d71071b95f77c2",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/claude/review-S",
+      "audit_sha256": {
+        "run-0088": "38fe3bac8a89d70a8398d07c66d5fdfee1d29e23b190983ecd9f2c669243a89b",
+        "run-0088-replay": "a3e0bf2f116ca2de2ef48cc91ea417583851af9a944acbf8ad0aa6b4ae2259a3"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "1e2f57a58e0401fe46d6bc88ec1495180feb633850189938dcb7ff0a26bb4aac",
+      "lost_response": null,
+      "report_sha256": "7807d778c127e882d8eb7e6e5b31a24a89ac7f647721aa959d32d2d9f5aecd33",
+      "scenario": "saved-review",
+      "seed": 88,
+      "snapshot_sha256": "dffbc7e51f89aa37d779bd0dc5b37427fb02bbea37a07fb40de8dde3e10e3529",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0106": "a55e23365a0ad3d1381ff9d4de28a298559788fab9ec7560079b11b89579e12f",
+        "run-0106-replay": "3446e2729ffe7952926b2ebe962d0c23e0060ec86ee71a05f97640f6812726c7"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 15,
+          "invalid": 1,
+          "pass": 24,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/X": "unavailable",
+        "pilot-002/codex/review-X": "invalid",
+        "pilot-003/claude/D": "timeout",
+        "pilot-004/claude/XF": "missing-usage"
+      },
+      "job_order_sha256": "fadc14bd2610f842db29af7d7ee6383627c189fc5a1d06fc07383f43bf99c77e",
+      "lost_response": null,
+      "report_sha256": "17a6f332af2b8e7302e5ef9f2383ead107c072ff09b5030658002e3ec93fba79",
+      "scenario": "mixed",
+      "seed": 106,
+      "snapshot_sha256": "7f87a0bd642e5e89aa555f1c3684204b652e5c6deb672bfa523bdc712bc5ce08",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/codex/review-X",
+      "audit_sha256": {
+        "run-0132": "22ef01683a4b43ae8a803aabd91e9019152d5c4c20186bde4b8f9fcd5d6ec83e",
+        "run-0132-replay": "ea7350d4a298386b0ef01e928ee0876716ef6cb575574505f1420d070e50cacb"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 15,
+          "invalid": 1,
+          "pass": 24,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/S": "unavailable",
+        "pilot-002/codex/review-S": "invalid",
+        "pilot-003/claude/D": "timeout",
+        "pilot-004/codex/S": "missing-usage"
+      },
+      "job_order_sha256": "d3e9bb65a22dae0f47e3724b1bb98e2f3cf916a300b5f9401ab267012dfff438",
+      "lost_response": null,
+      "report_sha256": "9bc9df57f9ef877ea77b24c0c82f9a6c03f10b969347257e0cfe309b0890f76a",
+      "scenario": "mixed-saved-review",
+      "seed": 132,
+      "snapshot_sha256": "5a34d409706ace08de16233e894e457f46b87d096c81b1d4bbe3df0ea630f2e9",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0142": "ad6f88cc6b6b69fded7bfc4799703463eb816d0519a3880efb565f1ac5cac594",
+        "run-0142-replay": "aba008c04eeadf2eafee8339f2905eb8d8f89a001926e57ed7570c8e9bea9bcc"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "invalid": 1,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 63,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "fd4a0b3c51543e1bdad1e9acbc49be5fa27a8df2c851eb6d0b70608f53dfce0e",
+      "lost_response": "pilot-003/codex/X",
+      "report_sha256": "77bc0178f241cc5d02dea8bb7a12e025baecdd659224fe9c2741d676b7520270",
+      "scenario": "lost-result",
+      "seed": 142,
+      "snapshot_sha256": "5cd27afab1d4900439a3816cf147982361da94a892754e0ebc038371d2cd3046",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-001",
+        "pilot-004"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0042": "807b4a7a3a9987df25e95552e464ce0619cbf37fa7c76ea71ef1a82a0791e280",
+        "run-0042-replay": "11f85121806b6ebb4be99a8a75b8de58e68c309e0fd5dfc28203625a36b8d27f"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "1b74c52c323a08a954390c8b0a2cad6a6507cb7478c3f0c017c7bdcd079119bd",
+      "lost_response": null,
+      "report_sha256": "fd5d7f05d25a30002cf8e4fca162ba22d53626114acb6176b2e5cded2877388f",
+      "scenario": "healthy",
+      "seed": 42,
+      "snapshot_sha256": "04523f6f07e3dd4d8ad38ea4eca45e0a4b4bbc8e2f8f235d73fe6127451d55ea",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/codex/review-X",
+      "audit_sha256": {
+        "run-0067": "4cbf1957a0f626c4c416c23b78b1b4b5cdcbbd791290179fdda83e6f4bc7194f",
+        "run-0067-replay": "23d898eae2e64b0e4c7097f7ed209dc5416d1085b1d6274de314b44ad8d69bdc"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "297f11e8fbdd0597074e7fc065daa1ed95280c597307166e7e711ea7825e0ad2",
+      "lost_response": null,
+      "report_sha256": "346340bf80678eb1ce1d508b9ac074c7235dbda8475b956ecad83396f7cbb501",
+      "scenario": "saved-review",
+      "seed": 67,
+      "snapshot_sha256": "2e2404bafd8c44e01035b54dc1a65eb44e1c5adbac6ecdcf179836660d095218",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0121": "f1210f2d4aba78eda483d7045d0e310881eb427bae2413d1f79edecb3f034fd4",
+        "run-0121-replay": "b7b632ea3338dcb6a18a0ae08091ca12d7943ce104c215d7eea216b8c6c4bb89"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 15,
+          "invalid": 1,
+          "pass": 24,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/XF": "missing-usage",
+        "pilot-002/codex/review-S": "invalid",
+        "pilot-003/claude/D": "timeout",
+        "pilot-004/codex/XF": "unavailable"
+      },
+      "job_order_sha256": "f0d9b0bde5c8040b79fd10fbeec37e22263359bfc64fc3f855fe40749532bc97",
+      "lost_response": null,
+      "report_sha256": "f35db29248be99ef8dc10dbf36ad1b08e5e0fbf86fc68b097698158720b9386c",
+      "scenario": "mixed",
+      "seed": 121,
+      "snapshot_sha256": "0f7f74a3845079f5b8f41292b000d4e97d59dfe0a24f98b4041421932bbde761",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/codex/review-X",
+      "audit_sha256": {
+        "run-0137": "6e3b48d92823d9de28d4a4abe1fdd2764d46072995029081e05c3c8d7ab4e412",
+        "run-0137-replay": "c99fb79912452bf7d1d36a89090b4d573b69f5547bfba384fe594820f90264c2"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 15,
+          "invalid": 1,
+          "pass": 24,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/SF": "missing-usage",
+        "pilot-002/codex/review-S": "invalid",
+        "pilot-003/codex/D": "timeout",
+        "pilot-004/claude/XF": "unavailable"
+      },
+      "job_order_sha256": "5ce7f657d675e049ca7c39c3504564477dac6a26f8f3b8bd614cc5f9370d6e14",
+      "lost_response": null,
+      "report_sha256": "04b901756b3d22603bb2c79f32e9c4142953f6b0bb7765b19d0655c91e156e8f",
+      "scenario": "mixed-saved-review",
+      "seed": 137,
+      "snapshot_sha256": "6977850eeaf2507b448d25d7f317fce2c178c73a80fd95b1f76b243c0442ccd5",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0140": "da04f51be0b2371ef2d7897689672f542964e557430c88fbbdd20db5f53a9416",
+        "run-0140-replay": "3d28889740a9b6c5799d0416d313ac4b36117dc506e620d47b4e116531148289"
+      },
+      "counts": {
+        "adapter_calls": 57,
+        "candidate_rows": 48,
+        "dispatches": 57,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 5,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 24
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 7,
+          "done": 56,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "d7f231c670fffed0984e08f87a447f2ffc7e2e6b17d45d20de192cf4974ffe10",
+      "lost_response": "pilot-002/claude/D",
+      "report_sha256": "6abc9624c61db64fd14e00f6a9ccc6807df8f092cb8f2b79b663b18705e67168",
+      "scenario": "lost-result",
+      "seed": 140,
+      "snapshot_sha256": "1a9e149df5ad71e4962c49a1cc61245f94b7e2a2750dc3af748fee784348970e",
+      "task_order": [
+        "pilot-003",
+        "pilot-002",
+        "pilot-004",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0018": "ad08f31e3fda63341c1fd8a2cc85c5b7faebb80130eaa08385dbc90ea03881f8",
+        "run-0018-replay": "68b456647410b5e7434416628ec2831f80a99c0928b97fe14ae8da70c7c1b228"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "c14e73bced13f7d48380ca9ac3860067dc3168f34aa28c168640e5c765720206",
+      "lost_response": null,
+      "report_sha256": "639efb22c1c54ab36e2e53850feb2855daf5eaa0578bb7b4e349ce56af8b9332",
+      "scenario": "healthy",
+      "seed": 18,
+      "snapshot_sha256": "be22c664316b6481a2acfd63306540657b01b34077067288f60ab7572ad3213d",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/claude/review-X",
+      "audit_sha256": {
+        "run-0059": "186ecdc8edba9a33de1e67407ee0b84de781f4705d407c3eedd8ba4cc3b98d6f",
+        "run-0059-replay": "1ba38c00ba0371f9e0f9a4a577f3254f9edf1e959aa04c5a0bae168025e088e3"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "1667a5c09a754ab222c168b4f9485bc789e717c783c099badef4f7ad93a13a64",
+      "lost_response": null,
+      "report_sha256": "568ba70498b50614e25787fa6d6c5985ad360f5d92669c08141043ae8462dda6",
+      "scenario": "saved-review",
+      "seed": 59,
+      "snapshot_sha256": "44443f62e0c87b41b0f6491a1ed9202996d2968ecb7c25448e61165e987c177d",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0078": "c0510bde788358c83c87a5589b515b036701373acb37ef58e4b04cb0c0bd9b5a",
+        "run-0078-replay": "4f0364bd0452cff81cc048c72aa522d60c94f651b8a2f82cf9c97af61b6a069a"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/SF": "unavailable",
+        "pilot-002/claude/XF": "missing-usage",
+        "pilot-003/codex/D": "timeout",
+        "pilot-004/codex/review-S": "invalid"
+      },
+      "job_order_sha256": "8bfa2bd3e9c342c42456cc7a5df427ab05e452f67453777567618cf56206c2bf",
+      "lost_response": null,
+      "report_sha256": "cb9d4093bedfd5702e0bc05ae78d178df3917729d1355c40e7856b3f53ed80eb",
+      "scenario": "mixed",
+      "seed": 78,
+      "snapshot_sha256": "45974de36f6be1057062fe706f38b88f46481a2553ebe7ea4cc9178d8118a888",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-003/claude/review-X",
+      "audit_sha256": {
+        "run-0094": "c5710bb8318950f041eeff8ef8e0a1dc1fba481c376b929d9020285646cc5626",
+        "run-0094-replay": "320984433f18288add5e2b020d8927f204eb8614e5d8ea9e84715a1c7e9da48b"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/SF": "unavailable",
+        "pilot-002/claude/XF": "missing-usage",
+        "pilot-003/codex/D": "timeout",
+        "pilot-004/codex/review-S": "invalid"
+      },
+      "job_order_sha256": "733b6206c95a938878480f53da691fce13befa16f04eefaae2a3eaf2e43af36f",
+      "lost_response": null,
+      "report_sha256": "b91b8e3b606feb0f2d72bc5946af4cab947c286c618ddad0c837a1a115bb4d1c",
+      "scenario": "mixed-saved-review",
+      "seed": 94,
+      "snapshot_sha256": "ac6debab250e5f2de51e780e81b050d1689ad5115b1c755ff7bdcbef0883bfdc",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0120": "7fe58be58cd7b4af43845d32e06380b6f3a1d0ec8e99a94fdc26153f4b5b3b88",
+        "run-0120-replay": "9c83a2eb038fef36fb06f810af892c5770987f90997766c7c6d8676db6ff555c"
+      },
+      "counts": {
+        "adapter_calls": 62,
+        "candidate_rows": 48,
+        "dispatches": 62,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 2,
+          "fail": 20,
+          "pass": 26
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 2,
+          "done": 61,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "31260685261df3214cb7b37572b1c3ea2ea07d183992eca1e479367101bf6306",
+      "lost_response": "pilot-004/claude/review-S",
+      "report_sha256": "9a41e37263fc725b947a71e82f293329cac6bcc68292c1ac105c0f6c98f8d6b1",
+      "scenario": "lost-result",
+      "seed": 120,
+      "snapshot_sha256": "3a8defa50c16593f0b8a22ca68451b9de41ee00f99e13a9e4e85cebb39a7e461",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0031": "5108ceade135f8c85b00ffc3ac8e50dd3c2229d59a5478d992415538d1def4a2",
+        "run-0031-replay": "4071e5879da15a010ca9a91589f59a66909b8e85afdf4d73c6aea33c493e80b4"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "300db2e84cec79b5d8ee91c3d687ade3590b9a50b4c8b0a1b45a11195933bdd5",
+      "lost_response": null,
+      "report_sha256": "e8dd773c88d1ff660b6ae6cb88d667d3dd483a5fc5a21f5520dc04aa2394847e",
+      "scenario": "healthy",
+      "seed": 31,
+      "snapshot_sha256": "845087c4459e5fba61296cdc66c5aee247dff468be8d6f7fd2d5d8875121f713",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-002",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-004/claude/review-S",
+      "audit_sha256": {
+        "run-0043": "1a2533adea4f96b52b33d9da6f5577c2890200fbffbb7a7e4a4cd97aed709b4f",
+        "run-0043-replay": "c5173dc78cb16f04c783669c13fa42ac8fbd69da59b33dc5379b75ac899652aa"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "1aa3461e84ed69a792d273040d7848e36b15d20fd60ab62fde6d689dc63024f8",
+      "lost_response": null,
+      "report_sha256": "1b900f67d46142e937a6f6d1f64b08c5cc06916ae352bcee4c5e9926b8b08050",
+      "scenario": "saved-review",
+      "seed": 43,
+      "snapshot_sha256": "b71bee8ffb5ebf8f61fa356ac6fc2a4f79899f0d37c9eba5fe53a0869958a378",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-002",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0046": "879cdd110bf126987aa96a7e33f3c99501e785c2a7f181be04c2f8543625f6f8",
+        "run-0046-replay": "6592c71f3409d123707593effe65d90f76baf2239dd205d3505ae0f7213078af"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/SF": "missing-usage",
+        "pilot-002/claude/XF": "unavailable",
+        "pilot-003/claude/D": "timeout",
+        "pilot-004/claude/review-S": "invalid"
+      },
+      "job_order_sha256": "738fa3bb5543d190289528af9c84d8bf119ed409016cc1b7ee63ee2dd1dd32f4",
+      "lost_response": null,
+      "report_sha256": "d9966c506b9a97e863668c5b2e97e22a61824147e0fe1cdd0db2b0654037bb94",
+      "scenario": "mixed",
+      "seed": 46,
+      "snapshot_sha256": "3fd71c35b4645ea40f776a270c366af6f7d52a9c9deab8b8fe88d9205fb16976",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-002",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-004/codex/review-X",
+      "audit_sha256": {
+        "run-0057": "3b10bb577ea70fe7d4af6660dbbb199b1e29d7dc25899e5c4d05203f14fb4df2",
+        "run-0057-replay": "a00074bdcb8f0a5ebac6031335787549c304d8c5950a975f7d0c37090fd6aa56"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/SF": "missing-usage",
+        "pilot-002/codex/SF": "unavailable",
+        "pilot-003/claude/D": "timeout",
+        "pilot-004/codex/review-S": "invalid"
+      },
+      "job_order_sha256": "df96c534faa4882c22c5060c7243b1f9840f73d81c3d3119c9bb37188929f2a6",
+      "lost_response": null,
+      "report_sha256": "9a3daafbd5e1af9329f60720672f2cf18ffb5807b3fa4248879ba78afd23ac7c",
+      "scenario": "mixed-saved-review",
+      "seed": 57,
+      "snapshot_sha256": "946fa8134f2b43ad76e6b820ef8174a9918e2acde29c3f7feda8a27c9e6c512d",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-002",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0074": "b42ae10330a30bae140281331f90aaa8bab86574314b4f0ee7a8eb72062e87a9",
+        "run-0074-replay": "e1dcaa86ff3d5c545e0d7141fd1bf3e25d8f2eb09568a8ea1ef636bd18e76201"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "invalid": 1,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 63,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "28cbd48bc32395dff0e188b794d3ad2f2258a69b8569eca69c923797555c0b44",
+      "lost_response": "pilot-004/claude/SF",
+      "report_sha256": "cddcafe4201db92eff45cfc436f776552b95715c2e891f5446087f96c967d642",
+      "scenario": "lost-result",
+      "seed": 74,
+      "snapshot_sha256": "de4c29dc9a7312eba3fd4181de9523b204d5a4eeb3318d53a2c77aedf090256c",
+      "task_order": [
+        "pilot-003",
+        "pilot-004",
+        "pilot-002",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0060": "603e560434fdbb674778395b88bbb0d88a0e32a4489db83c998b3ca0962de7de",
+        "run-0060-replay": "421da95697c6b0af933e2dae0f40bb93241c91ad3bc4fc2ac9a811c965cf91af"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "505d781433667efa2da76ed405707649832b28e82bed7ff8b911e9f4fc76b83c",
+      "lost_response": null,
+      "report_sha256": "7b3fd927274f387ed214cb0d39380453b449286c1cb97f8d903b5b1e37c412c5",
+      "scenario": "healthy",
+      "seed": 60,
+      "snapshot_sha256": "0aa4d5491955a140157d1848d02c18b07ffc3a15857d238de9733a9bffe4fe5a",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/claude/review-S",
+      "audit_sha256": {
+        "run-0077": "f2ea0f2b7775e96c5fd7e93ba26bee583147ed502a92cf78f2352bde1ff8329f",
+        "run-0077-replay": "fd87202e535efdd35ab3c3d201d501ac932f132f8d3a3cb81ca79ad0cefd5c50"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "1ffd9deee0d49163043e5e20f314808a6fa711b1ad021744752135c57f4a53b1",
+      "lost_response": null,
+      "report_sha256": "e549ebde1396e779c99ecde2228263af38753e51f47d79b85b0ea8d75c5a8c4a",
+      "scenario": "saved-review",
+      "seed": 77,
+      "snapshot_sha256": "7aec6f69d00475ba2ae76c2abafe9cbfdaf679193fd954db440ba42091f52383",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0131": "b034e3275de97ca23156be14be3f37435ded7df8b709ae844169c6ee535b844c",
+        "run-0131-replay": "72464d8c3221b868bdcad6719ee2402b09f0a84dc580705f7fd2036a9a5a40b1"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/review-X": "invalid",
+        "pilot-002/codex/X": "unavailable",
+        "pilot-003/claude/SF": "missing-usage",
+        "pilot-004/codex/D": "timeout"
+      },
+      "job_order_sha256": "51dfae6f637b2346b93d32ce1dad22994edd4ef2f4c680cc89e82b35e482102b",
+      "lost_response": null,
+      "report_sha256": "58f85815453d8f377ad038f87c4d7593e3569da03c266344c3531f1c56a7626a",
+      "scenario": "mixed",
+      "seed": 131,
+      "snapshot_sha256": "6847ae6a1169685cc2baa3f99f7228576155b7e60f49e38873a4ba7dd32aed23",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/codex/review-X",
+      "audit_sha256": {
+        "run-0150": "4c5a496750bc3df2ea64324154e629907b85723cb438be3ad45685fa7dab22d9",
+        "run-0150-replay": "1e28f1a5b47ff466616127f4f122c9d47ce77f479a202feb59debe259db7e257"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/review-X": "invalid",
+        "pilot-002/codex/X": "unavailable",
+        "pilot-003/claude/S": "missing-usage",
+        "pilot-004/claude/D": "timeout"
+      },
+      "job_order_sha256": "ca0cca48cdd4fe5aff3b4e97d934712c291b0bbc1c9a88dde5222ffedde7e692",
+      "lost_response": null,
+      "report_sha256": "6cd11c6184620eb45a0ce4598e364c7a5169eb7f05f49aeb6e5044f684bdc410",
+      "scenario": "mixed-saved-review",
+      "seed": 150,
+      "snapshot_sha256": "97ebf321d55f6f1937d07f9e7b45d6cea1362b361c7944b328bd392168d8acae",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0187": "398b7e2a223265150e6ccefc90b336e81b07a1890b42f7bb6552a70612fcd92c",
+        "run-0187-replay": "2f2b1d511f689fe75b45d516a1ac2b85b311faaf4da4f261bf978aa71f92a9ea"
+      },
+      "counts": {
+        "adapter_calls": 57,
+        "candidate_rows": 48,
+        "dispatches": 57,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 5,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 24
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 7,
+          "done": 56,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "17037104bd77d2b2e5ea2d262ed9bdd1e70d679b1bcfb277fb11732f1b45561f",
+      "lost_response": "pilot-002/codex/D",
+      "report_sha256": "1c7ef6516570f773ec6be460334f1ddaa018ed1c09fbe8421e2ae6c40b661c8f",
+      "scenario": "lost-result",
+      "seed": 187,
+      "snapshot_sha256": "f1959f284c8510676849be93574e558b660a80f78b1dfe096d5a319eb9d15c5e",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-002",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0026": "cee6fc8d488953b9f77c91a0d36c1a95af4e8260d3725992a0b9fcd5dd3c0233",
+        "run-0026-replay": "a4a907dceebcf6eff41663928f083b04017a9cbedee671c5ec92324c94434328"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "bc9e752292bc361ec04dc87dfe7401d05bb3bf2c1af084bd63b55bbcc2904c8d",
+      "lost_response": null,
+      "report_sha256": "e5f4bd74869e92ad27e809c3d2d78ce639fd793eebadeb6ba99baeda84f56096",
+      "scenario": "healthy",
+      "seed": 26,
+      "snapshot_sha256": "38a893a6a7ca735047185537072d29ac3fcb4b6279e8fb6adda6d75cf133835a",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/codex/review-X",
+      "audit_sha256": {
+        "run-0033": "611bb70e4210422f1df2c043e7e988323948aa05a39b83ba91e722844f09178a",
+        "run-0033-replay": "528fb965004d537c70433284e5406b1757d127dc5a447d5c13f12f672aa149fe"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "ee8c4a9448b8d007d42d1d92f87aa5f10fee2d56c37a5edbfcd8c3d43ce7d225",
+      "lost_response": null,
+      "report_sha256": "efd52ac4edf2ee948ef52abc2c675d7dd276995906ebece0c40fb176b1670855",
+      "scenario": "saved-review",
+      "seed": 33,
+      "snapshot_sha256": "7426d847dae2de8df138ea96508b53a1eca30cb5506e84f179954a8361cf52de",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0051": "1de6c5c77584c570ab5fab21fec889a04e5a723c6ff648ddbfc3dccf67cae30f",
+        "run-0051-replay": "1e99cb47cca1141c2cd418a82c3cdf7fe1624110ca11621208c9bff91334f053"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 21,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/review-S": "invalid",
+        "pilot-002/claude/SF": "missing-usage",
+        "pilot-003/codex/S": "unavailable",
+        "pilot-004/claude/D": "timeout"
+      },
+      "job_order_sha256": "4dbe50f74ed3b0569379714ac8995305717f915af9174a9757ffa6c550005290",
+      "lost_response": null,
+      "report_sha256": "55a2ca12c2363b77834c9296bbc0ec976b9bb66b979548e953d1de947b63ad44",
+      "scenario": "mixed",
+      "seed": 51,
+      "snapshot_sha256": "6134ab6f32e4529dbe93dfb6ccd3574a32e4555e746e9e85501684edd0c76b0e",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/codex/review-X",
+      "audit_sha256": {
+        "run-0085": "00400b0594c0cf25f52a623972f5c279e989fa2d0c984ba19dd6b67eaf8db043",
+        "run-0085-replay": "128dd198174d39007da54eaac077911139a27a60c4cec75e080faccfdde1857a"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/review-X": "invalid",
+        "pilot-002/codex/XF": "missing-usage",
+        "pilot-003/codex/XF": "unavailable",
+        "pilot-004/codex/D": "timeout"
+      },
+      "job_order_sha256": "9bfc863fa61d3b3e18ad69911e1972bd977b388bc5ec59298837537d960776c7",
+      "lost_response": null,
+      "report_sha256": "009df40d9965ea5e56a79efdd13a619d6c12fc33879baf46355e40112091678a",
+      "scenario": "mixed-saved-review",
+      "seed": 85,
+      "snapshot_sha256": "6ffc7420e3d766a4ce202a908e83bef00ff622ee298407918c77a9b4ba63d69a",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0087": "7609152bcd264f297547f2a238e8ca4122d3204c6950cc41b779b517523f464b",
+        "run-0087-replay": "19be534feacd77575d61822b46d6fb20d11d21bcb1e890767d3c9b719d999dde"
+      },
+      "counts": {
+        "adapter_calls": 62,
+        "candidate_rows": 48,
+        "dispatches": 62,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 2,
+          "fail": 19,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 2,
+          "done": 61,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "18ae6aae6bfb96ca21e81ce36dcdc8d92d0e9323654531c67c586c38d8346cbc",
+      "lost_response": "pilot-003/claude/review-S",
+      "report_sha256": "51c036926bb073a5ef469081a9653fc9899f1f577495b61a4d5cd05493ab8baa",
+      "scenario": "lost-result",
+      "seed": 87,
+      "snapshot_sha256": "71bb13ddee7ccc1791acdb474af8d2f446c6c035e147b265d6fc5b4abecbc4da",
+      "task_order": [
+        "pilot-004",
+        "pilot-001",
+        "pilot-003",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0035": "a189319fb6c1cadcb806be350f35460e84ba0589f8464e3870efd03431a33a5c",
+        "run-0035-replay": "728f967e88566e8c31f2c6a8d24c1f1629a9ba52e056e15c5d2ef777e298763a"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "d2f7f96cef63a885162d7d13a3baa6304e93b8472394b4c00782c0da6fd1d5af",
+      "lost_response": null,
+      "report_sha256": "9e6c1a9892a7a76308f24933975935866a9baf7d1434091413269b443e3347c2",
+      "scenario": "healthy",
+      "seed": 35,
+      "snapshot_sha256": "0363832d2ada1ff428824aebfd9c421ecf4a88d884bcc0126dd513671ff74677",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-004/codex/review-S",
+      "audit_sha256": {
+        "run-0047": "b5f15c893e3d6cd953938992f1df67f78f09ae11cdb7371a48509da19cdd2140",
+        "run-0047-replay": "33d235d69eb58d81a9695f4b482a5bb99b9c0013d769dc5ae5580284d4fe372d"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "02e2b4185bedce17d2bc5424034e85a348d4bd908a6bf56dae85e753e43b5ee0",
+      "lost_response": null,
+      "report_sha256": "4a79dd94f3f0e9cd7b3d4db34bd6adbf85c8985ebfbfee776d275dae20af0b50",
+      "scenario": "saved-review",
+      "seed": 47,
+      "snapshot_sha256": "e086e6163be38cd5f61b723d6fb2a4ed34b4ecdc437419f042096d2df05aa6bd",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0048": "e686369e7eb5273fa315b6662a2853b6649d084b356d9df662b1c5007b6285bd",
+        "run-0048-replay": "05b16a939bd6088afa7fe8379360fbae52adc4557662229432b4469bebbaf661"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/X": "unavailable",
+        "pilot-002/claude/review-X": "invalid",
+        "pilot-003/codex/SF": "missing-usage",
+        "pilot-004/claude/D": "timeout"
+      },
+      "job_order_sha256": "e8d07091c07bcc469eed15f670308553ce18db01024edb6f4945d690b849dfea",
+      "lost_response": null,
+      "report_sha256": "81e935cd53d6c3b9b2aec54c9b6f621ebc9b7875aadbf179d398293ae62cf118",
+      "scenario": "mixed",
+      "seed": 48,
+      "snapshot_sha256": "bf9befdfae7b66c4e4ef3b66d7fcc88d0d838d03591630bcba67be815a95f285",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": "pilot-004/claude/review-X",
+      "audit_sha256": {
+        "run-0052": "afb4dad0239b42505cb8299c587f5d6dde6538d37917707c7505010f398dd07d",
+        "run-0052-replay": "7103d5081f59bfb58c1ec00e320a9f90020560c9ea9b323f61a877e320b6eb56"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/S": "unavailable",
+        "pilot-002/codex/review-X": "invalid",
+        "pilot-003/codex/SF": "missing-usage",
+        "pilot-004/codex/D": "timeout"
+      },
+      "job_order_sha256": "736d077c73e4b888b6b2c92245c72e1e57b6ae1a6041b39fa0eb41c1378ae025",
+      "lost_response": null,
+      "report_sha256": "1b9bc6e26a2dbd76218addc8a4ab7b72b3452451c261e509a1711dd54b241aa0",
+      "scenario": "mixed-saved-review",
+      "seed": 52,
+      "snapshot_sha256": "8d109901d0f81535bf459761b631906f6b22f74e2b4308581d2d1ff825bf2c15",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0073": "07a08b9e9e7f17ab266b0053a7ed96d233e22540619bd0803b0f3f96b0aa69db",
+        "run-0073-replay": "a417a8e6e13e16f0a9f3df4ac8c10fac6e83c7e505c7cdd63a9e5ab6832523a6"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "invalid": 1,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 63,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "e5bc4ad84624601c3e86357ef9cb9c7fab5f95927470bd7b928447fe9bd791af",
+      "lost_response": "pilot-001/codex/S",
+      "report_sha256": "e8484d410cb29be8709743bdbcdfc6c885bbc65fe2e4bfb59d86ed24132a3f95",
+      "scenario": "lost-result",
+      "seed": 73,
+      "snapshot_sha256": "7b1d2cd01635d6f7f2d3ab8cd5af492fdaf9ebfba431b90a420d7098b578057d",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-001",
+        "pilot-003"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0086": "abe718af751d7de7419bc326cd5c1b79f08af3673fc9051e8c6a61c843004c37",
+        "run-0086-replay": "0cc8e16805e4dcd540e630399a89487b14edca650bdd4e34a502653e9c10dc07"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "931ecc100e391e5912c6da8b84567dc85247306a38a3481c1ff17fc5a516c230",
+      "lost_response": null,
+      "report_sha256": "3d3edcd45504eb1d12d25566490260e07ef3314d42ef8efd220fd014c04bb1e0",
+      "scenario": "healthy",
+      "seed": 86,
+      "snapshot_sha256": "207c1e2512075e9b51d70836da66a1e61d8757a73e89b1aa812f3c790c1670e5",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/codex/review-X",
+      "audit_sha256": {
+        "run-0089": "f08519ef664259836a1a2c6c2835c8c8a725eb20c8fd3a0d366f8d2b566f281a",
+        "run-0089-replay": "be97214a8d65154f0316a18f855c748465d4308c1ccbc74e5071b8fac1f88373"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "260dc2ddfb24ebfe1c40daad7c54daf6e21d91928a0aed718290b942cfaaf6eb",
+      "lost_response": null,
+      "report_sha256": "13be7a04bcec6a4d63249d8a779626b7dd83038f5142416e40df39b86786d3c4",
+      "scenario": "saved-review",
+      "seed": 89,
+      "snapshot_sha256": "c315a64d01d1d53cbc07062cf0b1d01dd3dd9267dd917c1c8b7d1782a0163d06",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0113": "3fcbc875ba1ac9a327e0ce2eeb64b69bd9ca0e8fc1f14a831732b55ad09ac6ab",
+        "run-0113-replay": "652f8b4e8f49d797b2f065e7d4e431b4a1749a919b51cdfdef38de564691e571"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/S": "missing-usage",
+        "pilot-002/codex/review-S": "invalid",
+        "pilot-003/claude/R": "unavailable",
+        "pilot-004/claude/D": "timeout"
+      },
+      "job_order_sha256": "7a0222af359be9744d8fc6cb0c1cdb198982ea904bd16db6b08a114fdfa16964",
+      "lost_response": null,
+      "report_sha256": "d5929c4a670d5c4ba42bb00db642da1624c88bed7ab612d9beb622a5dc80109e",
+      "scenario": "mixed",
+      "seed": 113,
+      "snapshot_sha256": "7dce373d7ac547d5523c335326ddbd09621fa1e0826e9371dc9d8708e5e2d58f",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-002/claude/review-X",
+      "audit_sha256": {
+        "run-0126": "d9982a698a68e0506bc2ffd14d64353e6680aeb97aa8bb8c32197f26459835e4",
+        "run-0126-replay": "69d59e17e0422ded6ea6dde7f46d4762b6d949501e7ce17e743d94c2499a2444"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/S": "missing-usage",
+        "pilot-002/codex/review-S": "invalid",
+        "pilot-003/codex/SF": "unavailable",
+        "pilot-004/claude/D": "timeout"
+      },
+      "job_order_sha256": "32bcf89861173d5dec3f82664387ea84a76d26afcf38a251f9ab279d27020e78",
+      "lost_response": null,
+      "report_sha256": "dd142af12014e1fc0f8319fd6ae22be6117b806e22e70ea9576fcc28079734fa",
+      "scenario": "mixed-saved-review",
+      "seed": 126,
+      "snapshot_sha256": "f24da7987a5e2ec94cc75b64f667b1701715f330e18e6fb7d177b63862634686",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0139": "f369e855743280db4539c2f3b9d052b05d54f2bdc85224c255dee64700252b83",
+        "run-0139-replay": "3512aa8c95852529bedb9d0fa2a5d97816811f2e7d22cc493a53a6359a4cdf19"
+      },
+      "counts": {
+        "adapter_calls": 57,
+        "candidate_rows": 48,
+        "dispatches": 57,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 5,
+          "fail": 18,
+          "invalid": 1,
+          "pass": 24
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 7,
+          "done": 56,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "6629161ab4f0d488db47ab0a22b1d78b12a3e4f72157077496d3b3e5f41b112c",
+      "lost_response": "pilot-001/codex/D",
+      "report_sha256": "fa3151300d34ee0ed4da5c8443a9d7ef953a04609bc0545b67f18f57e97e3751",
+      "scenario": "lost-result",
+      "seed": 139,
+      "snapshot_sha256": "15ed0b30abb400db1f31f3ecc8df72a0e861dd98cdecd9c258502aa33b3ed7c5",
+      "task_order": [
+        "pilot-004",
+        "pilot-002",
+        "pilot-003",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0022": "a58a53736e8f162d838177252fd55035280acff239c778352e3ad2ec212752d0",
+        "run-0022-replay": "a19c113a4ee53feef37ed2e5e180118d25c2d98c4c4d7d83544a1a96b31db312"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "d6acc33850ff90ad644fd1317450779dd48a684b2427aefa079ea757698c935c",
+      "lost_response": null,
+      "report_sha256": "fec2faea3a7e15d93cb871f10e9b4b93a68f4f31f7397f251d58d36a5548d18f",
+      "scenario": "healthy",
+      "seed": 22,
+      "snapshot_sha256": "5922437291b749f84fb2e721e0158132e6fda92bebb935d48c7e7005ae830d2e",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/claude/review-X",
+      "audit_sha256": {
+        "run-0058": "05b130522291cf0f44599b1d5cdf0112370e478a3a25635f2d2aed448c8ceee5",
+        "run-0058-replay": "4d3ee0133b59f98c6484d56719a805e765aa71f8262831e1b67bfa30f7b11c4b"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "e57e58b62434f2ae8a9c8ef37bcb804af5e7bf511c59e20c1f582297189be57b",
+      "lost_response": null,
+      "report_sha256": "530979508be18b640672a5a5a4a2ad47a222d1e0029ba71ba960f8ee85ca7bf8",
+      "scenario": "saved-review",
+      "seed": 58,
+      "snapshot_sha256": "5c16641c1715f065220bfc2197ef4e052d4fe655bfb49175eece4809581cdc7f",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0062": "45f9cea5ce01ec8322f251690c296096d8bf6aa63d31aa4b4156f15f99eaed6d",
+        "run-0062-replay": "4d981ed21ee471bf5d649ca32aabc52dc421090e02b7982f4581a07ecd7ed1f5"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/R": "unavailable",
+        "pilot-002/claude/S": "missing-usage",
+        "pilot-003/codex/review-X": "invalid",
+        "pilot-004/codex/D": "timeout"
+      },
+      "job_order_sha256": "342021454897cb61bd6e32f8df00ff4db382dac3e1fbeca2ca31022e1c932ad5",
+      "lost_response": null,
+      "report_sha256": "c25c8d751e48932000e3b666943b521e41319562592fbd93f82a8971cb4ac860",
+      "scenario": "mixed",
+      "seed": 62,
+      "snapshot_sha256": "d633581fa5acb6ffd120cca564c9951243065b462584272afffed9359c56e249",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/claude/review-X",
+      "audit_sha256": {
+        "run-0117": "f53d30d9fbac93e452f12e858ca24623b8c3ff4703171102c98e42c2110e606a",
+        "run-0117-replay": "3533818e2ce4f8a4b42d635144c0403f606eb3baa48490e99ec7d70fb6058382"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/XF": "unavailable",
+        "pilot-002/claude/SF": "missing-usage",
+        "pilot-003/codex/review-S": "invalid",
+        "pilot-004/claude/D": "timeout"
+      },
+      "job_order_sha256": "e64ea98640d4a9b97673684995499a6cf9e812c08f2cd41d5735a11436aa2120",
+      "lost_response": null,
+      "report_sha256": "7e5bed4016712d1b419ab07a0029fe5f36069b24fa6b3d47d5e0f146954550bb",
+      "scenario": "mixed-saved-review",
+      "seed": 117,
+      "snapshot_sha256": "428250481f3be3e610a0389b85fb973fe17a03156b2f159faa4c32b112b2d111",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0143": "abd1f9450d0f333eaaeee45b36ef24a15f43eb8669be2e973a45e7656af4f6f2",
+        "run-0143-replay": "0bcc754d7de5909918d60283902677858a0b58e5b9e6800c18e9863547717711"
+      },
+      "counts": {
+        "adapter_calls": 62,
+        "candidate_rows": 48,
+        "dispatches": 62,
+        "missing_usage": 0,
+        "outcomes": {
+          "blocked": 2,
+          "fail": 19,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 2,
+          "done": 61,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "86420d95367327a2392c2d902bdf9d4d63ea60050871746f8661798ae10077d6",
+      "lost_response": "pilot-002/codex/review-X",
+      "report_sha256": "38e2b4f229b5089e517e51a3b8857adbaf5271eb000d1bdf23e9c20fb954e17d",
+      "scenario": "lost-result",
+      "seed": 143,
+      "snapshot_sha256": "9e2da20665ee3b80d3dbdad91e36c96230df5c5cb58b0c11950eb47ff8792752",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-001",
+        "pilot-002"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0029": "657e4b5c68713d575847bbca79134cd3041e339ba2f1d9a222d7995d9c6bc4b5",
+        "run-0029-replay": "c3348487e1c7e232e87ceff310f3d42ea310fd1e294a505c221b1732c4c73e6b"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "5dafe00f8caafdc34d603db86f27d21f985ffd8f2a65bbbb6f035ba83d06f1e4",
+      "lost_response": null,
+      "report_sha256": "6c17340cb60eb6b250f7a25c68ef38887478f9e42f1b272358197b1e1a3cabba",
+      "scenario": "healthy",
+      "seed": 29,
+      "snapshot_sha256": "0581e6cea4716ea2031e1154c4403e4b7e1535711b30a22ac82dec2557b7e472",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-002",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/codex/review-S",
+      "audit_sha256": {
+        "run-0049": "1c5549611087e9ddedb14f9ed887726dacf0d077e2926c53d7d2f50aeae08120",
+        "run-0049-replay": "7fe363848f77e19245a61329f26ef232b71e30f4e9591ee2d0e96ddfdce43da9"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "pass": 28
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 64
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "59db2bf7167d71b57f99bf367a136372a099c846909848e4847169911941223b",
+      "lost_response": null,
+      "report_sha256": "637c75f979049bbd7499d66d37458333d8d66d6e74224d4fe6ca70bf5ff9108a",
+      "scenario": "saved-review",
+      "seed": 49,
+      "snapshot_sha256": "cd8973c95f00abcd2f8bf531733e1baaf94586d608c271b70219731614cac188",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-002",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0056": "0ab32fd0e020a50009012b1c2bca1b0a7671902d2d65c92de894992fa0a11316",
+        "run-0056-replay": "02cb198e3a951ce31e1b76c1f92fa86032a28e28f553dbd8c2bbf8b2d605b03c"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 17,
+          "invalid": 1,
+          "pass": 22,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/codex/X": "missing-usage",
+        "pilot-002/claude/XF": "unavailable",
+        "pilot-003/claude/review-X": "invalid",
+        "pilot-004/codex/D": "timeout"
+      },
+      "job_order_sha256": "4ff2aeb50831fde0a41267027866232ed43736552aef1a7b4325ca76ded764f1",
+      "lost_response": null,
+      "report_sha256": "ecf7119aeb43c687a1c0bfb5c3f7dec22af0dc93a8aea86e5221228a8812613b",
+      "scenario": "mixed",
+      "seed": 56,
+      "snapshot_sha256": "2d976c8dcc446741d74e2cd07880f285b8d5ddb8a00422928e3b6a1594f112f1",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-002",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": "pilot-001/claude/review-X",
+      "audit_sha256": {
+        "run-0066": "b23b8045ffd1375b88d46e26895abc99bb6f4fa68b89afccfaa790d094131a69",
+        "run-0066-replay": "7edecd6b6e305946082d066e6424a573316ad62b6f4078ea1f8c8fe55e7040bf"
+      },
+      "counts": {
+        "adapter_calls": 53,
+        "candidate_rows": 48,
+        "dispatches": 55,
+        "missing_usage": 1,
+        "outcomes": {
+          "blocked": 7,
+          "fail": 16,
+          "invalid": 1,
+          "pass": 23,
+          "timeout": 1
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "blocked": 9,
+          "done": 52,
+          "invalid": 2,
+          "timeout": 1
+        }
+      },
+      "faults": {
+        "pilot-001/claude/R": "missing-usage",
+        "pilot-002/claude/S": "unavailable",
+        "pilot-003/codex/review-S": "invalid",
+        "pilot-004/claude/D": "timeout"
+      },
+      "job_order_sha256": "759496bb6c956beb93d3a0bd634ad3725d57ccf7217937936ca3c3f6de69e4b8",
+      "lost_response": null,
+      "report_sha256": "6dfcc9f3aaee43e7190cb850dcf3356b017495996c45771d77eba6e90d6fecb4",
+      "scenario": "mixed-saved-review",
+      "seed": 66,
+      "snapshot_sha256": "dd4491e4cba90759960765ec8857a4534e56de56c5197e5a8ded74e1c14b2a98",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-002",
+        "pilot-001"
+      ]
+    },
+    {
+      "after_commit": null,
+      "audit_sha256": {
+        "run-0070": "5d4680177c41ae0f0e4f7d6dd4176f9ec6414aa4b3a6033d3394b6a98efc90c9",
+        "run-0070-replay": "ad07cbd53d65a98dcdfa985a1723c5011b65dd496d70e48dcc534e5dc9b9931b"
+      },
+      "counts": {
+        "adapter_calls": 64,
+        "candidate_rows": 48,
+        "dispatches": 64,
+        "missing_usage": 0,
+        "outcomes": {
+          "fail": 20,
+          "invalid": 1,
+          "pass": 27
+        },
+        "scheduled_sessions": 64,
+        "scoring_steps": 4,
+        "states": {
+          "done": 63,
+          "invalid": 1
+        }
+      },
+      "faults": {},
+      "job_order_sha256": "7d92136e940e4d19fd293b8d16abaa5cd8d4dacc90848669c9effc0e75b9d939",
+      "lost_response": "pilot-001/claude/X",
+      "report_sha256": "7351134f1827f1dd733f2363d851551445d16d8b718d12b3b66ba7aa734bb348",
+      "scenario": "lost-result",
+      "seed": 70,
+      "snapshot_sha256": "046d6cb0a62d78b63c38484009978369dd667355bfd8f9df3df59bf48f03c3db",
+      "task_order": [
+        "pilot-004",
+        "pilot-003",
+        "pilot-002",
+        "pilot-001"
+      ]
+    }
+  ],
+  "distinct_schedules": 120,
+  "fixtures": {
+    "pilot-001": "seek",
+    "pilot-002": "inventory",
+    "pilot-003": "streak",
+    "pilot-004": "seek"
+  },
+  "live_sessions": 0,
+  "matched_replays": 120,
+  "mode": "scripted",
+  "primary": {
+    "adapter_calls": 7080,
+    "candidate_rows": 5760,
+    "completed_resumes": 120,
+    "dispatches": 7176,
+    "explicit_closures": 24,
+    "missing_usage": 48,
+    "outcomes": {
+      "blocked": 392,
+      "fail": 2211,
+      "invalid": 64,
+      "pass": 3045,
+      "timeout": 48
+    },
+    "post_commit_stops": 48,
+    "refused_resumes": 24,
+    "runs": 120,
+    "scheduled_sessions": 7680,
+    "scoring_steps": 480,
+    "states": {
+      "blocked": 504,
+      "done": 7008,
+      "invalid": 120,
+      "timeout": 48
+    }
+  },
+  "python": "3.12.16 (main, Nov 24 2026, 16:50:40) [Clang 23.1.3 ]",
+  "replay": {
+    "adapter_calls": 7080,
+    "candidate_rows": 5760,
+    "completed_resumes": 120,
+    "dispatches": 7176,
+    "explicit_closures": 24,
+    "missing_usage": 48,
+    "outcomes": {
+      "blocked": 392,
+      "fail": 2211,
+      "invalid": 64,
+      "pass": 3045,
+      "timeout": 48
+    },
+    "post_commit_stops": 0,
+    "refused_resumes": 24,
+    "runs": 120,
+    "scheduled_sessions": 7680,
+    "scoring_steps": 480,
+    "states": {
+      "blocked": 504,
+      "done": 7008,
+      "invalid": 120,
+      "timeout": 48
+    }
+  },
+  "scenarios": {
+    "healthy": 24,
+    "lost-result": 24,
+    "mixed": 24,
+    "mixed-saved-review": 24,
+    "saved-review": 24
+  },
+  "soak_sha256": "f69257a6766d253bc9699da6062e15f952a38824f0a02769081176b7b94ce0bf",
+  "sources": {
+    "analyze.py": "0495a53bd268f27479dc743e53a3d7db18a0159e99819c0f3ad20498699c7a99",
+    "coordinator.py": "a4591f96d577c827b593f91e2501ed058a8927db47a003e1dfeebc8b9b48d5e9",
+    "demo.py": "ac8963493cde22da3f481b43e11c6bc63eb98f8f5d89c57addc0e4a2066ed89c",
+    "fixtures/inventory/brief.md": "ea5e132b33a6f576736f65a8216f5fbafd2235fb39eb10a7dad1a51c3d9b4e98",
+    "fixtures/inventory/reference.py": "e315f01c57a084f03cf6c6822366195f14296ce94f41b2b39623b1481185793c",
+    "fixtures/inventory/target.py": "210c5cf7b05213bedb563d4ae9c35bed79779266995fe67b8b1d2e5e35f067bd",
+    "fixtures/inventory/test_hidden.py": "ac1d79e42eb030f446e7835701cd34c789afc2cfabd7b78f4547d1fdcc2c79c8",
+    "fixtures/inventory/test_visible.py": "d57f8681d595eb3f01619281ebfbaff303f1f1f4b7ac978aed1e6a3e77333942",
+    "fixtures/seek/brief.md": "c5cbf2c73a74af19bbe7fae664d237966b83b0fa0e53eb2b385bbf5a40a7edd1",
+    "fixtures/seek/partial.py": "9c45a612f52c21f5159a0a602afd413c3726ed0e50aa3bfae28200536669058a",
+    "fixtures/seek/reference.py": "6ecc64b8e8129b763883807065153dab5ad57fea4d57b89254a153e33db11902",
+    "fixtures/seek/target.py": "669a8840d1bf72cc3bb3bc2002ef029c3a0d329070defa9d6d9feb95e4f929bd",
+    "fixtures/seek/test_hidden.py": "a26c501599c9d41ade59f0be28035141d836ad4f483db450ce1c6eedf1aaac8b",
+    "fixtures/seek/test_visible.py": "2b2635025beb994ec9a9d086ddda0e9404a52fe26cc38a69fdaf4ad06398301e",
+    "fixtures/streak/brief.md": "c65fd6d3b344a2bff3b327ba13b4ba6677807a0bf3be730567e52e08b76cae7c",
+    "fixtures/streak/reference.py": "a4b812f70cfcef20e7d06c7a0a2b94b56272cd5813be12161327f11e1a85b941",
+    "fixtures/streak/target.py": "2d79cb4fdf843600f31ab64a3e1efa3ce88004ddb2786613ad4b9a348413902f",
+    "fixtures/streak/test_hidden.py": "ff835cd1d8faf262f0ee2be3fcffb44be2d3ac01542125927df7e903b542f427",
+    "fixtures/streak/test_visible.py": "8963fff05032524c28d675218814f76e0a65b7c5a85d2f35acf60f6af339169e",
+    "prompts/review.md": "2da074fa637593eb94be7e42b85325d8d03bc1eeaaa088e3df42fbe29c5f2992",
+    "prompts/revise.md": "228a1f43d8ba2491a13f5d2136903ca81b9ae48a2aa8541118ab4acd5e4f2e72",
+    "prompts/write.md": "86695ef716d75dd543393998dba7289797b3cb03a5d75f24c518eb8c925df174",
+    "run_store.py": "6499f90f4f0840597ad87da514a9f347cdf7286cecbd556a3e6dbbdba34edabe",
+    "schedule.py": "2d7bb8d3fc2b422286ba524c8818b5667c0d85c78b1e461c2f8ddd4a6c2896a5",
+    "scripted.py": "1edf6f2828d8b1c2a727c6777044e4be71ee2e2537e88e7611833b91e76de42a"
+  }
+}

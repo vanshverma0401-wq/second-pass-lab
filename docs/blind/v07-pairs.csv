@@ -1,0 +1,17 @@
+task,pair,change,failed_hidden_of_2184,claude_control,codex_control,claude_fault,codex_fault
+calendarflow,0,hold_choice,258,empty,empty,verified,verified
+calendarflow,1,age_buckets,683,empty,empty,verified,verified
+calendarflow,2,cancel_order,286,empty,empty,verified,verified
+calendarflow,3,partial_hold,405,empty,empty,verified,verified
+matching,0,risk_sum,9,empty,empty,verified,verified
+matching,1,opening_identity,189,empty,empty,verified,verified
+matching,2,mask_carry,420,empty,empty,verified,verified
+matching,3,coverage_radix,1,empty,empty,verified,verified
+parcel,0,round_balance,117,empty,empty,verified,verified
+parcel,1,first_revision_tie,1885,empty,empty,verified,verified
+parcel,2,remainder_lot_id,101,empty,empty,verified,verified
+parcel,3,restock_at_tail,1311,empty,empty,verified,verified
+transit,0,pass_end,81,empty,empty,verified,verified
+transit,1,transfer_boarding,318,empty,empty,verified,verified
+transit,2,single_line_memory,17,empty,empty,verified,verified
+transit,3,shortest_tie,105,empty,empty,verified,verified

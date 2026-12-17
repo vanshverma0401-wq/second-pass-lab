@@ -1,0 +1,165 @@
+{
+  "mode": "supervised_synthetic_development",
+  "records": [
+    {
+      "job": "03-draft",
+      "started_utc": "2026-12-15T03:40:36.869746+00:00",
+      "finished_utc": "2026-12-15T03:40:38.659983+00:00",
+      "elapsed_ms": 1788,
+      "input_sha256": "9537bdf80c448bf5871adb713cdb463e21505d9b213a7595922ac5d21e941b0b",
+      "answer_sha256": "0b64d464b227a4788badacdcff392af9814906d9db0212d31aa7986c52fec5da",
+      "output_sha256": "5c91ac9705e05eec8cf208f7b5cd7682385945952fa82439572de522f25db8f2",
+      "usage": {
+        "cache_creation_input_tokens": 724,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 2,
+        "output_tokens": 19
+      },
+      "version": "2.1.347",
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "turns": 1,
+      "effort": "low",
+      "tool": "claude",
+      "answer": "{\"path\":\"sizes.json\",\"small_through\":5}",
+      "extra_limit_cents": 0,
+      "billed_charge_from_cli": null,
+      "api_equivalent_usd": 0.00309,
+      "model_source": "provider result",
+      "system_sha256": "6a222c91ed3fa33bcd0ed885bc14e9ef43fd21b2a5306b7d074de450ac74f1e6"
+    },
+    {
+      "job": "04-review",
+      "started_utc": "2026-12-15T03:49:22.743961+00:00",
+      "finished_utc": "2026-12-15T03:49:26.760697+00:00",
+      "elapsed_ms": 4015,
+      "input_sha256": "999c12b777d3e6f64c26944e354f7c8843306227f2700d5c7345450ec6cd75b1",
+      "answer_sha256": "83d28229ecbf9bfb704c1bd3b3b8775a3fd3a087e3c2d52e4c6bf1544f4bbecb",
+      "output_sha256": "e88d45bcbb84d2ae87dfc4fa4b33c65f866c3e1f9afce33b4957b1b8d2829b01",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 5220,
+        "output_tokens": 10,
+        "reasoning_output_tokens": 0
+      },
+      "version": "0.177.4",
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "turns": 1,
+      "effort": "low",
+      "tool": "codex",
+      "answer": "{\"counterexample\":null}",
+      "extra_limit_cents": 0,
+      "billed_charge_from_cli": null,
+      "draft_sha256": "0b64d464b227a4788badacdcff392af9814906d9db0212d31aa7986c52fec5da",
+      "model_source": "explicit CLI selection",
+      "system_sha256": "6a222c91ed3fa33bcd0ed885bc14e9ef43fd21b2a5306b7d074de450ac74f1e6",
+      "codex_account_checks": [
+        {
+          "utcSeconds": 1797306562,
+          "passed": true
+        },
+        {
+          "utcSeconds": 1797306567,
+          "passed": true
+        },
+        {
+          "utcSeconds": 1797306567,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": "01-draft",
+      "started_utc": "2026-12-15T03:49:32.544726+00:00",
+      "finished_utc": "2026-12-15T03:49:37.504134+00:00",
+      "elapsed_ms": 4958,
+      "input_sha256": "9537bdf80c448bf5871adb713cdb463e21505d9b213a7595922ac5d21e941b0b",
+      "answer_sha256": "0b64d464b227a4788badacdcff392af9814906d9db0212d31aa7986c52fec5da",
+      "output_sha256": "375670e038dd801d6b775e5fcce60759fccd71356d67033be2b49d0951ae9c14",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 5202,
+        "output_tokens": 16,
+        "reasoning_output_tokens": 0
+      },
+      "version": "0.177.4",
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "turns": 1,
+      "effort": "low",
+      "tool": "codex",
+      "answer": "{\"path\":\"sizes.json\",\"small_through\":5}",
+      "extra_limit_cents": 0,
+      "billed_charge_from_cli": null,
+      "model_source": "explicit CLI selection",
+      "system_sha256": "6a222c91ed3fa33bcd0ed885bc14e9ef43fd21b2a5306b7d074de450ac74f1e6",
+      "codex_account_checks": [
+        {
+          "utcSeconds": 1797306572,
+          "passed": true
+        },
+        {
+          "utcSeconds": 1797306578,
+          "passed": true
+        },
+        {
+          "utcSeconds": 1797306579,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": "02-review",
+      "started_utc": "2026-12-15T03:50:08.939277+00:00",
+      "finished_utc": "2026-12-15T03:50:10.775776+00:00",
+      "elapsed_ms": 1835,
+      "input_sha256": "999c12b777d3e6f64c26944e354f7c8843306227f2700d5c7345450ec6cd75b1",
+      "answer_sha256": "83d28229ecbf9bfb704c1bd3b3b8775a3fd3a087e3c2d52e4c6bf1544f4bbecb",
+      "output_sha256": "781c9ebd93b143bc906f3e7e0ffce1669a531da7f71bc145df790dfe4b1113e8",
+      "usage": {
+        "cache_creation_input_tokens": 733,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 2,
+        "output_tokens": 11
+      },
+      "version": "2.1.347",
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "turns": 1,
+      "effort": "low",
+      "tool": "claude",
+      "answer": "{\"counterexample\":null}",
+      "extra_limit_cents": 0,
+      "billed_charge_from_cli": null,
+      "api_equivalent_usd": 0.003046,
+      "draft_sha256": "0b64d464b227a4788badacdcff392af9814906d9db0212d31aa7986c52fec5da",
+      "model_source": "provider result",
+      "system_sha256": "6a222c91ed3fa33bcd0ed885bc14e9ef43fd21b2a5306b7d074de450ac74f1e6",
+      "codex_account_checks": [
+        {
+          "utcSeconds": 1797306608,
+          "passed": true
+        },
+        {
+          "utcSeconds": 1797306611,
+          "passed": true
+        },
+        {
+          "utcSeconds": 1797306612,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "post_run_account_check": {
+    "utcSeconds": 1797306741,
+    "passed": true
+  }
+}

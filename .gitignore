@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+run-*/
+private/
+*.sqlite*
+my-plan.json
+my-scorecard.csv
+
+.venv/

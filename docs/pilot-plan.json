@@ -1,0 +1,1909 @@
+{
+  "schema_version": 1,
+  "mode": "plan_only",
+  "seed": 17,
+  "task_order": [
+    "pilot-001",
+    "pilot-003",
+    "pilot-002",
+    "pilot-004"
+  ],
+  "summary": {
+    "tasks": 4,
+    "agent_sessions": 64,
+    "candidate_patches": 48,
+    "scoring_markers": 4,
+    "seconds_cap_per_session": 300
+  },
+  "codebook": {
+    "D": "Frozen initial draft",
+    "R": "Fresh revision of D with no reviewer feedback",
+    "S": "Fresh revision of D with raw same-stack review",
+    "SF": "Fresh revision of D with filtered same-stack review",
+    "X": "Fresh revision of D with raw cross-stack review",
+    "XF": "Fresh revision of D with filtered cross-stack review"
+  },
+  "notes": [
+    "IDs represent planned synthetic tasks and artifacts. No files or hashes are generated.",
+    "Counts measure planned agent sessions. API request counts and prices are unknown.",
+    "This plan makes no model calls, executes no jobs and scores no patches.",
+    "Run in array order. Freeze each artifact and record its SHA-256 before reuse.",
+    "Pass only resolved input contents to agents. Hide source IDs, routes and agent names.",
+    "Raw and filtered views share one immutable review. Apply the fixed filter offline.",
+    "Only the isolated scorer receives hidden tests after all task outputs are locked."
+  ],
+  "jobs": [
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/codex/D",
+      "kind": "draft",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "D",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-001/codex/D/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/claude/D",
+      "kind": "draft",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "D",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-001/claude/D/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/codex/review-S",
+      "kind": "review",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-001/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-001/codex/review-S/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/claude/review-S",
+      "kind": "review",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-001/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-001/claude/review-S/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/claude/review-X",
+      "kind": "review",
+      "writer": "claude",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-001/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-001/claude/review-X/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/codex/review-X",
+      "kind": "review",
+      "writer": "codex",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-001/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-001/codex/review-X/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/claude/S",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "S",
+      "review_id": "pilot-001/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/claude/D",
+        "pilot-001/claude/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/claude/D/patch",
+        "feedback": {
+          "source": "pilot-001/claude/review-S/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-001/claude/S/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/claude/SF",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "SF",
+      "review_id": "pilot-001/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/claude/D",
+        "pilot-001/claude/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/claude/D/patch",
+        "feedback": {
+          "source": "pilot-001/claude/review-S/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-001/claude/SF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/codex/XF",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "XF",
+      "review_id": "pilot-001/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/codex/D",
+        "pilot-001/codex/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/codex/D/patch",
+        "feedback": {
+          "source": "pilot-001/codex/review-X/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-001/codex/XF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/codex/SF",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "SF",
+      "review_id": "pilot-001/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/codex/D",
+        "pilot-001/codex/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/codex/D/patch",
+        "feedback": {
+          "source": "pilot-001/codex/review-S/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-001/codex/SF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/claude/X",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "X",
+      "review_id": "pilot-001/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/claude/D",
+        "pilot-001/claude/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/claude/D/patch",
+        "feedback": {
+          "source": "pilot-001/claude/review-X/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-001/claude/X/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/claude/R",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "R",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-001/claude/R/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/claude/XF",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "XF",
+      "review_id": "pilot-001/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/claude/D",
+        "pilot-001/claude/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/claude/D/patch",
+        "feedback": {
+          "source": "pilot-001/claude/review-X/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-001/claude/XF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/codex/X",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "X",
+      "review_id": "pilot-001/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/codex/D",
+        "pilot-001/codex/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/codex/D/patch",
+        "feedback": {
+          "source": "pilot-001/codex/review-X/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-001/codex/X/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/codex/R",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "R",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-001/codex/R/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/codex/S",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "S",
+      "review_id": "pilot-001/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-001/codex/D",
+        "pilot-001/codex/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-001/brief",
+        "base": "pilot-001/base",
+        "public_tests": "pilot-001/public-tests",
+        "draft": "pilot-001/codex/D/patch",
+        "feedback": {
+          "source": "pilot-001/codex/review-S/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-001/codex/S/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-001",
+      "job_id": "pilot-001/score",
+      "kind": "score",
+      "writer": null,
+      "stack": null,
+      "fresh_session": false,
+      "route": null,
+      "review_id": null,
+      "seconds_cap": null,
+      "depends_on": [
+        "pilot-001/codex/D",
+        "pilot-001/claude/D",
+        "pilot-001/codex/review-S",
+        "pilot-001/claude/review-S",
+        "pilot-001/claude/review-X",
+        "pilot-001/codex/review-X",
+        "pilot-001/claude/S",
+        "pilot-001/claude/SF",
+        "pilot-001/codex/XF",
+        "pilot-001/codex/SF",
+        "pilot-001/claude/X",
+        "pilot-001/claude/R",
+        "pilot-001/claude/XF",
+        "pilot-001/codex/X",
+        "pilot-001/codex/R",
+        "pilot-001/codex/S"
+      ],
+      "inputs": {
+        "patches": [
+          "pilot-001/codex/D/patch",
+          "pilot-001/claude/D/patch",
+          "pilot-001/claude/S/patch",
+          "pilot-001/claude/SF/patch",
+          "pilot-001/codex/XF/patch",
+          "pilot-001/codex/SF/patch",
+          "pilot-001/claude/X/patch",
+          "pilot-001/claude/R/patch",
+          "pilot-001/claude/XF/patch",
+          "pilot-001/codex/X/patch",
+          "pilot-001/codex/R/patch",
+          "pilot-001/codex/S/patch"
+        ],
+        "hidden_tests": "pilot-001/sealed-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-001/scores",
+        "kind": "scorecard"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/codex/D",
+      "kind": "draft",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "D",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-003/codex/D/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/claude/D",
+      "kind": "draft",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "D",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-003/claude/D/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/claude/review-S",
+      "kind": "review",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-003/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-003/claude/review-S/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/codex/review-S",
+      "kind": "review",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-003/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-003/codex/review-S/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/claude/review-X",
+      "kind": "review",
+      "writer": "claude",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-003/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-003/claude/review-X/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/codex/review-X",
+      "kind": "review",
+      "writer": "codex",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-003/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-003/codex/review-X/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/claude/XF",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "XF",
+      "review_id": "pilot-003/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/claude/D",
+        "pilot-003/claude/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/claude/D/patch",
+        "feedback": {
+          "source": "pilot-003/claude/review-X/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-003/claude/XF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/codex/R",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "R",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-003/codex/R/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/claude/S",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "S",
+      "review_id": "pilot-003/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/claude/D",
+        "pilot-003/claude/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/claude/D/patch",
+        "feedback": {
+          "source": "pilot-003/claude/review-S/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-003/claude/S/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/codex/S",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "S",
+      "review_id": "pilot-003/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/codex/D",
+        "pilot-003/codex/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/codex/D/patch",
+        "feedback": {
+          "source": "pilot-003/codex/review-S/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-003/codex/S/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/claude/X",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "X",
+      "review_id": "pilot-003/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/claude/D",
+        "pilot-003/claude/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/claude/D/patch",
+        "feedback": {
+          "source": "pilot-003/claude/review-X/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-003/claude/X/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/codex/XF",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "XF",
+      "review_id": "pilot-003/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/codex/D",
+        "pilot-003/codex/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/codex/D/patch",
+        "feedback": {
+          "source": "pilot-003/codex/review-X/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-003/codex/XF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/claude/R",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "R",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-003/claude/R/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/claude/SF",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "SF",
+      "review_id": "pilot-003/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/claude/D",
+        "pilot-003/claude/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/claude/D/patch",
+        "feedback": {
+          "source": "pilot-003/claude/review-S/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-003/claude/SF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/codex/X",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "X",
+      "review_id": "pilot-003/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/codex/D",
+        "pilot-003/codex/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/codex/D/patch",
+        "feedback": {
+          "source": "pilot-003/codex/review-X/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-003/codex/X/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/codex/SF",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "SF",
+      "review_id": "pilot-003/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-003/codex/D",
+        "pilot-003/codex/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-003/brief",
+        "base": "pilot-003/base",
+        "public_tests": "pilot-003/public-tests",
+        "draft": "pilot-003/codex/D/patch",
+        "feedback": {
+          "source": "pilot-003/codex/review-S/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-003/codex/SF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-003",
+      "job_id": "pilot-003/score",
+      "kind": "score",
+      "writer": null,
+      "stack": null,
+      "fresh_session": false,
+      "route": null,
+      "review_id": null,
+      "seconds_cap": null,
+      "depends_on": [
+        "pilot-003/codex/D",
+        "pilot-003/claude/D",
+        "pilot-003/claude/review-S",
+        "pilot-003/codex/review-S",
+        "pilot-003/claude/review-X",
+        "pilot-003/codex/review-X",
+        "pilot-003/claude/XF",
+        "pilot-003/codex/R",
+        "pilot-003/claude/S",
+        "pilot-003/codex/S",
+        "pilot-003/claude/X",
+        "pilot-003/codex/XF",
+        "pilot-003/claude/R",
+        "pilot-003/claude/SF",
+        "pilot-003/codex/X",
+        "pilot-003/codex/SF"
+      ],
+      "inputs": {
+        "patches": [
+          "pilot-003/codex/D/patch",
+          "pilot-003/claude/D/patch",
+          "pilot-003/claude/XF/patch",
+          "pilot-003/codex/R/patch",
+          "pilot-003/claude/S/patch",
+          "pilot-003/codex/S/patch",
+          "pilot-003/claude/X/patch",
+          "pilot-003/codex/XF/patch",
+          "pilot-003/claude/R/patch",
+          "pilot-003/claude/SF/patch",
+          "pilot-003/codex/X/patch",
+          "pilot-003/codex/SF/patch"
+        ],
+        "hidden_tests": "pilot-003/sealed-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-003/scores",
+        "kind": "scorecard"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/claude/D",
+      "kind": "draft",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "D",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-002/claude/D/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/codex/D",
+      "kind": "draft",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "D",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-002/codex/D/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/claude/review-S",
+      "kind": "review",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-002/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-002/claude/review-S/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/codex/review-S",
+      "kind": "review",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-002/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-002/codex/review-S/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/codex/review-X",
+      "kind": "review",
+      "writer": "codex",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-002/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-002/codex/review-X/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/claude/review-X",
+      "kind": "review",
+      "writer": "claude",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-002/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-002/claude/review-X/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/claude/X",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "X",
+      "review_id": "pilot-002/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/claude/D",
+        "pilot-002/claude/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/claude/D/patch",
+        "feedback": {
+          "source": "pilot-002/claude/review-X/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-002/claude/X/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/codex/S",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "S",
+      "review_id": "pilot-002/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/codex/D",
+        "pilot-002/codex/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/codex/D/patch",
+        "feedback": {
+          "source": "pilot-002/codex/review-S/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-002/codex/S/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/codex/R",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "R",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-002/codex/R/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/claude/SF",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "SF",
+      "review_id": "pilot-002/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/claude/D",
+        "pilot-002/claude/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/claude/D/patch",
+        "feedback": {
+          "source": "pilot-002/claude/review-S/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-002/claude/SF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/codex/XF",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "XF",
+      "review_id": "pilot-002/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/codex/D",
+        "pilot-002/codex/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/codex/D/patch",
+        "feedback": {
+          "source": "pilot-002/codex/review-X/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-002/codex/XF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/codex/X",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "X",
+      "review_id": "pilot-002/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/codex/D",
+        "pilot-002/codex/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/codex/D/patch",
+        "feedback": {
+          "source": "pilot-002/codex/review-X/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-002/codex/X/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/claude/R",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "R",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-002/claude/R/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/codex/SF",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "SF",
+      "review_id": "pilot-002/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/codex/D",
+        "pilot-002/codex/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/codex/D/patch",
+        "feedback": {
+          "source": "pilot-002/codex/review-S/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-002/codex/SF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/claude/XF",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "XF",
+      "review_id": "pilot-002/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/claude/D",
+        "pilot-002/claude/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/claude/D/patch",
+        "feedback": {
+          "source": "pilot-002/claude/review-X/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-002/claude/XF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/claude/S",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "S",
+      "review_id": "pilot-002/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-002/claude/D",
+        "pilot-002/claude/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-002/brief",
+        "base": "pilot-002/base",
+        "public_tests": "pilot-002/public-tests",
+        "draft": "pilot-002/claude/D/patch",
+        "feedback": {
+          "source": "pilot-002/claude/review-S/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-002/claude/S/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-002",
+      "job_id": "pilot-002/score",
+      "kind": "score",
+      "writer": null,
+      "stack": null,
+      "fresh_session": false,
+      "route": null,
+      "review_id": null,
+      "seconds_cap": null,
+      "depends_on": [
+        "pilot-002/claude/D",
+        "pilot-002/codex/D",
+        "pilot-002/claude/review-S",
+        "pilot-002/codex/review-S",
+        "pilot-002/codex/review-X",
+        "pilot-002/claude/review-X",
+        "pilot-002/claude/X",
+        "pilot-002/codex/S",
+        "pilot-002/codex/R",
+        "pilot-002/claude/SF",
+        "pilot-002/codex/XF",
+        "pilot-002/codex/X",
+        "pilot-002/claude/R",
+        "pilot-002/codex/SF",
+        "pilot-002/claude/XF",
+        "pilot-002/claude/S"
+      ],
+      "inputs": {
+        "patches": [
+          "pilot-002/claude/D/patch",
+          "pilot-002/codex/D/patch",
+          "pilot-002/claude/X/patch",
+          "pilot-002/codex/S/patch",
+          "pilot-002/codex/R/patch",
+          "pilot-002/claude/SF/patch",
+          "pilot-002/codex/XF/patch",
+          "pilot-002/codex/X/patch",
+          "pilot-002/claude/R/patch",
+          "pilot-002/codex/SF/patch",
+          "pilot-002/claude/XF/patch",
+          "pilot-002/claude/S/patch"
+        ],
+        "hidden_tests": "pilot-002/sealed-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-002/scores",
+        "kind": "scorecard"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/codex/D",
+      "kind": "draft",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "D",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-004/codex/D/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/claude/D",
+      "kind": "draft",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "D",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-004/claude/D/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/claude/review-S",
+      "kind": "review",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-004/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-004/claude/review-S/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/codex/review-X",
+      "kind": "review",
+      "writer": "codex",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-004/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-004/codex/review-X/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/claude/review-X",
+      "kind": "review",
+      "writer": "claude",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-004/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-004/claude/review-X/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/codex/review-S",
+      "kind": "review",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": null,
+      "review_id": "pilot-004/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-004/codex/review-S/review",
+        "kind": "review"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/claude/X",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "X",
+      "review_id": "pilot-004/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/claude/D",
+        "pilot-004/claude/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/claude/D/patch",
+        "feedback": {
+          "source": "pilot-004/claude/review-X/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-004/claude/X/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/codex/SF",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "SF",
+      "review_id": "pilot-004/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/codex/D",
+        "pilot-004/codex/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/codex/D/patch",
+        "feedback": {
+          "source": "pilot-004/codex/review-S/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-004/codex/SF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/claude/S",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "S",
+      "review_id": "pilot-004/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/claude/D",
+        "pilot-004/claude/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/claude/D/patch",
+        "feedback": {
+          "source": "pilot-004/claude/review-S/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-004/claude/S/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/codex/S",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "S",
+      "review_id": "pilot-004/codex/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/codex/D",
+        "pilot-004/codex/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/codex/D/patch",
+        "feedback": {
+          "source": "pilot-004/codex/review-S/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-004/codex/S/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/codex/X",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "X",
+      "review_id": "pilot-004/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/codex/D",
+        "pilot-004/codex/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/codex/D/patch",
+        "feedback": {
+          "source": "pilot-004/codex/review-X/review",
+          "view": "raw"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-004/codex/X/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/claude/SF",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "SF",
+      "review_id": "pilot-004/claude/review-S",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/claude/D",
+        "pilot-004/claude/review-S"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/claude/D/patch",
+        "feedback": {
+          "source": "pilot-004/claude/review-S/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-004/claude/SF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/codex/XF",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "XF",
+      "review_id": "pilot-004/codex/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/codex/D",
+        "pilot-004/codex/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/codex/D/patch",
+        "feedback": {
+          "source": "pilot-004/codex/review-X/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-004/codex/XF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/claude/R",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "R",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/claude/D"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/claude/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-004/claude/R/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/claude/XF",
+      "kind": "revision",
+      "writer": "claude",
+      "stack": "claude",
+      "fresh_session": true,
+      "route": "XF",
+      "review_id": "pilot-004/claude/review-X",
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/claude/D",
+        "pilot-004/claude/review-X"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/claude/D/patch",
+        "feedback": {
+          "source": "pilot-004/claude/review-X/review",
+          "view": "filtered"
+        }
+      },
+      "output": {
+        "artifact_id": "pilot-004/claude/XF/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/codex/R",
+      "kind": "revision",
+      "writer": "codex",
+      "stack": "codex",
+      "fresh_session": true,
+      "route": "R",
+      "review_id": null,
+      "seconds_cap": 300,
+      "depends_on": [
+        "pilot-004/codex/D"
+      ],
+      "inputs": {
+        "task": "pilot-004/brief",
+        "base": "pilot-004/base",
+        "public_tests": "pilot-004/public-tests",
+        "draft": "pilot-004/codex/D/patch"
+      },
+      "output": {
+        "artifact_id": "pilot-004/codex/R/patch",
+        "kind": "patch"
+      }
+    },
+    {
+      "task_id": "pilot-004",
+      "job_id": "pilot-004/score",
+      "kind": "score",
+      "writer": null,
+      "stack": null,
+      "fresh_session": false,
+      "route": null,
+      "review_id": null,
+      "seconds_cap": null,
+      "depends_on": [
+        "pilot-004/codex/D",
+        "pilot-004/claude/D",
+        "pilot-004/claude/review-S",
+        "pilot-004/codex/review-X",
+        "pilot-004/claude/review-X",
+        "pilot-004/codex/review-S",
+        "pilot-004/claude/X",
+        "pilot-004/codex/SF",
+        "pilot-004/claude/S",
+        "pilot-004/codex/S",
+        "pilot-004/codex/X",
+        "pilot-004/claude/SF",
+        "pilot-004/codex/XF",
+        "pilot-004/claude/R",
+        "pilot-004/claude/XF",
+        "pilot-004/codex/R"
+      ],
+      "inputs": {
+        "patches": [
+          "pilot-004/codex/D/patch",
+          "pilot-004/claude/D/patch",
+          "pilot-004/claude/X/patch",
+          "pilot-004/codex/SF/patch",
+          "pilot-004/claude/S/patch",
+          "pilot-004/codex/S/patch",
+          "pilot-004/codex/X/patch",
+          "pilot-004/claude/SF/patch",
+          "pilot-004/codex/XF/patch",
+          "pilot-004/claude/R/patch",
+          "pilot-004/claude/XF/patch",
+          "pilot-004/codex/R/patch"
+        ],
+        "hidden_tests": "pilot-004/sealed-tests"
+      },
+      "output": {
+        "artifact_id": "pilot-004/scores",
+        "kind": "scorecard"
+      }
+    }
+  ]
+}

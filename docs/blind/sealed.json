@@ -1,0 +1,93 @@
+{
+  "note": "Fingerprints of the 16 second-wave program pairs that were qualified and scheduled but never reviewed. The programs, the descriptions of their faults and the failing inputs recorded at qualification are withheld from the public edition so that they stay usable as unseen test material. See docs/PUBLIC-EDITION.md.",
+  "tasks": {
+    "calendarflow": [
+      {
+        "control": "f4103a733d136d2d6dfc0840160863622e92cb22cca1e1e70f54a10724737d61",
+        "fault": "2dc7ef387403f5f23d8a9b773b39c523488ee658780ec41d0e21f5fe11fe7c84",
+        "pair": 4
+      },
+      {
+        "control": "1b160c6220b6fc82c2b441cf94f5f7f94f52cc8993f3e730f48967975fa199b7",
+        "fault": "719da3d231dba14eec54ec7cd5d896f37c6ab2e3ebc8d8029f0a3106d0244048",
+        "pair": 5
+      },
+      {
+        "control": "f0585a2820749deda2fcd035de36c4572c6917239e938e6856fa64472b70f8e9",
+        "fault": "4bcc7f7f56562a43a88419b957adab3a9f5d1b457f0afef72be314503caf97de",
+        "pair": 6
+      },
+      {
+        "control": "e949cc5eed16275070e014c99f1629eaab419d433b06cdd59d3eceb32b448e08",
+        "fault": "58ecbe491d70d9007316f7a4d32153d94c3566dd949d5787823bd9eca122d415",
+        "pair": 7
+      }
+    ],
+    "matching": [
+      {
+        "control": "90585a6e28e54cbf6af65b70d8c26997fa30e7ced7b2b8efdbd9fccdc6016af1",
+        "fault": "4d1a6ca07d2e98d3765124b07d16d4f3d514f706dfeb5df795e2e878d68fab3d",
+        "pair": 4
+      },
+      {
+        "control": "68bc89dc90d5b1cf889c3a7fd8b3169f4c7e9108ae5281d43a6f91dc4e1f8695",
+        "fault": "8a3e5febfd7561450ec2aed5840e5095eb9a2f95706e07ec0d811153b5c361bf",
+        "pair": 5
+      },
+      {
+        "control": "fbc52ef960ad6c621174529c775a75511381555bd16998b0e018240fd543cc21",
+        "fault": "a34fffb874179bd0619f797c7889e71f68a26ae7e75c72c2b3ad72d23a211b4c",
+        "pair": 6
+      },
+      {
+        "control": "c82d205ac72241faca28ae9af4f3a647256a675eebc48c8a0e0872b2234076f5",
+        "fault": "94971cf1d67b7b56b58ee8c323793f078399b9886fb40f3d760e16dce6bd104c",
+        "pair": 7
+      }
+    ],
+    "parcel": [
+      {
+        "control": "01b25a18426810d8ff7cdf5949632c259f4b0c1af42ed3075bbe8b06ad4bfdae",
+        "fault": "cce9a09ed47eedd63183e593c16b3c847780cb8cef4475401905583f902fcbf3",
+        "pair": 4
+      },
+      {
+        "control": "5f783b6a3597d38d603d7adfebb2fb031a6659a54086dba7cc4243a16213a332",
+        "fault": "3baef30b3dbfe1b8ce430d0559958d7157a936c4b2f10c8f98b45a5ddde24728",
+        "pair": 5
+      },
+      {
+        "control": "194342255788a7290a7a291b3725560593302006aafda17d76c2aa9bde46632a",
+        "fault": "084a7511acb732c6985f9492794309b59a1deb19dd669728398bfc7c7756bc27",
+        "pair": 6
+      },
+      {
+        "control": "ca0ac205e5eaea42eac46ccde07d343f8952c2c6bd2a05b39bc28d103116f85e",
+        "fault": "06392fc47b2504646bedd78f63f79dee066d219cb839fadbcfed6822134ea3a0",
+        "pair": 7
+      }
+    ],
+    "transit": [
+      {
+        "control": "713b1ab56d5e5d52e22084a50cd182b6100546bddb2bd328ac2b4a254097e7a2",
+        "fault": "497fdb6ec69d19fc2d89b6ab9231575e967460736860a3f2f8d4db13fc6b1518",
+        "pair": 4
+      },
+      {
+        "control": "b54460b7fd8a13284c4cf991a98b9c5aafd4b9944e0f888dcccb14853266568b",
+        "fault": "f1d07d683604cbede35b38e60558db54cfcbea4f666f76643aac504e1bc4310d",
+        "pair": 5
+      },
+      {
+        "control": "5c9fcec3ecbdb3a58eb46d32ef5576b2d683c17db5d346734883251503987416",
+        "fault": "3b5c538d82f5625801073ea0d921214e3c4af2801143bb25bbc9c672083b8d5e",
+        "pair": 6
+      },
+      {
+        "control": "0c048f18309207b566059ab613d773146672976db6d904fcef8c675a1ef6a643",
+        "fault": "3545803ddda7fb25ed3b8fe2c36b142c15fb30caabd44d9c822449aea41bccdd",
+        "pair": 7
+      }
+    ]
+  }
+}

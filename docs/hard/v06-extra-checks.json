@@ -1,0 +1,70 @@
+{
+  "generator_sha256": "4548a1f3f50793eb3b84f0fc8c52d5ae79bad6f2f9be6782cd73dd69ee6e275f",
+  "status": "Post hoc only. Excluded from the frozen analysis and extension decision.",
+  "tasks": {
+    "calendarflow": {
+      "bank_sha256": "ae8691e9dce2870c57f63b3b123a15e2d1d1dee43ab071493be279d7c1e87e01",
+      "drafts": {
+        "claude": {
+          "candidate_sha256": "0308d8dcde17312009daa806f29d3b1ad234f52aab06224020f002b30ef3dd8d",
+          "mismatches": 0
+        },
+        "codex": {
+          "candidate_sha256": "9e68f7b44333de6e4c42c282b35b2a7a41a7900f169b104b2ad84592295b33fe",
+          "mismatches": 0
+        }
+      },
+      "n": 128,
+      "overlap": 0,
+      "reference_mismatches": 0
+    },
+    "matching": {
+      "bank_sha256": "dfd44ecc23de38fd8c83b9d4c85ecd24da40062047a1b1c39a46e89d63737d86",
+      "drafts": {
+        "claude": {
+          "candidate_sha256": "38f40f726f8c4fc13c4c50b7bca0203a8578003d02212a2c62575b3fabe7406d",
+          "mismatches": 0
+        },
+        "codex": {
+          "candidate_sha256": "da295debaf2081d6d7bba2c32ed8a07273342d987aa22f170741b4cd007ff392",
+          "mismatches": 0
+        }
+      },
+      "n": 128,
+      "overlap": 0,
+      "reference_mismatches": 0
+    },
+    "parcel": {
+      "bank_sha256": "a0905cf889f8324ebb6631f3795b003228223c774b3f0372343528fb9bedee3e",
+      "drafts": {
+        "claude": {
+          "candidate_sha256": "1b81fea1b53f768b0d382c73ab88fabed2cbdfcfb5ddfa45a92f1d9b31c91677",
+          "mismatches": 0
+        },
+        "codex": {
+          "candidate_sha256": "49dc1a01bb21429aa6789b4f6f9799b443faba8d819f55c83ac446bec050b574",
+          "mismatches": 0
+        }
+      },
+      "n": 128,
+      "overlap": 0,
+      "reference_mismatches": 0
+    },
+    "transit": {
+      "bank_sha256": "e656159d31c996ad537541af0c8ac8db4bb0df7633012c205e789a290920a260",
+      "drafts": {
+        "claude": {
+          "candidate_sha256": "44dbc36324197f730a17be509eac2945ff20a69318862c4fd0482fc0f5b4669c",
+          "mismatches": 0
+        },
+        "codex": {
+          "candidate_sha256": "636aa89e3d86c2bce589b3b3f262f9bae892f8df2fa083ad418ff0b64eade02d",
+          "mismatches": 0
+        }
+      },
+      "n": 128,
+      "overlap": 0,
+      "reference_mismatches": 0
+    }
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "audit": {
+    "all_readings_above_floor": true,
+    "candidate_records": 48,
+    "commands_with_full_sample_second_inside": 34,
+    "commands_with_intermediate_samples_only_after_end": 19,
+    "complete": true,
+    "frozen_sources": 15,
+    "monitoring_samples": 220,
+    "outcomes": {
+      "blocked": 5,
+      "fail": 1,
+      "invalid": 1,
+      "pass": 41
+    },
+    "participant_states": {
+      "blocked": 7,
+      "done": 56,
+      "invalid": 1
+    },
+    "provider_elapsed_ms": 304890,
+    "scored_blocks": 4,
+    "sessions_missing_token_usage": 0,
+    "terminal_positions": 68,
+    "unique_sessions": 57
+  },
+  "cli_sha256": {
+    "claude": "5dc9dac5dede526b8c9fc7b8cceebc3c8b731f0bf705ba59b569897412894e57",
+    "codex": "f991064ea7a2557d663c68eacc5767a18cf5022217b7e2e0f3d30babcef99b9a"
+  },
+  "feedback": [
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-001/codex/review-S"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-001/codex/review-X"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-003/claude/review-S"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-003/codex/review-S"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-003/claude/review-X"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-003/codex/review-X"
+    },
+    {
+      "claims": 1,
+      "feedback_changed": false,
+      "forwarded": 1,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-002/claude/review-S"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-002/codex/review-S"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-002/codex/review-X"
+    },
+    {
+      "claims": 1,
+      "feedback_changed": false,
+      "forwarded": 1,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-002/claude/review-X"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-004/claude/review-S"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": true,
+      "prompt_changed": false,
+      "review": "pilot-004/codex/review-X"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": false,
+      "prompt_changed": false,
+      "review": "pilot-004/claude/review-X"
+    },
+    {
+      "claims": 0,
+      "feedback_changed": false,
+      "forwarded": 0,
+      "patch_changed": true,
+      "prompt_changed": false,
+      "review": "pilot-004/codex/review-S"
+    }
+  ],
+  "frozen": {
+    "analyze.py": "0495a53bd268f27479dc743e53a3d7db18a0159e99819c0f3ad20498699c7a99",
+    "demo.py": "ac8963493cde22da3f481b43e11c6bc63eb98f8f5d89c57addc0e4a2066ed89c",
+    "docs/STUDY.md": "ddf381df819882aef3d3d2138aa667121ff0af35c710d0b0cc7650e6ffebb072",
+    "docs/evidence/v05-admission.json": "0c5e4d48625442fd7465cf5eaa1096cb8263511afb8118a9a9a507ab1802438d",
+    "docs/pilot-plan.json": "e35de39120fdce34c2ff027c72a9c5b1fa90a90fc3ae470d303fbdd5a98fd3be",
+    "docs/review/independent.md": "ec54f082b2054d57707bf5cebddd2d668f19260475795f2b88c4a0749efcd121",
+    "docs/review/predictions.md": "167db9975e9cab92a6f9a62ff6a18c7f8fb2a5df59dff20f7ea2c04526276896",
+    "pilot_admission.py": "51e8d3b2e1cfebde2f233a61f0bd780f60d46a1e2a5ac2b760e14637c7789f83",
+    "pilot_io.py": "6e95d096b89a8acb1170c1850d1493f8b9ece8403f14a6bc956a9ba2e113b7c1",
+    "pilot_live.py": "6dd154158aab7418f9947745d0d4ae7c367b1f9ad6371dd07f4c2520a1d024b7",
+    "pilot_provider.py": "4921b38855d185702542b87aea48d3709d363d2fb91accf680007ff41b94730d",
+    "pilot_scoring.py": "1560a142aa288ad0157f63e5a895362e01483b6760a3de99b684e0a58ea88bf5",
+    "pilot_wasi.py": "a02dc5fe55020ef64661d49ad54f0fb40d9326db13dcf8985bdf797f53e4c1df",
+    "run_store.py": "6499f90f4f0840597ad87da514a9f347cdf7286cecbd556a3e6dbbdba34edabe",
+    "schedule.py": "2d7bb8d3fc2b422286ba524c8818b5667c0d85c78b1e461c2f8ddd4a6c2896a5"
+  },
+  "human_review": "pending",
+  "paired": {
+    "by_writer": {
+      "claude": {
+        "XF_only": 0,
+        "X_only": 0,
+        "arms": {
+          "D": {
+            "losses": 0,
+            "nonpass_to_pass": 0,
+            "operational_failures": 1,
+            "pass_to_nonpass": 0,
+            "passed": 2,
+            "regression_denominator": 0,
+            "regression_rate": null,
+            "repair_denominator": 0,
+            "repair_rate": null,
+            "repairs": 0,
+            "status": {
+              "blocked": 0,
+              "fail": 1,
+              "invalid": 1,
+              "pass": 2,
+              "timeout": 0
+            }
+          },
+          "R": {
+            "losses": 0,
+            "nonpass_to_pass": 1,
+            "operational_failures": 1,
+            "pass_to_nonpass": 0,
+            "passed": 3,
+            "regression_denominator": 2,
+            "regression_rate": 0.0,
+            "repair_denominator": 1,
+            "repair_rate": 1.0,
+            "repairs": 1,
+            "status": {
+              "blocked": 1,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 3,
+              "timeout": 0
+            }
+          },
+          "S": {
+            "losses": 0,
+            "nonpass_to_pass": 1,
+            "operational_failures": 1,
+            "pass_to_nonpass": 0,
+            "passed": 3,
+            "regression_denominator": 2,
+            "regression_rate": 0.0,
+            "repair_denominator": 1,
+            "repair_rate": 1.0,
+            "repairs": 1,
+            "status": {
+              "blocked": 1,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 3,
+              "timeout": 0
+            }
+          },
+          "SF": {
+            "losses": 0,
+            "nonpass_to_pass": 1,
+            "operational_failures": 1,
+            "pass_to_nonpass": 0,
+            "passed": 3,
+            "regression_denominator": 2,
+            "regression_rate": 0.0,
+            "repair_denominator": 1,
+            "repair_rate": 1.0,
+            "repairs": 1,
+            "status": {
+              "blocked": 1,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 3,
+              "timeout": 0
+            }
+          },
+          "X": {
+            "losses": 0,
+            "nonpass_to_pass": 1,
+            "operational_failures": 1,
+            "pass_to_nonpass": 0,
+            "passed": 3,
+            "regression_denominator": 2,
+            "regression_rate": 0.0,
+            "repair_denominator": 1,
+            "repair_rate": 1.0,
+            "repairs": 1,
+            "status": {
+              "blocked": 1,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 3,
+              "timeout": 0
+            }
+          },
+          "XF": {
+            "losses": 0,
+            "nonpass_to_pass": 1,
+            "operational_failures": 1,
+            "pass_to_nonpass": 0,
+            "passed": 3,
+            "regression_denominator": 2,
+            "regression_rate": 0.0,
+            "repair_denominator": 1,
+            "repair_rate": 1.0,
+            "repairs": 1,
+            "status": {
+              "blocked": 1,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 3,
+              "timeout": 0
+            }
+          }
+        }
+      },
+      "codex": {
+        "XF_only": 0,
+        "X_only": 0,
+        "arms": {
+          "D": {
+            "losses": 0,
+            "nonpass_to_pass": 0,
+            "operational_failures": 0,
+            "pass_to_nonpass": 0,
+            "passed": 4,
+            "regression_denominator": 0,
+            "regression_rate": null,
+            "repair_denominator": 0,
+            "repair_rate": null,
+            "repairs": 0,
+            "status": {
+              "blocked": 0,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 4,
+              "timeout": 0
+            }
+          },
+          "R": {
+            "losses": 0,
+            "nonpass_to_pass": 0,
+            "operational_failures": 0,
+            "pass_to_nonpass": 0,
+            "passed": 4,
+            "regression_denominator": 4,
+            "regression_rate": 0.0,
+            "repair_denominator": 0,
+            "repair_rate": null,
+            "repairs": 0,
+            "status": {
+              "blocked": 0,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 4,
+              "timeout": 0
+            }
+          },
+          "S": {
+            "losses": 0,
+            "nonpass_to_pass": 0,
+            "operational_failures": 0,
+            "pass_to_nonpass": 0,
+            "passed": 4,
+            "regression_denominator": 4,
+            "regression_rate": 0.0,
+            "repair_denominator": 0,
+            "repair_rate": null,
+            "repairs": 0,
+            "status": {
+              "blocked": 0,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 4,
+              "timeout": 0
+            }
+          },
+          "SF": {
+            "losses": 0,
+            "nonpass_to_pass": 0,
+            "operational_failures": 0,
+            "pass_to_nonpass": 0,
+            "passed": 4,
+            "regression_denominator": 4,
+            "regression_rate": 0.0,
+            "repair_denominator": 0,
+            "repair_rate": null,
+            "repairs": 0,
+            "status": {
+              "blocked": 0,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 4,
+              "timeout": 0
+            }
+          },
+          "X": {
+            "losses": 0,
+            "nonpass_to_pass": 0,
+            "operational_failures": 0,
+            "pass_to_nonpass": 0,
+            "passed": 4,
+            "regression_denominator": 4,
+            "regression_rate": 0.0,
+            "repair_denominator": 0,
+            "repair_rate": null,
+            "repairs": 0,
+            "status": {
+              "blocked": 0,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 4,
+              "timeout": 0
+            }
+          },
+          "XF": {
+            "losses": 0,
+            "nonpass_to_pass": 0,
+            "operational_failures": 0,
+            "pass_to_nonpass": 0,
+            "passed": 4,
+            "regression_denominator": 4,
+            "regression_rate": 0.0,
+            "repair_denominator": 0,
+            "repair_rate": null,
+            "repairs": 0,
+            "status": {
+              "blocked": 0,
+              "fail": 0,
+              "invalid": 0,
+              "pass": 4,
+              "timeout": 0
+            }
+          }
+        }
+      }
+    },
+    "descriptive_pp": {
+      "SF-S": 0,
+      "X-R": 0,
+      "X-S": 0,
+      "XF-D": 12.5
+    },
+    "note": "Exploratory only. Every non-pass counts as zero in contrasts. Repairs count fail to pass and losses count pass to fail. Rates are proportions of eligible drafts, null when undefined.",
+    "paired_task_deltas": {
+      "pilot-001": 0,
+      "pilot-002": 0,
+      "pilot-003": 0,
+      "pilot-004": 0
+    },
+    "primary_XF_minus_X_pp": 0,
+    "tasks": 4,
+    "unit": "task",
+    "warning": "Interval suppressed for <20 tasks or no paired variation. No inference from a pilot."
+  },
+  "protocol": "0.2",
+  "qualification_sha256": "e1fd6b8f9fcefa847f2b1a4613cae55684ab7962fcba5f25e5bb570f176d6792",
+  "replay": {
+    "pilot-001": {
+      "checked": 12309,
+      "distinct": 1,
+      "matching_replay": true,
+      "scoring_sha256": "481a6c1958d58e46bf0a8b15e7548ba1d75963b42a6c77d17819a2e07f4a369d"
+    },
+    "pilot-002": {
+      "checked": 35211,
+      "distinct": 3,
+      "matching_replay": true,
+      "scoring_sha256": "e0e627321b57fbcf6e7988a51031b844a68bc2ab6626d2786bf4d9c5dbd6fb7f"
+    },
+    "pilot-003": {
+      "checked": 24560,
+      "distinct": 2,
+      "matching_replay": true,
+      "scoring_sha256": "7a7827f04a08ee8af303a6e5e61b72b049d55db131dfaae674b5e7fed646e0da"
+    },
+    "pilot-004": {
+      "checked": 71406,
+      "distinct": 6,
+      "matching_replay": true,
+      "scoring_sha256": "c94afdd35d930545373db144cb826ca3b74077475d896f26b22859a3b6289bee"
+    }
+  },
+  "snapshot_sha256": "76f1a55373bf492d5db25e073d2ec25b2cf43cb1f2260e3025eed00513852c65",
+  "span_seconds": 618.186,
+  "tools": {
+    "claude": {
+      "billed_usd": null,
+      "elapsed_ms": 115864,
+      "requests": null,
+      "tokens": {
+        "cache_creation_input_tokens": 49274,
+        "cache_read_input_tokens": 33482,
+        "input_tokens": 52,
+        "output_tokens": 9604
+      },
+      "turns": 26
+    },
+    "codex": {
+      "billed_usd": null,
+      "elapsed_ms": 189026,
+      "requests": null,
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 12800,
+        "input_tokens": 208892,
+        "output_tokens": 3067,
+        "reasoning_output_tokens": 1123
+      },
+      "turns": 31
+    }
+  },
+  "usage": {
+    "allowed_extra_usd": 0,
+    "billed_usd": null,
+    "credits_unchanged": true,
+    "readings_above_floor": true
+  }
+}

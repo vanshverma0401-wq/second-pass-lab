@@ -1,0 +1,50 @@
+{
+  "dotenv-first": {
+    "after": {
+      "export_space": {
+        "different": 448,
+        "inputs": 448
+      },
+      "other": {
+        "different": 0,
+        "inputs": 3648
+      },
+      "result_sha256": "6adf272303b18edf23e02aa21e80aa64a7de74962f051fe68f7b036066fccbb7"
+    },
+    "before": {
+      "export_space": {
+        "different": 448,
+        "inputs": 448
+      },
+      "other": {
+        "different": 0,
+        "inputs": 3648
+      },
+      "result_sha256": "6adf272303b18edf23e02aa21e80aa64a7de74962f051fe68f7b036066fccbb7"
+    }
+  },
+  "dotenv-records": {
+    "after": {
+      "export_space": {
+        "different": 448,
+        "inputs": 448
+      },
+      "other": {
+        "different": 0,
+        "inputs": 3648
+      },
+      "result_sha256": "4931abae6c5bf24551be8893d28724b33ec3ee1843b88fa198717f27f0a57652"
+    },
+    "before": {
+      "export_space": {
+        "different": 448,
+        "inputs": 448
+      },
+      "other": {
+        "different": 0,
+        "inputs": 3648
+      },
+      "result_sha256": "20e5bb7aaa672587aa1c00c201cb97ca1cc79313f14494d2fc2af55babe5a428"
+    }
+  }
+}

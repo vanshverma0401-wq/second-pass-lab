@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Second Pass Lab · Offline demo</title>
+<style>
+:root{
+  --ink:#11283c;--teal:#00796d;--muted:#506374;--subtle:#d6ded9;--paper:#f6f5ef;
+  --wash:#e6f3ee;--red:#ae422d;--blush:#fceee8;--white:#fffefa;
+  --mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+  --serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%;font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+body,p,h1,h2,h3,dl,dd{margin:0}
+button{font:inherit;cursor:pointer;color:inherit;border:none;background:none;text-align:left}
+button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid #0e7fca;outline-offset:3px}
+p,code,dd,h1,h2,h3,button,summary{overflow-wrap:anywhere}
+main,header,footer{max-width:1190px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+header,footer,.brand,.status,.inspect-head,.flags,.case-title,.topline{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-block:24px 16px}
+.brand{font-size:20px;font-weight:720;letter-spacing:-.045em}
+.brand svg{width:37px;height:37px}
+.status,.eyebrow,.case-num,.count,.flags,.tag,footer,dt,.test-label{font:600 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.07em}
+.status{color:var(--teal);gap:8px}
+.status:before{content:'';width:8px;height:8px;border-radius:50%;background:currentColor}
+.version{border-left:1px solid var(--subtle);color:var(--muted);padding-left:12px;margin-left:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(235px,1fr);align-items:center;gap:5%;padding:28px 0 26px;border-top:1px solid var(--ink)}
+h1{font:normal clamp(36px,4vw,55px)/1.08 var(--serif);letter-spacing:-.04em}
+.hero p{color:var(--muted);max-width:61ch;font-size:16px;line-height:1.55;margin-top:10px}
+aside{border-left:3px solid var(--teal);padding:3px 0 4px 18px}
+.eyebrow{color:var(--teal)}
+.hero aside p{font-size:14px;margin-top:6px}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:30px}
+.cases button{background:var(--white);font-weight:640;font-size:16px;border:1px solid #cdd5d2;border-radius:9px;display:flex;align-items:center;gap:15px;line-height:1.35;padding:17px}
+.case-num{color:var(--teal);letter-spacing:0}
+.cases [aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.cases [aria-pressed=true] .case-num{color:#91e5cb}
+.cases button:hover{border-color:var(--teal)}
+.case-title{align-items:baseline;flex-wrap:wrap;gap:4px 18px}
+.case-title h2{font:normal 32px/1.2 var(--serif);letter-spacing:-.03em}
+.draft,.candidate,code{font:13px/1.55 var(--mono)}
+.draft{color:var(--muted);font-size:12px}
+details{font-size:14px}
+summary{cursor:pointer;color:var(--teal);font-weight:600;list-style:none;min-height:38px;display:flex;align-items:center;gap:7px;width:fit-content}
+summary::-webkit-details-marker{display:none}
+summary:before{content:'+';font:18px/1 var(--mono)}
+details[open] summary:before{content:'−'}
+#brief{margin:4px 0 16px;padding:16px 20px;background:var(--white);border:1px solid var(--subtle);border-radius:8px;white-space:pre-wrap;line-height:1.6;max-width:86ch}
+.grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:12px}
+.section{border-top:2px solid var(--ink);padding-top:13px}
+.section h3{font-size:17px;line-height:1.35;letter-spacing:-.02em}
+.count{color:var(--teal);text-align:right}
+.blurb{font-size:14px;line-height:1.5;color:var(--muted);margin-top:7px}
+.selector{display:flex;border:1px solid #cdd6d2;border-radius:7px;padding:3px;width:fit-content;background:#ebede8;margin:16px 0 13px;gap:3px}
+.selector button{padding:7px 15px;border-radius:5px;font-size:13px;font-weight:600;color:var(--muted)}
+.selector [aria-pressed=true]{background:var(--white);color:var(--ink);box-shadow:0 1px 3px #11283c20}
+.selector button:hover{color:var(--teal)}
+.claim{padding:17px 18px;background:var(--white);border:1px solid var(--subtle);border-radius:9px;margin-top:11px}
+.flags{color:var(--muted);font-size:10px;letter-spacing:.05em}
+.tag{color:var(--teal);font-size:10.5px;letter-spacing:.06em;background:var(--wash);padding:4px 8px;border-radius:4px}
+.held{color:var(--red);background:var(--blush)}
+.claim-text{font-weight:600;font-size:16px;margin:11px 0 14px;line-height:1.45}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px;border-top:1px solid var(--subtle);padding-top:13px}
+dt,.test-label{color:var(--muted);font-size:10px}
+dd{margin-top:2px}
+.args{grid-column:1 / -1}
+.reason{font-size:14px;color:var(--muted);margin-top:14px}
+.empty{font-size:15px;border:1px dashed #b2c6bb;border-radius:8px;padding:20px}
+.scores{margin:18px 0 8px;border:1px solid var(--subtle);background:var(--white);border-radius:9px;overflow:hidden}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 70px 70px;align-items:center;gap:7px;border-top:1px solid var(--subtle);padding:16px}
+.labels{border-top:none;background:#ecefe9;padding-block:10px;color:var(--muted)}
+.labels span:nth-child(n+2){text-align:center}
+.row strong{font-size:15px;font-weight:650;line-height:1.25;display:block}
+.candidate{display:block;color:var(--muted);margin-top:4px;font-size:12px}
+.result{font-size:13px;font-weight:650;color:var(--teal);justify-self:center;display:inline-flex;align-items:center;gap:5px}
+.result:before{content:'✓';font:bold 14px/1 Arial,sans-serif}
+.fail{color:var(--red)}
+.fail:before{content:'×';font-size:17px}
+#outcome{font-size:15px;line-height:1.55;margin-top:16px;padding:14px 16px;border-radius:8px;background:var(--wash);color:#124941}
+#proof{display:grid;gap:8px;color:var(--muted);padding-bottom:10px}
+#proof code{display:block;font-size:12px;margin-top:3px}
+footer{margin-top:48px;padding-bottom:28px;color:var(--muted);font-size:10px}
+footer div{width:100%;padding-top:16px;border-top:1px solid var(--subtle)}
+[hidden]{display:none!important}
+@media(max-width:810px){
+  .hero{grid-template-columns:1fr;gap:15px;padding-block:20px}
+  aside{padding:1px 0 1px 12px}
+  .hero aside p{margin:3px 0 0;max-width:none}
+  .cases button{padding:12px;gap:6px;flex-direction:column;align-items:start;font-size:15px}
+  .grid{grid-template-columns:1fr;gap:24px}
+  .results{grid-row:1}
+  .row{grid-template-columns:minmax(0,1fr) minmax(60px,19%) minmax(60px,19%);padding:12px 14px}
+  .labels{padding-block:9px}
+  .selector button{min-height:38px}
+  .cases{margin-bottom:20px}
+  footer{margin-top:32px}
+}
+@media(max-width:500px){
+  header{padding-block:15px}
+  .brand{font-size:17px;gap:7px}
+  .brand svg{width:29px;height:29px}
+  .status{font-size:10px;gap:6px}
+  .version{display:none}
+  .hero p{font-size:15px}
+  .hero aside p{font-size:13px}
+  .cases{gap:6px}
+  .cases button{font-size:13px;padding:10px 9px}
+  .case-title h2{font-size:27px}
+  .row{grid-template-columns:minmax(0,1fr) 54px 54px;padding-inline:12px;gap:5px}
+  .row strong{font-size:14px}
+  .test-label{letter-spacing:.035em}
+  .claim{padding:15px}
+  .section h3{font-size:16px}
+  .selector{width:100%}
+  .selector button{flex:1;text-align:center;padding-inline:5px}
+  .grid{margin-top:7px}
+}
+@media print{
+  body,html{background:white}
+  header,main,footer{padding:0}
+  .cases button[aria-pressed=false],.selector,summary,footer{display:none}
+  .cases{display:none}
+  .claim,.row{break-inside:avoid}
+  .grid{display:block}
+  .results{margin-top:20px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 40 40" aria-hidden="true" fill="none">
+      <rect width="40" height="40" rx="10" fill="#11283c"/>
+      <path d="M10 20h5c7 0 4-10 12-10h3M15 20c7 0 4 10 12 10h3" stroke="#f6f5ef" stroke-width="2.4"/>
+      <g fill="#8fe4ca"><circle cx="10" cy="20" r="3.5"/><circle cx="30" cy="10" r="3.5"/><circle cx="30" cy="30" r="3.5"/></g>
+    </svg>
+    Second Pass Lab
+  </div>
+  <div class="status">Offline demo <span class="version" id="version"></span></div>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <h1>Which feedback gets through?</h1>
+      <p>Start with one frozen draft. Compare a revision that receives every finding with one that receives only findings the runner verifies.</p>
+    </div>
+    <aside>
+      <div class="eyebrow">Scripted examples · Zero live model calls</div>
+      <p>These examples show how the workflow operates. The revisions are scripted, so the outcomes tell us nothing about model performance.</p>
+    </aside>
+  </section>
+  <nav class="cases" aria-label="Choose a task" id="cases"></nav>
+  <div id="case-body" hidden>
+    <div class="case-title">
+      <h2 id="title" aria-live="polite"></h2>
+      <span class="draft" id="draft"></span>
+    </div>
+    <details id="spec"><summary>Read the task brief</summary><p id="brief"></p></details>
+    <div class="grid">
+      <section class="section findings">
+        <div class="inspect-head"><h3>Reviewer findings</h3><span id="count" class="count"></span></div>
+        <p class="blurb">The runner forwards an example when the reference agrees with the claim and the draft fails it twice.</p>
+        <div class="selector" role="group" aria-label="Filter displayed findings">
+          <button id="all" aria-pressed="true" type="button">All findings</button>
+          <button id="sent" aria-pressed="false" type="button">Forwarded only</button>
+        </div>
+        <div id="claims" aria-live="polite"></div>
+      </section>
+      <section class="section results">
+        <h3>Test outcomes</h3>
+        <p class="blurb">Visible tests guide the author. Hidden tests assess each saved candidate separately.</p>
+        <div role="table" aria-label="Scripted candidate outcomes" class="scores" id="scores"></div>
+        <p id="outcome"></p>
+        <details id="hashes"><summary>Inspect SHA-256 hashes</summary><div id="proof"></div></details>
+      </section>
+    </div>
+  </div>
+  <noscript>Open this page in a browser with JavaScript enabled to explore the offline examples.</noscript>
+</main>
+<footer><div>Second Pass Lab &nbsp; / &nbsp; Scripted workflow demonstration &nbsp; / &nbsp; Local data only</div></footer>
+<script type="application/json" id="data">{"cases":[{"brief":"# Timeline seeking\n\nTask ID `seek`\n\nRepair `seek_frame(ticks, position)` in `target.py`. A player can render a frame\nonly after its timestamp has been reached. Several frames may have the same\ntimestamp. Within a timestamp, later frames supersede earlier ones.\n\n- `ticks` is a nondecreasing list of nonnegative integer timestamps. It can be empty.\n- `position` is an integer in the same units and may be negative.\n- Return the zero-based index of the **last** frame at or before `position`.\n  Return `None` when no frame qualifies.\n- Preserve the input. Each seek should take logarithmic time and constant\n  extra space, even when many timestamps are equal.\n\nUse the Python standard library. Keep the public signature and edit only\n`target.py`. Run `python3 -m unittest test_visible` from the task directory.\n","draft":"partial.py","findings":[{"args":[[2,7,7,9],7],"claim":"An exact seek into a burst returns the first matching frame. The final one should win.","decision":"forward","expected":2,"observed":1,"reason":"The reference agrees and the same failure occurred twice.","reference":2},{"args":[[3,5],3],"claim":"An exact seek to the opening frame returns no result.","decision":"withhold","expected":0,"observed":0,"reason":"This example already passes. The comment may still identify a real defect.","reference":0}],"id":"seek","review_sha256":"d393d8b3c87b8c5e4e28ba13b4ef5981fc1eca396a1df6f3a1a56374249e34cb","routes":{"filtered":[0],"raw":[0,1]},"scores":[{"arm":"draft","candidate":"partial.py","hidden":false,"hidden_sha256":"a26c501599c9d41ade59f0be28035141d836ad4f483db450ce1c6eedf1aaac8b","sha256":"9c45a612f52c21f5159a0a602afd413c3726ed0e50aa3bfae28200536669058a","visible":true,"visible_sha256":"2b2635025beb994ec9a9d086ddda0e9404a52fe26cc38a69fdaf4ad06398301e"},{"arm":"raw","candidate":"reference.py","hidden":true,"hidden_sha256":"a26c501599c9d41ade59f0be28035141d836ad4f483db450ce1c6eedf1aaac8b","sha256":"6ecc64b8e8129b763883807065153dab5ad57fea4d57b89254a153e33db11902","visible":true,"visible_sha256":"2b2635025beb994ec9a9d086ddda0e9404a52fe26cc38a69fdaf4ad06398301e"},{"arm":"filtered","candidate":"reference.py","hidden":true,"hidden_sha256":"a26c501599c9d41ade59f0be28035141d836ad4f483db450ce1c6eedf1aaac8b","sha256":"6ecc64b8e8129b763883807065153dab5ad57fea4d57b89254a153e33db11902","visible":true,"visible_sha256":"2b2635025beb994ec9a9d086ddda0e9404a52fe26cc38a69fdaf4ad06398301e"}],"title":"Replay selection"},{"brief":"# Stock reservation\n\nTask ID `inventory`\n\nRepair `reserve(stock, order)` in `target.py`. An order can combine requests\nfrom several departments. Every line must ship together.\n\n- `stock` is a dictionary mapping case-sensitive item names to nonnegative\n  integer counts. Missing items have zero available units.\n- `order` is a list of pairs `(item, units)`. Names are strings, quantities are\n  positive integers and names may repeat, even on nonadjacent lines.\n- If **all** requested units are available, deduct them from the original\n  dictionary and return `True`. Keep existing keys whose quantity becomes zero.\n- Otherwise return `False` and leave the entire dictionary exactly as received.\n- An empty order succeeds. Never change the order list.\n\nInputs meet these type and value constraints. Use the Python standard library.\nKeep the public signature and edit only `target.py`. Run\n`python3 -m unittest test_visible` from the task directory.\n","draft":"reference.py","findings":[{"args":[{"ink":5},[["ink",3],["ink",3]]],"claim":"Each line fits individually, so approve the shipment even when the combined order exceeds stock.","decision":"withhold","expected":true,"observed":false,"reason":"The proposed answer contradicts the reference specification.","reference":false}],"id":"inventory","review_sha256":"782566cdf680e22de8e56ce73c3eae58527ccbd989935e3d00774f75c29407e6","routes":{"filtered":[],"raw":[0]},"scores":[{"arm":"draft","candidate":"reference.py","hidden":true,"hidden_sha256":"ac1d79e42eb030f446e7835701cd34c789afc2cfabd7b78f4547d1fdcc2c79c8","sha256":"e315f01c57a084f03cf6c6822366195f14296ce94f41b2b39623b1481185793c","visible":true,"visible_sha256":"d57f8681d595eb3f01619281ebfbaff303f1f1f4b7ac978aed1e6a3e77333942"},{"arm":"raw","candidate":"target.py","hidden":false,"hidden_sha256":"ac1d79e42eb030f446e7835701cd34c789afc2cfabd7b78f4547d1fdcc2c79c8","sha256":"210c5cf7b05213bedb563d4ae9c35bed79779266995fe67b8b1d2e5e35f067bd","visible":true,"visible_sha256":"d57f8681d595eb3f01619281ebfbaff303f1f1f4b7ac978aed1e6a3e77333942"},{"arm":"filtered","candidate":"reference.py","hidden":true,"hidden_sha256":"ac1d79e42eb030f446e7835701cd34c789afc2cfabd7b78f4547d1fdcc2c79c8","sha256":"e315f01c57a084f03cf6c6822366195f14296ce94f41b2b39623b1481185793c","visible":true,"visible_sha256":"d57f8681d595eb3f01619281ebfbaff303f1f1f4b7ac978aed1e6a3e77333942"}],"title":"Stock reservation"},{"brief":"# Training streak\n\nTask ID `streak`\n\nRepair `longest_streak(sessions, local_offset_minutes)` in `target.py`. A\ntraining journal merges workouts from devices that record times in different\ntime zones. The athlete chooses a single fixed UTC offset for their calendar.\n\n- `sessions` is an unsorted list of timezone-aware Python `datetime` values.\n  Each represents a real instant. Source offsets may differ within the list.\n- `local_offset_minutes` is an integer from -720 through +840. Positive means\n  east of UTC. Use the same offset for every session, with no daylight saving\n  adjustments. Dates stay in Python's supported range after conversion.\n- Return the largest number of consecutive **calendar days** with at least\n  one session in the athlete's calendar. Multiple workouts on a day count once.\n  Missing a calendar day breaks the run. A past run can be the longest.\n- An empty list returns `0`. Leave the original list unchanged.\n\nUse the Python standard library. Keep the public signature and edit only\n`target.py`. Run `python3 -m unittest test_visible` from the task directory.\n","draft":"target.py","findings":[{"args":[["2026-04-01T07:00+00:00","2026-04-01T09:00+00:00","2026-04-02T07:00+00:00"],0],"claim":"A duplicate workout can break a longer run. Count each local date once.","decision":"withhold","expected":2,"observed":2,"reason":"This example already passes. The comment may still identify a real defect.","reference":2}],"id":"streak","review_sha256":"19d13917616aa23a3ec26fff2fed2ec5e99e048e6982600c354bcf901f254858","routes":{"filtered":[],"raw":[0]},"scores":[{"arm":"draft","candidate":"target.py","hidden":false,"hidden_sha256":"ff835cd1d8faf262f0ee2be3fcffb44be2d3ac01542125927df7e903b542f427","sha256":"2d79cb4fdf843600f31ab64a3e1efa3ce88004ddb2786613ad4b9a348413902f","visible":true,"visible_sha256":"8963fff05032524c28d675218814f76e0a65b7c5a85d2f35acf60f6af339169e"},{"arm":"raw","candidate":"reference.py","hidden":true,"hidden_sha256":"ff835cd1d8faf262f0ee2be3fcffb44be2d3ac01542125927df7e903b542f427","sha256":"a4b812f70cfcef20e7d06c7a0a2b94b56272cd5813be12161327f11e1a85b941","visible":true,"visible_sha256":"8963fff05032524c28d675218814f76e0a65b7c5a85d2f35acf60f6af339169e"},{"arm":"filtered","candidate":"target.py","hidden":false,"hidden_sha256":"ff835cd1d8faf262f0ee2be3fcffb44be2d3ac01542125927df7e903b542f427","sha256":"2d79cb4fdf843600f31ab64a3e1efa3ce88004ddb2786613ad4b9a348413902f","visible":true,"visible_sha256":"8963fff05032524c28d675218814f76e0a65b7c5a85d2f35acf60f6af339169e"}],"title":"Training streak"}],"live_sessions":0,"mode":"scripted","version":"0.1"}</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const create = (tag,cls,txt,role) => {
+  const n=document.createElement(tag);
+  if(cls) n.className=cls;
+  if(txt!==undefined) n.textContent=txt;
+  if(role) n.setAttribute('role',role);
+  return n;
+};
+const names={draft:'Frozen draft',raw:'All findings',filtered:'Verified only'};
+const number=n=>String(n).padStart(2,'0');
+const press=(button,on)=>button.setAttribute('aria-pressed',String(on));
+const field=(label,value,cls)=>{
+  const line=create('div',cls);
+  const dd=create('dd');
+  dd.append(create('code','',JSON.stringify(value)));
+  line.append(create('dt','',label),dd);
+  return line;
+};
+function findings(task,only){
+  press(el('all'),!only);
+  press(el('sent'),only);
+  const list=el('claims');
+  list.replaceChildren();
+  const total=task.findings.length;
+  const count=task.findings.filter(f=>f.decision==='forward').length;
+  el('count').textContent=count+' of '+total+' forwarded';
+  task.findings.forEach((f,i)=>{
+    const ok=f.decision==='forward';
+    if(only && !ok) return;
+    const card=create('article','claim');
+    const flags=create('div','flags');
+    flags.append(create('span','','Finding '+number(i+1)),create('span','tag'+(ok?'':' held'),ok?'Forwarded':'Withheld'));
+    const dl=create('dl');
+    dl.append(field('Input arguments',f.args,'args'),field('Claimed result',f.expected),field('Draft output',f.observed));
+    if(Object.hasOwn(f,'reference')) dl.append(field('Reference',f.reference));
+    card.append(flags,create('p','claim-text',f.claim),dl,create('p','reason',f.reason));
+    list.append(card);
+  });
+  if(!list.children.length) list.append(create('p','empty',only?'No findings passed the filter for this draft.':'The review contained no findings.'));
+}
+function scores(task){
+  const table=el('scores');
+  const proof=el('proof');
+  const labels=create('div','row labels',undefined,'row');
+  for(const col of ['Candidate','Visible','Hidden']) labels.append(create('span','test-label',col,'columnheader'));
+  table.replaceChildren(labels);
+  proof.replaceChildren();
+  if(task.review_sha256){
+    const digest=create('div','','Original review');
+    digest.append(create('code','',task.review_sha256));
+    proof.append(digest);
+  }
+  const status={};
+  for(const arm of ['draft','raw','filtered']){
+    const s=task.scores.find(s=>s.arm===arm);
+    const row=create('div','row',undefined,'row');
+    const title=create('div','',undefined,'rowheader');
+    title.append(create('strong','',names[arm]),create('span','candidate',s.candidate));
+    row.append(title);
+    for(const ok of [s.visible,s.hidden]) row.append(create('span',ok?'result':'result fail',ok?'Pass':'Fail','cell'));
+    table.append(row);
+    const digest=create('div','',names[arm]+' · '+s.candidate);
+    digest.append(create('code','',s.sha256));
+    proof.append(digest);
+    status[arm]=s.visible && s.hidden;
+  }
+  for(const suite of ['visible','hidden']){
+    const hash=task.scores[0][suite+'_sha256'];
+    if(hash){
+      const d=create('div','',suite==='visible'?'Visible test suite':'Hidden test suite');
+      d.append(create('code','',hash));
+      proof.append(d);
+    }
+  }
+  const message=(status.draft?'The draft passed both suites. ':'The draft failed at least one suite. ')+
+    (status.raw===status.filtered ? (status.raw?'Both review paths passed both suites.':'Both review paths failed at least one suite.') :
+    (status.filtered?'The filtered path passed both suites. The unfiltered path failed at least one.':'The unfiltered path passed both suites. The filtered path failed at least one.'));
+  const retained=task.scores.find(s=>s.arm==='draft').sha256===task.scores.find(s=>s.arm==='filtered').sha256;
+  let takeaway='';
+  if(retained && status.draft && !status.raw) takeaway=' Withholding the claim preserved a working draft.';
+  else if(retained && !status.draft && status.raw) takeaway=' A weak example kept a useful comment from reaching the author.';
+  else if(retained) takeaway=' The filtered path kept the original draft.';
+  el('outcome').textContent=message+takeaway;
+}
+function show(data,index){
+  const task=data.cases[index];
+  [...el('cases').children].forEach((btn,i)=>press(btn,i===index));
+  el('title').textContent=task.title;
+  el('draft').textContent='Draft / '+task.draft;
+  el('brief').textContent=task.brief.trim();
+  el('spec').open=el('hashes').open=false;
+  el('all').onclick=()=>findings(task,false);
+  el('sent').onclick=()=>findings(task,true);
+  findings(task,false);
+  scores(task);
+  el('case-body').hidden=false;
+}
+try{
+  const data=JSON.parse(el('data').textContent);
+  el('version').textContent='v'+data.version;
+  data.cases.forEach((t,i)=>{
+    const btn=create('button');
+    btn.type='button';
+    btn.append(create('span','case-num',number(i+1)),create('span','',t.title));
+    btn.onclick=()=>show(data,i);
+    el('cases').append(btn);
+  });
+  show(data,0);
+}catch(error){
+  el('case-body').hidden=true;
+  el('cases').replaceChildren(create('p','','This template needs a completed demo run. Open the generated report to view the examples.'));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,849 @@
+{
+  "items": {
+    "boltons-ordered-merge": {
+      "definition": "1a4c1b815ed2087b75002c5043c057d60f28984304954f0e82041939b3e3b70e",
+      "evidence": "tests/test_setutils.py::test_indexed_set_update_multiple_iterables",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "parent": "e00c10a809525027b8167fbb7ac233cfc25a01f5",
+      "url": "https://github.com/mahmoud/boltons/commit/a180020c760b532e8889f161d97d05647adfee8c",
+      "versions": {
+        "after": {
+          "chars": 12010,
+          "prompt": "a7c499df3d70ee1c8612dd493d43cc567d4eba7f1202114cabc2266a37faf0f6",
+          "sources": "e3ea1a1935fab8cf9afe1b5d55cb43c38affea7b70553bb17a408cc61aa9f868"
+        },
+        "before": {
+          "chars": 11996,
+          "prompt": "fc21c270437b983c15478c9dcc8f3e09f9fb9ed67fe9205936d04e42010a6ebe",
+          "sources": "bd449556668b91f74ff10f2a0edefd50e9937f5095d9dccde1802fbecc82327e"
+        }
+      },
+      "visible": 2
+    },
+    "boltons-ordered-window": {
+      "definition": "c5042386f46d5b05419a7f19bacf7a45f73b5143c1948accea8e29da73c0c32e",
+      "evidence": "tests/test_setutils.py::test_iset_slice_after_removal and test_iset_slice_agreement",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "parent": "979fa9b613fa8c0a455ae16ea6f2ec91c11ecafe",
+      "url": "https://github.com/mahmoud/boltons/commit/609cabe932a1ea1423b24568644945abb1b8bb84",
+      "versions": {
+        "after": {
+          "chars": 11802,
+          "prompt": "03a050baca7a3dd93dd5402f0125cba7b3d97edf242f10e14d206df14b548a7d",
+          "sources": "1a3b84b153fcf8f40334612d6f8b64736d570e6ad2782d835a6da0af9920a0b3"
+        },
+        "before": {
+          "chars": 11779,
+          "prompt": "ca606c7c6e144426ad98f9d8c2050aadce7e6a05247024492f6b99f0e2c11f09",
+          "sources": "b3554406bd1c83b132742d6f5eaf2d8c4dae19c152bb4bb249d9376f86837d72"
+        }
+      },
+      "visible": 2
+    },
+    "boltons-progression": {
+      "definition": "af988025af7604f68474c380b0c70bcd51c66feb9fdf4b68a736b7f183ac256d",
+      "evidence": "tests/test_iterutils.py::test_xfrange_descending and test_xfrange_matches_frange",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "parent": "f1034b07ddf71f4d9285134a47a4ade16fe40789",
+      "url": "https://github.com/mahmoud/boltons/commit/3e9983db7b59578add73c01cd31fa7ecd8da2e04",
+      "versions": {
+        "after": {
+          "chars": 2837,
+          "prompt": "7bcaa0cb32a92e46c60f29a40336ee66819dbf89d7bbb40f86e9b16fcf8e493b",
+          "sources": "4d1bd08ad56e578d05bbae1211e327d02e610bd3c778b453797030c7b94a2398"
+        },
+        "before": {
+          "chars": 2782,
+          "prompt": "baeeeb5362817f0bc461419b46787668f22c3ab6f2c69e68ed09de6d114e05b7",
+          "sources": "7f5316a656a35d7b98cd7a02cdfb45ffb43e843d2e9a7e248a7616e2b8dab279"
+        }
+      },
+      "visible": 2
+    },
+    "boltons-sealed-1": {
+      "definition": "3c2d0d633272cc826461a29ae239dcaf95cf7e8d7713b312b252edf611267c93",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 4561,
+          "prompt": "fe180e16ace582a95fb21debc4619f3cc82a4283fa46a9dc3841bcd0387fe416",
+          "sources": "abd0403952d222c95124cb91d0f42632a4ae779becdbce17231917243a37484d"
+        },
+        "before": {
+          "chars": 4552,
+          "prompt": "047328932b5d5b606afe4727cd9316b6b18c38876bdad18034aaa40e19b6cd70",
+          "sources": "1d27884b2781e6b892c23e14017505d28be91fccd9f2cab47d2b615d30711438"
+        }
+      },
+      "visible": 2
+    },
+    "boltons-sealed-2": {
+      "definition": "ba44f75672107c6b0bf5485d1eddc55d7539e2329656f147fd6dbbd0542e5eb7",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 4974,
+          "prompt": "97f64b52f8bfa48782f1e2ee157266aee53d1919b0c506ab04a8d9ae790b0b17",
+          "sources": "3aeb45e2bc1caff79b20e2f67fbb16f23d39fb0ae95c92c05f53e6f9d0a52461"
+        },
+        "before": {
+          "chars": 4985,
+          "prompt": "f7b55d3c1f91bf2dce9dc46552f4fefee1b21953abedeb07094886bd1af04b91",
+          "sources": "2ba8534175c998f957789699052cad32d5493ed92009130502998037787e129f"
+        }
+      },
+      "visible": 2
+    },
+    "boltons-sealed-3": {
+      "definition": "8a718e87826883d9596c4900994511eae5e7ff0b4fc9b8ad5332c431a1c17bcc",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 3330,
+          "prompt": "1e4fcb1bbe562b6adbdb0c99bff826e01f74f20ac71b30100cf7059ae80c7800",
+          "sources": "d59ab7bd6bb5cdaa509bcdf4299f1292ad1db6cdddaf822dbe7e2a9934576432"
+        },
+        "before": {
+          "chars": 3326,
+          "prompt": "e2ea64a2a55a9df85fedb30fd0f13072b40dcb3d2b39a4df3e2d81ed0e07ac31",
+          "sources": "96edda0403d3c78767fb8b413c2fdcacf31f25bde42be016b4a897ee6e53efa6"
+        }
+      },
+      "visible": 2
+    },
+    "boltons-sealed-4": {
+      "definition": "78e4dfb01009cc7b7d24a224e318e2c8349c5a8467da431319c6ceb1cdfbc6e7",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 6565,
+          "prompt": "1e08cec638fda853a8f1a6eee4f9e552c619689717505f7375344c24a0e424a7",
+          "sources": "961d68bbd9fcfdec7c12ab801a68e763a63ffb25a9ed70550d665effda196eb5"
+        },
+        "before": {
+          "chars": 6566,
+          "prompt": "bd42be4b7514ccae2f27b924651dedc8276acbb4c71de946df1ff28ebf33b365",
+          "sources": "17edc6ab85e9003c5f927d5d0f05fe5a2487bc1f3c12587cbfaef603eb18c763"
+        }
+      },
+      "visible": 2
+    },
+    "boltons-snapshot-match": {
+      "definition": "4bcfd7fb50ada0d12f82b9176bf07f776914767539429abeb9d780e29663fe91",
+      "evidence": "tests/test_dictutils.py::test_eq_with_dict and the OrderedMultiDict class docstring on most recent values",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "parent": "766b5547392fe8d54c1e000098499dc556bb5cb7",
+      "url": "https://github.com/mahmoud/boltons/commit/c463d1633a075c398d6ffad7d8653064a615b696",
+      "versions": {
+        "after": {
+          "chars": 11243,
+          "prompt": "e2f302047e36f1daebc6ce2b73da53247a937bc009304cad966dd6dad5f7440a",
+          "sources": "804da89a5a6c473c8e1493e047ebe35f550f1781758060fb5e4174d7abb3d4f1"
+        },
+        "before": {
+          "chars": 11202,
+          "prompt": "74ac3bf7058e391442f589b78adb84b58ddbdfabba5cb62ce0b11c38594e1b4f",
+          "sources": "9284ab78b18be40af38bb246bae34f798377e3731c5181beaafce9700b06602c"
+        }
+      },
+      "visible": 2
+    },
+    "dotenv-first": {
+      "definition": "ff890472aee7b8261757359fba349cb76bd22ca54c64ab38fb77c98d3ab1291d",
+      "evidence": "tests/test_parser.py initial Unicode marker",
+      "hidden": 1,
+      "mismatches": {
+        "after": [],
+        "before": [
+          1
+        ]
+      },
+      "parent": "68ea2d10dd8e97e6dea67c32742085f27729e3fe",
+      "url": "https://github.com/theskumar/python-dotenv/commit/bca6644d9aedbe287b792b756b3ae3d650cd0d3a",
+      "versions": {
+        "after": {
+          "chars": 6570,
+          "prompt": "35efb26252a4608ecb12c03d67c47a65b45fbe5b59763beddb44c18caac3a020",
+          "sources": "c2960426efb2c909f1486eeebc30086691ce3dfa6f3070f8d485c94f926dab18"
+        },
+        "before": {
+          "chars": 6547,
+          "prompt": "6b4d9628893363bccc6c93dab2b8310dedaafb5b5be19654d62549a4148dc8e3",
+          "sources": "fa7af73170afe49e5d1524665132f112f7ff9eda7ddfbc633a2d13d282517344"
+        }
+      },
+      "visible": 1
+    },
+    "dotenv-records": {
+      "definition": "11b45f1c6b47e0030ac36525e7dcc9fb304c5b0d86b1d42adb8d3a0ca7da5a4e",
+      "evidence": "tests/test_parser.py malformed line recovery",
+      "hidden": 1,
+      "mismatches": {
+        "after": [],
+        "before": [
+          1
+        ]
+      },
+      "parent": "0b2880591780a426b0551436f47a17e7a76d954f",
+      "url": "https://github.com/theskumar/python-dotenv/commit/bad5771ce54fd643538f177aab1465e4375e2039",
+      "versions": {
+        "after": {
+          "chars": 7005,
+          "prompt": "a06c51687800407395210b84829693e112659dbc07b1033c8c6b92b4764b276f",
+          "sources": "0c69bd21b79b90c4ad1f38056864419ba524fb50cdf05cd8c76a50a53cdb1768"
+        },
+        "before": {
+          "chars": 7005,
+          "prompt": "02e1106b111d60a260a0102bd9e838ac3a23a57b9dc4ea9eff2facb4be6f3d90",
+          "sources": "de0479dca4ce5a2d34174b5e8be6a4f873c10f5035cdf613f8be84835d4d33b7"
+        }
+      },
+      "visible": 1
+    },
+    "dotenv-sealed-1": {
+      "definition": "5d505ab9ca7d73c1dda054131f0e41225473edd1656c10833dc2400ba06d9f50",
+      "hidden": 1,
+      "mismatches": {
+        "after": [],
+        "before": [
+          1
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 6984,
+          "prompt": "2022c36ff221d83d1462d30216fa28824970bbbec7caf96436ce8cf7ebdf99ec",
+          "sources": "49f3c5993d510669930e4970487331c3b36442758629b22ec8937e5f706d9e09"
+        },
+        "before": {
+          "chars": 7168,
+          "prompt": "435cba3fd809c106dd428ba4e6b979712954532e709fb84e158aa10e90a301c3",
+          "sources": "faa29f0048ac9cb9c6ace0e569a5bb62ace947b52ddd2883032a432f9899db28"
+        }
+      },
+      "visible": 1
+    },
+    "dotenv-sealed-2": {
+      "definition": "de1f09d93aa72cf906fafd88a6963aeb2171a7d88641a3678edd382dbd0a3658",
+      "hidden": 1,
+      "mismatches": {
+        "after": [],
+        "before": [
+          1
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 6817,
+          "prompt": "11abe6129ef7fbf6d88536fa25af5aa8fe52697151ebe8a9c90275c84487a5c9",
+          "sources": "45e2b50424d3ee2838c3ae6dcb2ddbb8cef8f5d1d222e4d79559da137fa451bb"
+        },
+        "before": {
+          "chars": 6692,
+          "prompt": "8b314cf539560b327d4f938a03de5ee8aed759bef7e0e684672783ffca190aca",
+          "sources": "c5468a4a35fce5b09f591e623f42a0620eae91875b49e855e34179a0634cb695"
+        }
+      },
+      "visible": 1
+    },
+    "humanize-metric-display": {
+      "definition": "7062370aba21bcf67c955125493235fc3ff65c5309d55336f302a330bd35ebc9",
+      "evidence": "tests/test_number.py::test_metric",
+      "hidden": 3,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3,
+          4
+        ]
+      },
+      "parent": "984526c02448110a8392dde3f5e26096dfd7c729",
+      "url": "https://github.com/python-humanize/humanize/commit/e46732ed235019682b7bfc6c44443e247b332e95",
+      "versions": {
+        "after": {
+          "chars": 5063,
+          "prompt": "f313eccaa20f5a7b7b82c56842e42e3278182fbfa48b2fb722f1b2b05cc58415",
+          "sources": "7ad004a0f54034a6675a25353b158e0847a35d6bcd0009f1afa4effa6abbfb8a"
+        },
+        "before": {
+          "chars": 5058,
+          "prompt": "26d01137bab5a67adcd845b21cccdae9c48ffe87d14057611e8ec50e19af5b4c",
+          "sources": "edf7a64f16dea0fbb1b36b0999c0a37be19ed752d1a50a70785194a8fe347d63"
+        }
+      },
+      "visible": 2
+    },
+    "humanize-mixed-fraction": {
+      "definition": "112a63b4355f2f2a4239571ae4a5ab64c0835a0f36b9e4c5cfc591bcc20ea624",
+      "evidence": "tests/test_number.py::test_fractional",
+      "hidden": 3,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3,
+          4
+        ]
+      },
+      "parent": "e1a5c7c9efe9f82edc89a2df8c2b599516a87dcb",
+      "url": "https://github.com/python-humanize/humanize/commit/08cf2c3026cfd7c553e397e1d91ea069eb2a4978",
+      "versions": {
+        "after": {
+          "chars": 4115,
+          "prompt": "d23e60d9f3fceb5ecd0762619da5962b23eadde32e295bdc494dce210d3e73f4",
+          "sources": "c767cfc1fe02f5272a72ad7b3c20573649da082f3092ac7ff67e9f5c94c25f64"
+        },
+        "before": {
+          "chars": 4142,
+          "prompt": "67813f994ae44a4435c4c0e2f4a30ef0d6e010a0a0fcf8b240517fc5854f3217",
+          "sources": "9550c780a189991b32e7d6a4137fa50e09ec829032917a5a906f86352fdfbaeb"
+        }
+      },
+      "visible": 2
+    },
+    "humanize-sealed-1": {
+      "definition": "247f18a99d518c3b16a13a213c5c4bcc2a89f8e83c55c21f4d33259f94a4be5b",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 3405,
+          "prompt": "94325e596d1b15ecfab9e40ad6d98bb066de4977c43894de25fd19fd182677b4",
+          "sources": "e5a69b933508932d937f2079d5e28e2b0a67f4de469182a0bcefc972c510d4bd"
+        },
+        "before": {
+          "chars": 3393,
+          "prompt": "faac3a872d57e789816281139d2eddeb8fdbd1f39d9d6084e37db3f60aaded50",
+          "sources": "f057bf05cd1925c160955a432b4666b96360afa8c82aeb934f4cbf47e4edb20a"
+        }
+      },
+      "visible": 2
+    },
+    "humanize-sealed-2": {
+      "definition": "3602e26e398f113a176af5608e2980f9816e2d75833b03aab080d8ecf2095180",
+      "hidden": 3,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3,
+          4
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 3428,
+          "prompt": "d7075031a0261da2c4d7698e8aff032d44e8610b34a2fbb24078341b0d0f2986",
+          "sources": "461efc2651e71ebf325587b0906071f18a9387fbdec517cdbd64e38717491ff7"
+        },
+        "before": {
+          "chars": 3737,
+          "prompt": "0710a51444e68e65e21a2638e084a2322d3625a6f22929cae95cec30c3712446",
+          "sources": "e0a78c3aaf1cebf3687f561291e037d7f1d0d8bac42fb8c07ab1549e6c1f69f2"
+        }
+      },
+      "visible": 2
+    },
+    "iters-progression-slice": {
+      "definition": "2d298742cd470745c0f372efb8f611825ee7988fd3fdc5dd24476a0fa9864cb8",
+      "evidence": "tests/test_more.py NumericRangeTests.test_get_item_by_slice and commit a51da82 on slicing with a negative step",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "parent": "1c21c3ae9c7991b73044fe16807b70d1cac61e0b",
+      "url": "https://github.com/more-itertools/more-itertools/commit/a51da8244b6f9ec59ec05f81f1555f943d9506b2",
+      "versions": {
+        "after": {
+          "chars": 8963,
+          "prompt": "35dac1626f9561f8251b7576fe014ae6692cb6897825f20cb113579af7e552b3",
+          "sources": "f4626268d2d53778c76d4240d80944b3daae25f6d123b5b0c0805bf2b9556c4f"
+        },
+        "before": {
+          "chars": 9377,
+          "prompt": "c31940a85a606bcbe8a328ab5d82c39d987388dee6b3b00072d4c78e866ac52c",
+          "sources": "b6ae37b79fc5101ba153e256bcd9645e5f75d837d25e9e853583638f9e88a372"
+        }
+      },
+      "visible": 2
+    },
+    "iters-residue-groups": {
+      "definition": "4859a5937be4794838e46c71be09c3653369a02350b1e6324ad4f841e528b920",
+      "evidence": "tests/test_more.py BucketTests.test_in_does_not_add_key and test_keys_are_only_those_seen",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "parent": "b2f3aff7633057d234ec9186c18a53f4df306d08",
+      "url": "https://github.com/more-itertools/more-itertools/commit/2b8d5cddce4ea01f88a973551cd50479cf5fa45f",
+      "versions": {
+        "after": {
+          "chars": 6404,
+          "prompt": "791f5bd2b9a61d520bcf9aa65b4d95e557202dfb6a9fe5cf3b4aa45ab131eaae",
+          "sources": "cef7d1d853991e23bb225e7bf264ed814b5fee42c3e6b713e14e025afce01357"
+        },
+        "before": {
+          "chars": 6313,
+          "prompt": "c9da6e2b7d97cd0be7d1fb8fc9c8a16e68fedaa4cf45f17160783e06b48133fc",
+          "sources": "9a14a981252d1e893a185b91381402a269851b3eabe623c270414f36db5b6e6d"
+        }
+      },
+      "visible": 2
+    },
+    "iters-sealed-1": {
+      "definition": "ec96ed85e43bb31d4d2d0962eb4cb8bb6d5f9f4237711f6fb1d8ecb6fec0019c",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 4684,
+          "prompt": "549b7feabc21b3f276d8e05698d60b6db3a8122831f2c6e1de8bb1e2ca44c517",
+          "sources": "2d16ab8c45953495542e135bf22d15b4852689c7ee168ce701664bad34fdbb1f"
+        },
+        "before": {
+          "chars": 4539,
+          "prompt": "be988eb3af02e7b3d53dc182af6ecd07827d1b9df0c2061bcfdff2973763cb3b",
+          "sources": "f45284c697a25dc03810641c9e4544a3ee3f9a74b982f6f18fad8ce0864a7ae2"
+        }
+      },
+      "visible": 2
+    },
+    "iters-sealed-2": {
+      "definition": "212db6f8824287ed0562269b9aa1e8b6e7c7f85d5e793df42f5084d2e026079b",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 4533,
+          "prompt": "4c4c8de53c0cab0169002c573973ae0afdb6f2108d8e4bc1f3a31b511f75a784",
+          "sources": "f3c9ddd403fe1dfe0fc80e5c4c3ecfc34de2a440988765ac019e0a5c940349fd"
+        },
+        "before": {
+          "chars": 4567,
+          "prompt": "30284344f4b61976aa4022d93358e46b56d651cf3adda6390aff1f4c969087d0",
+          "sources": "f02ec2827d3b494da17480fa0cc77fff00f11e33415eb6ef6eae5366d4f44582"
+        }
+      },
+      "visible": 2
+    },
+    "iters-sealed-3": {
+      "definition": "afa60485825f2081f6546125bfcb105757b74b1e13b9f7f7ccafcfbe547bdeab",
+      "hidden": 3,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3,
+          4
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 6464,
+          "prompt": "959571de7a3a682f690d2219f13ca007aad9c4a7dc07d6b8cf6a136c39805f2f",
+          "sources": "3b22546bf7e96cd13c8d78fa5cfd552c926099a91a0819b25d69befe38b400b9"
+        },
+        "before": {
+          "chars": 6350,
+          "prompt": "c9a53c4f921a67cf32915d8b492259766337788206c0064555ae27be45db23e9",
+          "sources": "deffd6ba9d16386d67c189d9a420c6ad6b8ff72836e2ec97860640814357e820"
+        }
+      },
+      "visible": 2
+    },
+    "iters-sealed-4": {
+      "definition": "287a1203782eef71910a1f1dce80a6ec243ea1ff0d66bf57384e14b898790f59",
+      "hidden": 3,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3,
+          4
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 6063,
+          "prompt": "73670581051d50795cc911c81acc9a3aa80791efd069a3e52ee41ebda2192ef8",
+          "sources": "f4aa54ccd5a977be1aceb94d44d3fa2247f0c48905fefefa25065b57108bfdee"
+        },
+        "before": {
+          "chars": 6012,
+          "prompt": "3b5121617e36af69f29bbf33b125f9c726a07bdd1bf06463d7556953cf4299f4",
+          "sources": "35d3c9fda7727a9a0404e2b9fbb60ef19d7b926aec07cf86a77f76a8ee1d94e7"
+        }
+      },
+      "visible": 2
+    },
+    "iters-selection-rank": {
+      "definition": "b8d732365079befc92184e394420fdd5506f583c0ab48004b51cf5eaf807f6a2",
+      "evidence": "tests/test_more.py CombinationWithReplacementIndexTests.test_multiplicity and test_null. Commit 1b74b56 defines rank by the first matching tuple and removes ambiguity between None values and exhaustion.",
+      "hidden": 3,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3,
+          4
+        ]
+      },
+      "parent": "b656ecc0a64e328549a9858af1c4b609f9922b07",
+      "url": "https://github.com/more-itertools/more-itertools/commit/1b74b56d03bbe0d7496b8431aabe41598850ec0d",
+      "versions": {
+        "after": {
+          "chars": 6544,
+          "prompt": "5270c0983d3c98c2b6d97a7a69b4bc8d74b02593ecefc263b68e827c28a757da",
+          "sources": "3583b34312a0cd46a3cbfc61b37f78d084ff8946f13813d7f952e6e5ee006117"
+        },
+        "before": {
+          "chars": 6857,
+          "prompt": "aea7074ef039dbf648eb71faf3ce18b468c257b43212c593f5b3377bc5d3c87d",
+          "sources": "a1fcc1f16226d58638ad3fb7ee1dea1fcca39c5f16ea9380cee6d1a0a0c5dee0"
+        }
+      },
+      "visible": 2
+    },
+    "iters-stream-commands": {
+      "definition": "f02416b765f32daf56b5fc4313415bc9e42a4e288336c6b48e48df7d14f265e2",
+      "evidence": "tests/test_more.py SeekableTest.test_maxlen_zero_peek_does_not_drop_items and test_maxlen_zero_bool_does_not_drop_items",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "parent": "ca711220a6657a22655f6fa497524d006a735c5f",
+      "url": "https://github.com/more-itertools/more-itertools/commit/6b1907de293a655fb77881bf81948f95fd15bd7c",
+      "versions": {
+        "after": {
+          "chars": 7274,
+          "prompt": "af73c94f176688bb1f54fb1013fdc076a75c636365f58e280510bc31db784ed5",
+          "sources": "0c34e3b99c8dfd511c18dae9743c4bf1cd1ad6eb7ca1f4c6ba8259016e19d320"
+        },
+        "before": {
+          "chars": 7088,
+          "prompt": "aea471de155070a1d07af576442a5042d7db346f1c019c6435ab3d985cdfb64b",
+          "sources": "8ad4ed9a84baf6a2f6f58c3521bb5c6822568005c3a7208e1b836d147a662abe"
+        }
+      },
+      "visible": 2
+    },
+    "packaging-prefix": {
+      "definition": "b14afb703713b5fd44f340141dcb17b8b98ef46668c82ccef9c92697566c683a",
+      "evidence": "tests/test_specifiers.py long epoch wildcard",
+      "hidden": 1,
+      "mismatches": {
+        "after": [],
+        "before": [
+          1
+        ]
+      },
+      "parent": "cc0c65cb43537491ba468da1ba9b9f49c932d9eb",
+      "url": "https://github.com/pypa/packaging/commit/c52d2b30465ace6d11f54c01b6ea30419a94b5ef",
+      "versions": {
+        "after": {
+          "chars": 18936,
+          "prompt": "52b81f3af8ad439d9587b2146aff7d92926d08bdb6561a94dd7ebd289d2d89b9",
+          "sources": "b5cb70eb36479a37d635a62bdb6b28d454bfaf8572a0e2f5f1556a105713b20d"
+        },
+        "before": {
+          "chars": 18639,
+          "prompt": "a37b7374272123533098b6856ed979a8cdd5ac5ff04c50228a884cd73d08f68b",
+          "sources": "9295356fd19b85686f76679d6a49d4ba1dbca699831db5e24edf9782235fc0ff"
+        }
+      },
+      "visible": 1
+    },
+    "packaging-sealed-1": {
+      "definition": "a6475d7b878795bd625d33310762b699e79055cba5c102da5146e438f06601b3",
+      "hidden": 1,
+      "mismatches": {
+        "after": [],
+        "before": [
+          1
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 21684,
+          "prompt": "064828e48feee06a26fc30eade705c09065a07be975e43d01bd0ba69bb182504",
+          "sources": "8769fb4dbc9023ceffd32a701d9d1bab65b6d09d4ec6c40c3b99b863cd86ccd1"
+        },
+        "before": {
+          "chars": 21697,
+          "prompt": "339087c386444c115eec41e5cec077fb46e1a29435eab893fe5632664e8049a0",
+          "sources": "33b3bf4ee2c4191f96b3e40d97121d30ae180a112289ef87b989dadb363a946b"
+        }
+      },
+      "visible": 1
+    },
+    "packaging-sealed-2": {
+      "definition": "b66bf82bd943016b5dd2a8211fbab573088a2ed891799b3b4678dc95eaa673e6",
+      "hidden": 1,
+      "mismatches": {
+        "after": [],
+        "before": [
+          1
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 21848,
+          "prompt": "c5dd028324af716f02dc9c8889df7f5b36f32178ea1f9bba3a22702161f908ee",
+          "sources": "846d72f2f48eed8864a987c6c8aed14f7dce970b18b1c524ef00de8465b6c242"
+        },
+        "before": {
+          "chars": 21600,
+          "prompt": "a387b728a28c857f13dd64e88e3b28ebe05e602527d59fc9ca631af13cefbf0a",
+          "sources": "eff33ab3d8cbd281075a3be2d00951b8e1c5c541e7259193628edb59ac47126d"
+        }
+      },
+      "visible": 1
+    },
+    "packaging-select": {
+      "definition": "af084bb85123a4e058a3a06e19d7c6a6da808601f3a668f7c1acb9825442f0ef",
+      "evidence": "tests/test_specifiers.py test_empty_specifierset_filter_with_key",
+      "hidden": 1,
+      "mismatches": {
+        "after": [],
+        "before": [
+          1
+        ]
+      },
+      "parent": "2df7bdd8dfef7b879390b9fc4016f02af2f118d4",
+      "url": "https://github.com/pypa/packaging/commit/63af696867fd7ffd209c168fd600364aa4f9e4c7",
+      "versions": {
+        "after": {
+          "chars": 25859,
+          "prompt": "3686483a58e69a28817ecb779bb26186f4f31a38b7e463f36871d888966ac393",
+          "sources": "67723b15bb7c570b81b1d916cff13f792bd978f9fca35133b69cce1729b6772b"
+        },
+        "before": {
+          "chars": 25829,
+          "prompt": "e709a6fd09d9b116b1323e0044af3ebd02ccaed5ee00074e1034d393bbe84841",
+          "sources": "2ae62eed91b8130cdc95e288ec94385a86d38dfa5ec798d85b0da954fda2ba52"
+        }
+      },
+      "visible": 1
+    },
+    "semver-release-selection": {
+      "definition": "305d3ae87ecf440ab1e48db1dd4f36b65e5e0bab23fac21dfa2dcc64cf9a0d56",
+      "evidence": "tests/test_parsing.py::test_next_version_with_versioninfo",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "parent": "a8bb4f89fc010b367d0925dc4da72c883d2d15d3",
+      "url": "https://github.com/python-semver/python-semver/commit/4e09ef0e4c94314731f960d4ce763a2da2e096f1",
+      "versions": {
+        "after": {
+          "chars": 8478,
+          "prompt": "f84f9dab76d8259dc450bcecb87697c6c821689250370da26f0bf5bef274f482",
+          "sources": "f430ed3bb337e65284a2238f03cc1a500cd2fad00d3a7d201fcb939892b2af9d"
+        },
+        "before": {
+          "chars": 8497,
+          "prompt": "48103cc7af7953392070d415ed04b3042a220ab7979d07985e1702b431c69a51",
+          "sources": "bcda4a9463b19bd986720692de6750e6a350d428e658f31db948631bcb850547"
+        }
+      },
+      "visible": 2
+    },
+    "semver-sealed-1": {
+      "definition": "bebe5b9c4b1b196661fa5512985d0218590a0337c0b164163dfc42d67182da9a",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 2924,
+          "prompt": "bddda2c73f39cb1fa8984a40a5915ea1358588ae476ead66b8054a63aa2a812c",
+          "sources": "d4b8e18faba7cf58227921cdab31f17cfb73c2bb937f2e2e1cda1367e1a3b8db"
+        },
+        "before": {
+          "chars": 2912,
+          "prompt": "2f52dd0a30607f82eae44edc4f769b7bec1d958cea980e9b8af6b183c059d6d4",
+          "sources": "50eb93d5bb3505e31710708b7a4e0fec03ec4a3efa04ceae79c9a7488ccd382e"
+        }
+      },
+      "visible": 2
+    },
+    "semver-sealed-2": {
+      "definition": "19b7a07e303e5f4d48b3f17841f5e69b8fda04bae80df5936f9e2771fdbed7d8",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "sealed": true,
+      "versions": {
+        "after": {
+          "chars": 10343,
+          "prompt": "d4b6bcd205469483625721aa76e4bc043ce366a67605d5f96ead62e47a0127fc",
+          "sources": "5744d31066a62bdbefa40e7556923ecc35b58e684584e294e4e5a1d86b6a524c"
+        },
+        "before": {
+          "chars": 10344,
+          "prompt": "4aab80ed14d7bc165250aa9e1044e31e5860436a2096ce5ca7f1e392fb9297fe",
+          "sources": "e1d609d51c6b82b0ea64ed2a605b5eccbb61315cd97725090c283ad3a4826b2b"
+        }
+      },
+      "visible": 2
+    },
+    "semver-version-precedence": {
+      "definition": "44a9746b38c19862e76faf21022b258dd992a683c35e95cd836027d907f5fbbc",
+      "evidence": "tests.py::test_should_get_less, test_should_get_greater and test_prerelease_order",
+      "hidden": 2,
+      "mismatches": {
+        "after": [],
+        "before": [
+          2,
+          3
+        ]
+      },
+      "parent": "41a071595cdb400e625f366838b35d61d538ac7e",
+      "url": "https://github.com/python-semver/python-semver/commit/e1a633cc445ba63a9fbf23b679994d5fa0554cf7",
+      "versions": {
+        "after": {
+          "chars": 4894,
+          "prompt": "c0decdbaf8ecb1b4094441cd4bddc26a55827e19574eeb2df73c05f248438a49",
+          "sources": "98515f19be331c5c3cb69f6a0297133fe1e35d4a3f9e648be60117e6c637559c"
+        },
+        "before": {
+          "chars": 4361,
+          "prompt": "71f15476fd39427a7ed64942a0570011c5aeeaef2d2f50da1e2afb4999939582",
+          "sources": "055e0f06872aebd1d000dc7f8d956b2ded729aeeae6f967ec93407850697b33a"
+        }
+      },
+      "visible": 2
+    }
+  },
+  "probes": {
+    "fuel": true,
+    "memory": true,
+    "network": true,
+    "no_environment": true,
+    "no_new_file": true,
+    "no_runtime_write": true,
+    "no_shell": true,
+    "no_task_write": true,
+    "output": true,
+    "private_read": true,
+    "read_own": true,
+    "sibling_read": true,
+    "wall": true
+  }
+}

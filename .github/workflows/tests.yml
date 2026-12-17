@@ -1,0 +1,34 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests (standard library only)
+        run: python3 -B -m unittest discover -s tests
+      - name: Rebuild the demo and compare it with the packaged report
+        run: |
+          python3 -B demo.py run --out run-ci
+          cmp demo/report.json run-ci/report.json
+      - name: Recompute the published analyses
+        run: |
+          python3 -B analyze.py docs/pilot-plan.json --scores docs/evidence/v05-scorecard.csv > /dev/null
+          python3 -B analyze.py docs/hard/plan.json --scores docs/hard/v06-scorecard.csv > /dev/null
+          python3 -B analyze_blind.py > /dev/null
+          python3 -B verify_handoff.py docs/evidence/v04-supervised.json > /dev/null
+      - name: Check the public edition listing and the stage configuration fingerprints
+        run: python3 -B -m public_edition > /dev/null
+      - name: Replay the parser repair trial in full and compare with the published totals
+        run: python3 -B -m repair.quick --full > /dev/null

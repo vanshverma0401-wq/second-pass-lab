@@ -1,0 +1,187 @@
+{
+  "results": {
+    "pilot-001/earliest_revision": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 4,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-001/early_deletion": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 4,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-001/inclusive_end": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 2,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-002/duplicate_dependency": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 3,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-002/later_wave_order": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 2,
+      "positive": 1,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-002/omit_blocked": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 4,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-002/same_wave": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 2,
+      "positive": 1,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-003/latest_expiry": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 5,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-003/missing_rollback": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 4,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-003/requests_first": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 3,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-004/ignore_workout": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 4,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-004/reverse_conversion": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 4,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    },
+    "pilot-004/round_per_set": {
+      "mutant": [
+        "unsupported",
+        "reproduced",
+        "passing"
+      ],
+      "negative": 1,
+      "positive": 4,
+      "reference": [
+        "unsupported",
+        "passing",
+        "passing"
+      ]
+    }
+  },
+  "status": "scripted controls only, excluded from the pilot"
+}

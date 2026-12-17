@@ -1,0 +1,3242 @@
+[
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "636aa89e3d86c2bce589b3b3f262f9bae892f8df2fa083ad418ff0b64eade02d",
+    "command_end": "2026-12-15T04:33:43.596+00:00",
+    "command_start": "2026-12-15T04:33:29.985+00:00",
+    "elapsed_ms": 13538,
+    "finished": "2026-12-15T04:33:43.597+00:00",
+    "job_id": "transit/codex/D",
+    "kind": "draft",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "4c06cf53665f4189be755ae08a6e5ad5f903f7313447855bae163eea00f64c5a",
+    "observations": 6,
+    "position": 0,
+    "prompt_sha256": "9c002096e6e159ec234958e1df719ea385bf1a35b3a2654fb1123c3f833c4cf4",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "9d53b33c807950406abd6b56894ec625d758874ad5b237cdb729c62eb4873cfc",
+    "reply_sha256": "5c13dd4cb583f08b04a4cedb7132dc0de12599bf5964548bbfacc75ec6519ac2",
+    "stack": "codex",
+    "started": "2026-12-15T04:33:29.745+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 6482,
+      "output_tokens": 476,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.024804,
+    "billed_usd": null,
+    "candidate_sha256": "44dbc36324197f730a17be509eac2945ff20a69318862c4fd0482fc0f5b4669c",
+    "command_end": "2026-12-15T04:33:58.236+00:00",
+    "command_start": "2026-12-15T04:33:46.366+00:00",
+    "elapsed_ms": 11706,
+    "finished": "2026-12-15T04:33:58.237+00:00",
+    "job_id": "transit/claude/D",
+    "kind": "draft",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "93d9df4a883d058a716d0092888b72ee302ae29cec04f49ab65e1e73363fd286",
+    "observations": 5,
+    "position": 1,
+    "prompt_sha256": "9c002096e6e159ec234958e1df719ea385bf1a35b3a2654fb1123c3f833c4cf4",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "7af65d636d28ce07f2006babef5feb54c66347ead2d9716a859eca090488686e",
+    "reply_sha256": "44dbc36324197f730a17be509eac2945ff20a69318862c4fd0482fc0f5b4669c",
+    "stack": "claude",
+    "started": "2026-12-15T04:33:46.171+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 2620,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 1432
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.021457999999999998,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:34:09.320+00:00",
+    "command_start": "2026-12-15T04:34:01.024+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 8162,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:34:09.321+00:00",
+    "forwarded": 0,
+    "job_id": "transit/codex/review-X",
+    "kind": "review",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "38a14138e28728aae890cb06cc903f8b178a1033421fa379d5397ac17aaa7c1d",
+    "observations": 6,
+    "position": 2,
+    "prompt_sha256": "40f8e05687faaada0a5d72c822f884f4e23580a3fe517b6419161af6934c92c8",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "594bbe559f1882cc02b8de82f1b587fea41e7edd434754390bc2c43230e0f6ae",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "claude",
+    "started": "2026-12-15T04:34:00.856+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 3351,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 805
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:34:16.691+00:00",
+    "command_start": "2026-12-15T04:34:12.676+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 3943,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:34:16.692+00:00",
+    "forwarded": 0,
+    "job_id": "transit/codex/review-S",
+    "kind": "review",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "099291f766f41b43c2c1c6f9ad4e974ec4b7a67fa8ae433e2c411312514b1221",
+    "observations": 4,
+    "position": 3,
+    "prompt_sha256": "40f8e05687faaada0a5d72c822f884f4e23580a3fe517b6419161af6934c92c8",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "4c5fc4a13e91550bb0c6a6d5d3510b6f3ad7663f41d0e301326781478cd4d48d",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "codex",
+    "started": "2026-12-15T04:34:12.452+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 3200,
+      "input_tokens": 7017,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.021712000000000002,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:34:27.564+00:00",
+    "command_start": "2026-12-15T04:34:19.365+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 8063,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:34:27.565+00:00",
+    "forwarded": 0,
+    "job_id": "transit/claude/review-S",
+    "kind": "review",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "f56dbbdc6ff57136bf072a8b727c8af751dc91e70d2e60753dcd90b85f27e541",
+    "observations": 5,
+    "position": 4,
+    "prompt_sha256": "12e7dcd1cfb58980a21e5baed650b0929a3f5a5b399bfdbc745102d6357a9fc6",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "cbb292454e2ab936c2f01c85a75de54a980dc93e38ede86212a0d3fa7e2c10b1",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "claude",
+    "started": "2026-12-15T04:34:19.165+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 3362,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 826
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:34:35.290+00:00",
+    "command_start": "2026-12-15T04:34:30.966+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 4266,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:34:35.290+00:00",
+    "forwarded": 0,
+    "job_id": "transit/claude/review-X",
+    "kind": "review",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "fcd628dfbc6543d0db04e804d5c145eca5228a8bf966117a476d0bf899853bd9",
+    "observations": 4,
+    "position": 5,
+    "prompt_sha256": "12e7dcd1cfb58980a21e5baed650b0929a3f5a5b399bfdbc745102d6357a9fc6",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "dcb34894bfc4fd55ac93b4925e06f01c44b63147838e54836aa412efd9943c78",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "codex",
+    "started": "2026-12-15T04:34:30.838+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7041,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.01795,
+    "billed_usd": null,
+    "candidate_sha256": "44dbc36324197f730a17be509eac2945ff20a69318862c4fd0482fc0f5b4669c",
+    "command_end": "2026-12-15T04:34:44.436+00:00",
+    "command_start": "2026-12-15T04:34:39.156+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5146,
+    "finished": "2026-12-15T04:34:44.437+00:00",
+    "job_id": "transit/claude/S",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "cac262ca3e69a072bb4476f13b01fc54b860f62b56f9c49e7d96bad4f8fc7a16",
+    "observations": 4,
+    "position": 6,
+    "prompt_sha256": "3d9e60becdec290612e02e714fb1da940cbf36277888933aa7478856aa586a41",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "6be34bd8205d319b6319daa805c9ef3902df06e8f90239b6d340d4c3b4efe5f6",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:34:38.943+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 3349,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 455
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0062345,
+    "billed_usd": null,
+    "candidate_sha256": "44dbc36324197f730a17be509eac2945ff20a69318862c4fd0482fc0f5b4669c",
+    "command_end": "2026-12-15T04:34:52.781+00:00",
+    "command_start": "2026-12-15T04:34:47.429+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5091,
+    "finished": "2026-12-15T04:34:52.781+00:00",
+    "job_id": "transit/claude/R",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "5e81b0d4031900a2d350ddd67dd00cf5577626c824bb86a39f45ceda8b9f14f4",
+    "observations": 4,
+    "position": 7,
+    "prompt_sha256": "3d9e60becdec290612e02e714fb1da940cbf36277888933aa7478856aa586a41",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "e07dab06729d85ccd2bc3e67ff44000d3a42e6d4f8417812b07c2d1fc5b555ab",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:34:47.264+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 345,
+      "cache_read_input_tokens": 3005,
+      "input_tokens": 2,
+      "output_tokens": 455
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.007180500000000001,
+    "billed_usd": null,
+    "candidate_sha256": "44dbc36324197f730a17be509eac2945ff20a69318862c4fd0482fc0f5b4669c",
+    "command_end": "2026-12-15T04:35:01.688+00:00",
+    "command_start": "2026-12-15T04:34:55.537+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 6044,
+    "finished": "2026-12-15T04:35:01.689+00:00",
+    "job_id": "transit/claude/SF",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "c144670ec53f5ffb94e7ef86bbcacebbedbe0ac63291e83b292e6731a8f8311b",
+    "observations": 4,
+    "position": 8,
+    "prompt_sha256": "3d9e60becdec290612e02e714fb1da940cbf36277888933aa7478856aa586a41",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "294c4ace93285880cb9ff7c04a39feac1c6b3d96c286524dad69feeaa294abd6",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:34:55.395+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 344,
+      "cache_read_input_tokens": 3005,
+      "input_tokens": 2,
+      "output_tokens": 550
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0062145,
+    "billed_usd": null,
+    "candidate_sha256": "44dbc36324197f730a17be509eac2945ff20a69318862c4fd0482fc0f5b4669c",
+    "command_end": "2026-12-15T04:35:10.883+00:00",
+    "command_start": "2026-12-15T04:35:05.814+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 4957,
+    "finished": "2026-12-15T04:35:10.884+00:00",
+    "job_id": "transit/claude/X",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "c5b60fdc5296c44d4bc008552063bac466d0ccd9a409c1fb594508f237a9318a",
+    "observations": 4,
+    "position": 9,
+    "prompt_sha256": "3d9e60becdec290612e02e714fb1da940cbf36277888933aa7478856aa586a41",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "368fcccdf589ff763cb5609d5cf42a994a6751e678ce646c9ddb0ccb692abb02",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:35:05.669+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 345,
+      "cache_read_input_tokens": 3005,
+      "input_tokens": 2,
+      "output_tokens": 453
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "636aa89e3d86c2bce589b3b3f262f9bae892f8df2fa083ad418ff0b64eade02d",
+    "command_end": "2026-12-15T04:35:17.648+00:00",
+    "command_start": "2026-12-15T04:35:13.595+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3988,
+    "finished": "2026-12-15T04:35:17.649+00:00",
+    "job_id": "transit/codex/SF",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "422b4cdb67e08b122054ac78eb8dbf5c38a3d71234b6aebcc77976ab0ffdb4c2",
+    "observations": 4,
+    "position": 10,
+    "prompt_sha256": "3c88161889178119127e80bdb4b5b9c71429584616d2a96d4be0216ffebd25b9",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "277a14416818ed000122cc9d592b49918c45419859b59fd144e99fb80b68ed5a",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:35:13.454+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 6999,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.006420499999999999,
+    "billed_usd": null,
+    "candidate_sha256": "44dbc36324197f730a17be509eac2945ff20a69318862c4fd0482fc0f5b4669c",
+    "command_end": "2026-12-15T04:35:28.026+00:00",
+    "command_start": "2026-12-15T04:35:21.289+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 6630,
+    "finished": "2026-12-15T04:35:28.027+00:00",
+    "job_id": "transit/claude/XF",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "a5a4ea952b89d340bbbb7e3b88a11da7c64ddf7a0cc2a9f778373aec23daa48e",
+    "observations": 5,
+    "position": 11,
+    "prompt_sha256": "3d9e60becdec290612e02e714fb1da940cbf36277888933aa7478856aa586a41",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "fd1b983f6dfbe7d5945f35340d7c1dc6b0c9ca26dd1ab145b2fb7ffa85d168da",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:35:21.078+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 344,
+      "cache_read_input_tokens": 3005,
+      "input_tokens": 2,
+      "output_tokens": 474
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "636aa89e3d86c2bce589b3b3f262f9bae892f8df2fa083ad418ff0b64eade02d",
+    "command_end": "2026-12-15T04:35:35.169+00:00",
+    "command_start": "2026-12-15T04:35:31.577+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3533,
+    "finished": "2026-12-15T04:35:35.169+00:00",
+    "job_id": "transit/codex/R",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "7daf5656287ed8d433e7372979a969628e04d083f4be32f218275c6ae7373f44",
+    "observations": 4,
+    "position": 12,
+    "prompt_sha256": "3c88161889178119127e80bdb4b5b9c71429584616d2a96d4be0216ffebd25b9",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "77f7b594e1b80e3a5ce8da7ca8e212e7dc2fea8661c49904069c89d80b06eef3",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:35:31.448+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 6999,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "636aa89e3d86c2bce589b3b3f262f9bae892f8df2fa083ad418ff0b64eade02d",
+    "command_end": "2026-12-15T04:35:41.604+00:00",
+    "command_start": "2026-12-15T04:35:37.863+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3689,
+    "finished": "2026-12-15T04:35:41.605+00:00",
+    "job_id": "transit/codex/XF",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "6a1c4924fbd19f715cf368d2dadd1a229b4f4117d55b51ccb079424ab4e9510f",
+    "observations": 4,
+    "position": 13,
+    "prompt_sha256": "3c88161889178119127e80bdb4b5b9c71429584616d2a96d4be0216ffebd25b9",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "aa97038e25477b7459f11993a540e2e1550c46aae80b6fb0185231af9f323e00",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:35:37.740+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 6996,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "636aa89e3d86c2bce589b3b3f262f9bae892f8df2fa083ad418ff0b64eade02d",
+    "command_end": "2026-12-15T04:35:48.307+00:00",
+    "command_start": "2026-12-15T04:35:43.962+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 4283,
+    "finished": "2026-12-15T04:35:48.307+00:00",
+    "job_id": "transit/codex/S",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "c0bcf2ae05990526ad0aff587353894281e99f5033b19419bbcfa408adb3fa88",
+    "observations": 4,
+    "position": 14,
+    "prompt_sha256": "3c88161889178119127e80bdb4b5b9c71429584616d2a96d4be0216ffebd25b9",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "54cd3704675be2ef9cf4cd250efbc71e0467f7402e4ed552b4a5ac2ef0a047ce",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:35:43.693+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 6996,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "636aa89e3d86c2bce589b3b3f262f9bae892f8df2fa083ad418ff0b64eade02d",
+    "command_end": "2026-12-15T04:35:56.262+00:00",
+    "command_start": "2026-12-15T04:35:52.243+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3947,
+    "finished": "2026-12-15T04:35:56.262+00:00",
+    "job_id": "transit/codex/X",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "1ae316ef8a38a4cd69a1e892d207a22b338a44faeff31b18973986a04fe9caa6",
+    "observations": 4,
+    "position": 15,
+    "prompt_sha256": "3c88161889178119127e80bdb4b5b9c71429584616d2a96d4be0216ffebd25b9",
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "a45bcd2afdfa221a9d49a5a6d3144d008f5fb101695c64da82a4b2474618a750",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:35:52.017+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 3200,
+      "input_tokens": 6996,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "billed_usd": null,
+    "cpu_ms": 11163,
+    "elapsed_ms": 6582,
+    "finished": "2026-12-15T04:36:05.434+00:00",
+    "job_id": "transit/score",
+    "kind": "score",
+    "position": 16,
+    "public_sha256": "e02c7a35f03f9cf0a58714b128a6f2983806d01393d535804ac7e4e95081abe2",
+    "reason": "completed",
+    "receipt_sha256": "2a45d38ee25c8c6d8741a120a7307efef9edaaadad181ecc4951223ed3be8783",
+    "stack": null,
+    "started": "2026-12-15T04:35:58.852+00:00",
+    "state": "done",
+    "suites": {
+      "transit/claude/D": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/claude/R": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/claude/S": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/claude/SF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/claude/X": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/claude/XF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/codex/D": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/codex/R": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/codex/S": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/codex/SF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/codex/X": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "transit/codex/XF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      }
+    },
+    "usage": null
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "da295debaf2081d6d7bba2c32ed8a07273342d987aa22f170741b4cd007ff392",
+    "command_end": "2026-12-15T04:36:42.860+00:00",
+    "command_start": "2026-12-15T04:36:23.983+00:00",
+    "elapsed_ms": 18819,
+    "finished": "2026-12-15T04:36:42.861+00:00",
+    "job_id": "matching/codex/D",
+    "kind": "draft",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "05508a2212af46925963f9f551ba5e25af352cca6390128fd28e4db825a93776",
+    "observations": 7,
+    "position": 17,
+    "prompt_sha256": "a8d14b44a5215f9c106d615e6f8efeba58c647d27620b7866c139f3d2411f267",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "02c07d51fa807af0a8dc89e6541fa2e78384ecc36053b663e1f3efe2b1e10c8d",
+    "reply_sha256": "fd832626ecf7eb8f738f63693cabdb0f2ecad1819f8e68bf498897f00d1adb8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:36:23.794+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 6881,
+      "output_tokens": 719,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.028652,
+    "billed_usd": null,
+    "candidate_sha256": "38f40f726f8c4fc13c4c50b7bca0203a8578003d02212a2c62575b3fabe7406d",
+    "command_end": "2026-12-15T04:36:57.260+00:00",
+    "command_start": "2026-12-15T04:36:46.170+00:00",
+    "elapsed_ms": 10733,
+    "finished": "2026-12-15T04:36:57.261+00:00",
+    "job_id": "matching/claude/D",
+    "kind": "draft",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "2482e33da32fe07438a800fd68dff9d052dce23053e8a4c14c5baf4029b4a58e",
+    "observations": 5,
+    "position": 18,
+    "prompt_sha256": "a8d14b44a5215f9c106d615e6f8efeba58c647d27620b7866c139f3d2411f267",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "1bb7a9ceb0f73dbe78853185e9be56445902f6ff30f69a31d5d3b9dc54189384",
+    "reply_sha256": "38f40f726f8c4fc13c4c50b7bca0203a8578003d02212a2c62575b3fabe7406d",
+    "stack": "claude",
+    "started": "2026-12-15T04:36:45.934+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 3202,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 1584
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.025224,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:37:08.035+00:00",
+    "command_start": "2026-12-15T04:36:59.878+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 8037,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:37:08.037+00:00",
+    "forwarded": 0,
+    "job_id": "matching/codex/review-X",
+    "kind": "review",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "ccb086f0dd5df526f36101741d22237d636d19de96fca68c1237c80e8494ce24",
+    "observations": 5,
+    "position": 19,
+    "prompt_sha256": "d7f1631ac08f91bb13d19b907acae15de7a63c75fae6d326fdafeb8b96cb91a7",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "e27db96af48cb2dc5fd24c554de6e237c74f4b02ecf25689b2a1c113b06255ca",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "claude",
+    "started": "2026-12-15T04:36:59.732+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 4285,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 808
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:37:14.782+00:00",
+    "command_start": "2026-12-15T04:37:10.780+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 3944,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:37:14.783+00:00",
+    "forwarded": 0,
+    "job_id": "matching/codex/review-S",
+    "kind": "review",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "03bb28eb07b1d6fb6b9f08b3d90b34e3d7fcc6eb1798224139962e4403f15645",
+    "observations": 4,
+    "position": 20,
+    "prompt_sha256": "d7f1631ac08f91bb13d19b907acae15de7a63c75fae6d326fdafeb8b96cb91a7",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "8a6a7701bf6f9dbecac906b88a96bdb4bfc4ede56b45c3a127333b9fcba0d8a1",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "codex",
+    "started": "2026-12-15T04:37:10.568+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7652,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:37:21.436+00:00",
+    "command_start": "2026-12-15T04:37:17.523+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 3856,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:37:21.436+00:00",
+    "forwarded": 0,
+    "job_id": "matching/claude/review-X",
+    "kind": "review",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "c7fca510357d4c87d916c261dd103ae2e0d0e2ee6853216a1934ec34cd382f2f",
+    "observations": 4,
+    "position": 21,
+    "prompt_sha256": "55bdc85827047203c9c7d1e8948d5ff6fe111ced051b047bb5fa5542eed89e66",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "a3227f977e888e8a33d1e470b1bc8bbde8acff52f866fd130769b6233731827b",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "codex",
+    "started": "2026-12-15T04:37:17.385+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7660,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.024124,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:37:31.645+00:00",
+    "command_start": "2026-12-15T04:37:24.078+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 7415,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:37:31.645+00:00",
+    "forwarded": 0,
+    "job_id": "matching/claude/review-S",
+    "kind": "review",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "0c122c79bd39c41fa21e572f25666663781f946992d5302fa09ab5a03c778534",
+    "observations": 5,
+    "position": 22,
+    "prompt_sha256": "55bdc85827047203c9c7d1e8948d5ff6fe111ced051b047bb5fa5542eed89e66",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "bcd2a641f62b2ece950fa2f62c732344424970b10a02da69b14757c8202a0325",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "claude",
+    "started": "2026-12-15T04:37:23.868+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 4290,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 696
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.021288,
+    "billed_usd": null,
+    "candidate_sha256": "38f40f726f8c4fc13c4c50b7bca0203a8578003d02212a2c62575b3fabe7406d",
+    "command_end": "2026-12-15T04:37:40.211+00:00",
+    "command_start": "2026-12-15T04:37:34.793+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5298,
+    "finished": "2026-12-15T04:37:40.212+00:00",
+    "job_id": "matching/claude/S",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "5e5ea839f42f0a6c34419d744d25e9e1436d9f5ec0dd160b6553fc15768da1e8",
+    "observations": 4,
+    "position": 23,
+    "prompt_sha256": "ef3b6cb75099479fe84675df019dc7a438d32df2c9576f6ac1debcd8d0226d4c",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "039ad2207d5084a41f488aee004980720401abb77cf9e1ec6cd21d0c9a76c01e",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:37:34.641+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 4276,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 418
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "da295debaf2081d6d7bba2c32ed8a07273342d987aa22f170741b4cd007ff392",
+    "command_end": "2026-12-15T04:37:48.371+00:00",
+    "command_start": "2026-12-15T04:37:43.647+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 4645,
+    "finished": "2026-12-15T04:37:48.372+00:00",
+    "job_id": "matching/codex/SF",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "271a259ba48c8e355d0e7c22f2158e719028ff63ac246dd3dd8bafc7d865a937",
+    "observations": 4,
+    "position": 24,
+    "prompt_sha256": "f8cbf74cd58d40638f80029ef25d5af9a231477cd39cd646473666268c1ff41b",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "32fe952ef3e7c481aeeaf2be00957040c08df59a168e9f5cda0ec99a73e54670",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:37:43.516+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7629,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "da295debaf2081d6d7bba2c32ed8a07273342d987aa22f170741b4cd007ff392",
+    "command_end": "2026-12-15T04:37:56.608+00:00",
+    "command_start": "2026-12-15T04:37:52.921+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3629,
+    "finished": "2026-12-15T04:37:56.608+00:00",
+    "job_id": "matching/codex/X",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "be6b2ce7abc6fedc3ea0401fbcaa76e4708a668c464430d34fadd0adcc0d2a87",
+    "observations": 4,
+    "position": 25,
+    "prompt_sha256": "f8cbf74cd58d40638f80029ef25d5af9a231477cd39cd646473666268c1ff41b",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "ff987c0de9b60cd8cb4e4b9bc89a0291d94536a1568bcade429bd9cd2824a981",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:37:52.791+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7626,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "da295debaf2081d6d7bba2c32ed8a07273342d987aa22f170741b4cd007ff392",
+    "command_end": "2026-12-15T04:38:03.468+00:00",
+    "command_start": "2026-12-15T04:37:59.808+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3603,
+    "finished": "2026-12-15T04:38:03.469+00:00",
+    "job_id": "matching/codex/S",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "09e4d67ed2716a6314f31530c87423135378d69babdb9318bdf73cc2bfe22bfe",
+    "observations": 4,
+    "position": 26,
+    "prompt_sha256": "f8cbf74cd58d40638f80029ef25d5af9a231477cd39cd646473666268c1ff41b",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "0e621a5d4fcd4c55e6908687a498bd77676b27ec06092449a32ba6a1c2a11bc1",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:37:59.675+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7629,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.006845199999999999,
+    "billed_usd": null,
+    "candidate_sha256": "38f40f726f8c4fc13c4c50b7bca0203a8578003d02212a2c62575b3fabe7406d",
+    "command_end": "2026-12-15T04:38:11.848+00:00",
+    "command_start": "2026-12-15T04:38:06.356+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5355,
+    "finished": "2026-12-15T04:38:11.849+00:00",
+    "job_id": "matching/claude/X",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "b0d5951955c4a45160c74ad7ce2bdf9b0dcc40b4cee54ebb6e270d5571b46ada",
+    "observations": 4,
+    "position": 27,
+    "prompt_sha256": "ef3b6cb75099479fe84675df019dc7a438d32df2c9576f6ac1debcd8d0226d4c",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "2050331cff81ac2a7c8097e671d580f419957503a57b852c12dcc815992c321e",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:38:06.165+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 342,
+      "cache_read_input_tokens": 3932,
+      "input_tokens": 2,
+      "output_tokens": 508
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.007059199999999999,
+    "billed_usd": null,
+    "candidate_sha256": "38f40f726f8c4fc13c4c50b7bca0203a8578003d02212a2c62575b3fabe7406d",
+    "command_end": "2026-12-15T04:38:20.758+00:00",
+    "command_start": "2026-12-15T04:38:15.069+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5558,
+    "finished": "2026-12-15T04:38:20.758+00:00",
+    "job_id": "matching/claude/SF",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "2a5cfbc155946b00bc12c582d54e8fed9c7b708107466ede43b2bf571e83f243",
+    "observations": 4,
+    "position": 28,
+    "prompt_sha256": "ef3b6cb75099479fe84675df019dc7a438d32df2c9576f6ac1debcd8d0226d4c",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "aebc80c1c6d312537c99df3d394420bcd23cd60f389b7f65a3fd5ddeca004a40",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:38:14.901+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 343,
+      "cache_read_input_tokens": 3932,
+      "input_tokens": 2,
+      "output_tokens": 529
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "da295debaf2081d6d7bba2c32ed8a07273342d987aa22f170741b4cd007ff392",
+    "command_end": "2026-12-15T04:38:27.622+00:00",
+    "command_start": "2026-12-15T04:38:23.572+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3994,
+    "finished": "2026-12-15T04:38:27.623+00:00",
+    "job_id": "matching/codex/R",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "0d000fd9aef1ed1c492f58f01303803b9b60c29dc44fd8c96fa8486bf897aac7",
+    "observations": 4,
+    "position": 29,
+    "prompt_sha256": "f8cbf74cd58d40638f80029ef25d5af9a231477cd39cd646473666268c1ff41b",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "5da23e9f3282b59c1846edb0e60ad635e0c8a2f4bc360be247bff39dcba9b723",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:38:23.447+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 3200,
+      "input_tokens": 7629,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "da295debaf2081d6d7bba2c32ed8a07273342d987aa22f170741b4cd007ff392",
+    "command_end": "2026-12-15T04:38:33.966+00:00",
+    "command_start": "2026-12-15T04:38:30.170+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3741,
+    "finished": "2026-12-15T04:38:33.967+00:00",
+    "job_id": "matching/codex/XF",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "f91bae12ddbf8201500ba9d5b2ec29d80e94a64089f0193eae5adb44fffb92f1",
+    "observations": 4,
+    "position": 30,
+    "prompt_sha256": "f8cbf74cd58d40638f80029ef25d5af9a231477cd39cd646473666268c1ff41b",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "08bb6dceba69c97112b849d763032a759897a3b5891240d116e29825c0b3fa4e",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:38:30.046+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7629,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0056072000000000006,
+    "billed_usd": null,
+    "candidate_sha256": "38f40f726f8c4fc13c4c50b7bca0203a8578003d02212a2c62575b3fabe7406d",
+    "command_end": "2026-12-15T04:38:41.674+00:00",
+    "command_start": "2026-12-15T04:38:36.752+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 4755,
+    "finished": "2026-12-15T04:38:41.674+00:00",
+    "job_id": "matching/claude/R",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "337fb7eaf40a652f3a2c895703e1f3136053857b2641902867cb336e0f5e8125",
+    "observations": 4,
+    "position": 31,
+    "prompt_sha256": "ef3b6cb75099479fe84675df019dc7a438d32df2c9576f6ac1debcd8d0226d4c",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "d63b86987aa483d2f8b217a75c9f78a35cca9ba1313b3d4e207a6468bbaec479",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:38:36.575+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 345,
+      "cache_read_input_tokens": 3932,
+      "input_tokens": 2,
+      "output_tokens": 383
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0073272,
+    "billed_usd": null,
+    "candidate_sha256": "38f40f726f8c4fc13c4c50b7bca0203a8578003d02212a2c62575b3fabe7406d",
+    "command_end": "2026-12-15T04:38:51.537+00:00",
+    "command_start": "2026-12-15T04:38:45.190+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 6213,
+    "finished": "2026-12-15T04:38:51.538+00:00",
+    "job_id": "matching/claude/XF",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "9b15d22f8ffed8eaefb3144a8c31c1129e0211d88cde2ab867a0d1896de48d06",
+    "observations": 4,
+    "position": 32,
+    "prompt_sha256": "ef3b6cb75099479fe84675df019dc7a438d32df2c9576f6ac1debcd8d0226d4c",
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "2f188b414ea421c90304b5434cf5fde9a16b2f02b733e8fd84c2c35d37a1d14c",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:38:45.032+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 345,
+      "cache_read_input_tokens": 3932,
+      "input_tokens": 2,
+      "output_tokens": 555
+    },
+    "version": "2.1.347"
+  },
+  {
+    "billed_usd": null,
+    "cpu_ms": 11762,
+    "elapsed_ms": 7764,
+    "finished": "2026-12-15T04:39:01.932+00:00",
+    "job_id": "matching/score",
+    "kind": "score",
+    "position": 33,
+    "public_sha256": "3039eeabb3632ee149623039e3633cf136e82bafd45c8828b7675ace0a24af20",
+    "reason": "completed",
+    "receipt_sha256": "1fa224fac5dbee6ffdc6ab0adc19a4a896e3597208dbb4c4b635d750b1fbbad3",
+    "stack": null,
+    "started": "2026-12-15T04:38:54.166+00:00",
+    "state": "done",
+    "suites": {
+      "matching/claude/D": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/claude/R": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/claude/S": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/claude/SF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/claude/X": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/claude/XF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/codex/D": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/codex/R": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/codex/S": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/codex/SF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/codex/X": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "matching/codex/XF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      }
+    },
+    "usage": null
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "9e68f7b44333de6e4c42c282b35b2a7a41a7900f169b104b2ad84592295b33fe",
+    "command_end": "2026-12-15T04:39:32.537+00:00",
+    "command_start": "2026-12-15T04:39:12.245+00:00",
+    "elapsed_ms": 20225,
+    "finished": "2026-12-15T04:39:32.538+00:00",
+    "job_id": "calendarflow/codex/D",
+    "kind": "draft",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "6670bbea1387c836d49ce5b3a0840c02abb28b78cd0942ab982ffc6615a03dc1",
+    "observations": 7,
+    "position": 34,
+    "prompt_sha256": "79fe0efec53f9d9ecd7fd867e6c58e15ce009f5a206a91e348ca8740a23a796a",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "0174b518deb01a50ef319bd71972ca9e4b2ae4f76d49697f71ce46146c79fdd6",
+    "reply_sha256": "c1162dd67006b0a92ea1b4bdf2f4d22dbe2b33a879af6efd9a151e55ba909e1b",
+    "stack": "codex",
+    "started": "2026-12-15T04:39:12.067+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7059,
+      "output_tokens": 797,
+      "reasoning_output_tokens": 19
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.03486,
+    "billed_usd": null,
+    "candidate_sha256": "0308d8dcde17312009daa806f29d3b1ad234f52aab06224020f002b30ef3dd8d",
+    "command_end": "2026-12-15T04:39:51.315+00:00",
+    "command_start": "2026-12-15T04:39:35.352+00:00",
+    "elapsed_ms": 15796,
+    "finished": "2026-12-15T04:39:51.316+00:00",
+    "job_id": "calendarflow/claude/D",
+    "kind": "draft",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "a5186ba9f2a3ec04f5a68a8878e30033e0efd6e43e1135689b5e59e8ec5e6108",
+    "observations": 6,
+    "position": 35,
+    "prompt_sha256": "79fe0efec53f9d9ecd7fd867e6c58e15ce009f5a206a91e348ca8740a23a796a",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "2b6a47f6f895886dac8156c4ebb01e33dff16e7d84e0eaaf4648ad57877a4321",
+    "reply_sha256": "0308d8dcde17312009daa806f29d3b1ad234f52aab06224020f002b30ef3dd8d",
+    "stack": "claude",
+    "started": "2026-12-15T04:39:35.150+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 3419,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 2118
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:39:59.553+00:00",
+    "command_start": "2026-12-15T04:39:55.137+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 4278,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:39:59.554+00:00",
+    "forwarded": 0,
+    "job_id": "calendarflow/codex/review-S",
+    "kind": "review",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "872fab95fb6ca3e54c5cde7f8ffe2017919fd522845d7f7d2f12dac34b411c51",
+    "observations": 4,
+    "position": 36,
+    "prompt_sha256": "2ec6c6c7447c117123b4a01a7a054661a855d39724b8b20d388746986d09e9a4",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "2a38cbe5fddb3c970a0fce8d93584012826e297043d5ddc86c99ee3cf3f2dae0",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "codex",
+    "started": "2026-12-15T04:39:54.244+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7890,
+      "output_tokens": 40,
+      "reasoning_output_tokens": 33
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.026498,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:40:10.435+00:00",
+    "command_start": "2026-12-15T04:40:02.423+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 7833,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:40:10.436+00:00",
+    "forwarded": 0,
+    "job_id": "calendarflow/claude/review-S",
+    "kind": "review",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "77b03d24a4c0976234fd7f501821119a3136e9a74e40965eada3bca44f1bf38e",
+    "observations": 5,
+    "position": 37,
+    "prompt_sha256": "8d68f2a73a9eb0cd77d1f712a5081dcdf2b4d725feacff77f4fbad935ea25a48",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "2aa040ef651da93ff3651195a99447d1f67c60930f688e608e83543ccd0f327d",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "claude",
+    "started": "2026-12-15T04:40:02.242+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 4651,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 789
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:40:19.914+00:00",
+    "command_start": "2026-12-15T04:40:14.021+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 5597,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:40:19.915+00:00",
+    "forwarded": 0,
+    "job_id": "calendarflow/claude/review-X",
+    "kind": "review",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "92be83cc8bd03d595c018853cbeeca6f6b59f1b363005a46b008542252571659",
+    "observations": 4,
+    "position": 38,
+    "prompt_sha256": "8d68f2a73a9eb0cd77d1f712a5081dcdf2b4d725feacff77f4fbad935ea25a48",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "267976f0dfdb1a5199d8345d2187e42f6ee8bfd50e2ab8b4f337aa7d4138f598",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "codex",
+    "started": "2026-12-15T04:40:13.250+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7955,
+      "output_tokens": 34,
+      "reasoning_output_tokens": 27
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.030788000000000003,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:40:36.574+00:00",
+    "command_start": "2026-12-15T04:40:23.154+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 13253,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:40:36.576+00:00",
+    "forwarded": 0,
+    "job_id": "calendarflow/codex/review-X",
+    "kind": "review",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "39e804df8e960cd1b9ba39d404afaa0af781b097fffef6b1f1ce7edb1df5f919",
+    "observations": 6,
+    "position": 39,
+    "prompt_sha256": "2ec6c6c7447c117123b4a01a7a054661a855d39724b8b20d388746986d09e9a4",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "b94d93ebd365206fa4785f387af1214fd42f3ff1f97ec24bfafdc850739a00e5",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "claude",
+    "started": "2026-12-15T04:40:22.942+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 4571,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 1250
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "9e68f7b44333de6e4c42c282b35b2a7a41a7900f169b104b2ad84592295b33fe",
+    "command_end": "2026-12-15T04:40:44.241+00:00",
+    "command_start": "2026-12-15T04:40:40.421+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3758,
+    "finished": "2026-12-15T04:40:44.242+00:00",
+    "job_id": "calendarflow/codex/X",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "7abcb3183e76d2f75f31c25b906004b6d72d9d8a53b14f849b2bc901f58eeea0",
+    "observations": 4,
+    "position": 40,
+    "prompt_sha256": "e2e1c54e48a34daf537ae487b43549690ad5a2e28a83e8241086e9a51e2de034",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "f80a4df5b6d78cc4f6125f58a8060047ee7d994cea49ee44397beaa4de9d9563",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:40:40.213+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7867,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "9e68f7b44333de6e4c42c282b35b2a7a41a7900f169b104b2ad84592295b33fe",
+    "command_end": "2026-12-15T04:40:51.194+00:00",
+    "command_start": "2026-12-15T04:40:47.140+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3990,
+    "finished": "2026-12-15T04:40:51.195+00:00",
+    "job_id": "calendarflow/codex/R",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "3cfd1a81bf7573e0fc5cae45d199c4cb69beeccf5b0ce51b1e1fc332c7687cfd",
+    "observations": 4,
+    "position": 41,
+    "prompt_sha256": "e2e1c54e48a34daf537ae487b43549690ad5a2e28a83e8241086e9a51e2de034",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "784df317a8c8cc202832be743f6bc8afbcaf03c4af942664cd645376e149f530",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:40:47.002+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7867,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "9e68f7b44333de6e4c42c282b35b2a7a41a7900f169b104b2ad84592295b33fe",
+    "command_end": "2026-12-15T04:40:57.432+00:00",
+    "command_start": "2026-12-15T04:40:53.803+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3569,
+    "finished": "2026-12-15T04:40:57.433+00:00",
+    "job_id": "calendarflow/codex/SF",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "1d6d45c6b930c0d5561e9cb67fc442e70960dbe91ae0fbe4120af2032455a9e2",
+    "observations": 4,
+    "position": 42,
+    "prompt_sha256": "e2e1c54e48a34daf537ae487b43549690ad5a2e28a83e8241086e9a51e2de034",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "b797871c5deb2e499da5d2350d2224a88fd76e428570dca199e06bb6f7e00bd8",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:40:53.674+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7864,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.023558000000000003,
+    "billed_usd": null,
+    "candidate_sha256": "0308d8dcde17312009daa806f29d3b1ad234f52aab06224020f002b30ef3dd8d",
+    "command_end": "2026-12-15T04:41:05.961+00:00",
+    "command_start": "2026-12-15T04:41:00.001+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5754,
+    "finished": "2026-12-15T04:41:05.961+00:00",
+    "job_id": "calendarflow/claude/SF",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "04f4695be5d004fc3a82171ad00bbbeb1f8eed7c1d5da54000d8e96231b1b5ac",
+    "observations": 5,
+    "position": 43,
+    "prompt_sha256": "09a0c154573b0591e3d40bb08d98f5bd1d3d15f4fb1a67b0ffd5036295085a9b",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "c4c7bb19ed83858d1d892aa3ff5d6767669ddadcdcaf7a86a22f2fb097e07f05",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:40:59.815+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 4636,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 501
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0074852,
+    "billed_usd": null,
+    "candidate_sha256": "0308d8dcde17312009daa806f29d3b1ad234f52aab06224020f002b30ef3dd8d",
+    "command_end": "2026-12-15T04:41:15.082+00:00",
+    "command_start": "2026-12-15T04:41:08.868+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 6095,
+    "finished": "2026-12-15T04:41:15.083+00:00",
+    "job_id": "calendarflow/claude/XF",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "97acdfb21cb5b0d4a205307d217ca25bec43a5983a1326267e7b6c2ee27a5bea",
+    "observations": 4,
+    "position": 44,
+    "prompt_sha256": "09a0c154573b0591e3d40bb08d98f5bd1d3d15f4fb1a67b0ffd5036295085a9b",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "37df966bce4024da8ccc21369682c73dd82269041e078f3f21849758578d94e1",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:41:08.723+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 343,
+      "cache_read_input_tokens": 4292,
+      "input_tokens": 2,
+      "output_tokens": 568
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0069712,
+    "billed_usd": null,
+    "candidate_sha256": "0308d8dcde17312009daa806f29d3b1ad234f52aab06224020f002b30ef3dd8d",
+    "command_end": "2026-12-15T04:41:23.772+00:00",
+    "command_start": "2026-12-15T04:41:17.764+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5885,
+    "finished": "2026-12-15T04:41:23.773+00:00",
+    "job_id": "calendarflow/claude/S",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "3af8e65305c09a2bd422ec3a61f81d85e48e27a80e7b5b59dc74be77f184c13c",
+    "observations": 4,
+    "position": 45,
+    "prompt_sha256": "09a0c154573b0591e3d40bb08d98f5bd1d3d15f4fb1a67b0ffd5036295085a9b",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "7a08383f47e19a81886b1d73b92827144ba254f130fe3ad414f29415ab64c0c4",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:41:17.625+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 342,
+      "cache_read_input_tokens": 4292,
+      "input_tokens": 2,
+      "output_tokens": 517
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "9e68f7b44333de6e4c42c282b35b2a7a41a7900f169b104b2ad84592295b33fe",
+    "command_end": "2026-12-15T04:41:30.160+00:00",
+    "command_start": "2026-12-15T04:41:26.475+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 3628,
+    "finished": "2026-12-15T04:41:30.161+00:00",
+    "job_id": "calendarflow/codex/XF",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "fd35e9064886dbc872d2b52b0e67c8401288e6e724b1e98a807ddc9dc0473ff4",
+    "observations": 4,
+    "position": 46,
+    "prompt_sha256": "e2e1c54e48a34daf537ae487b43549690ad5a2e28a83e8241086e9a51e2de034",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "e2bcb00f436d2701effbf95ae06ad92abbd137ef36189bf404ac1687e026d0d7",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:41:26.351+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7864,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0069692,
+    "billed_usd": null,
+    "candidate_sha256": "0308d8dcde17312009daa806f29d3b1ad234f52aab06224020f002b30ef3dd8d",
+    "command_end": "2026-12-15T04:41:38.773+00:00",
+    "command_start": "2026-12-15T04:41:32.922+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5732,
+    "finished": "2026-12-15T04:41:38.774+00:00",
+    "job_id": "calendarflow/claude/X",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "c864e23947de69715bfa892d910fb64c219b8f197c592641d5f2adf3b288667a",
+    "observations": 4,
+    "position": 47,
+    "prompt_sha256": "09a0c154573b0591e3d40bb08d98f5bd1d3d15f4fb1a67b0ffd5036295085a9b",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "4b0dd92e7a48050ca9c2d9751ff472f501583f9618215768200c44c2d05620e3",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:41:32.771+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 344,
+      "cache_read_input_tokens": 4292,
+      "input_tokens": 2,
+      "output_tokens": 516
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "9e68f7b44333de6e4c42c282b35b2a7a41a7900f169b104b2ad84592295b33fe",
+    "command_end": "2026-12-15T04:41:46.351+00:00",
+    "command_start": "2026-12-15T04:41:41.584+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 4705,
+    "finished": "2026-12-15T04:41:46.352+00:00",
+    "job_id": "calendarflow/codex/S",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "27fd09587686ad990198990b192365fedc7e6026b08111cc95c11ff725b3856c",
+    "observations": 4,
+    "position": 48,
+    "prompt_sha256": "e2e1c54e48a34daf537ae487b43549690ad5a2e28a83e8241086e9a51e2de034",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "bec023c78c3e165d22852fc797b60ed156567138b7e2a4be61a22b15598c267f",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:41:41.458+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 3200,
+      "input_tokens": 7867,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.007543200000000001,
+    "billed_usd": null,
+    "candidate_sha256": "0308d8dcde17312009daa806f29d3b1ad234f52aab06224020f002b30ef3dd8d",
+    "command_end": "2026-12-15T04:41:55.915+00:00",
+    "command_start": "2026-12-15T04:41:49.238+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 6540,
+    "finished": "2026-12-15T04:41:55.915+00:00",
+    "job_id": "calendarflow/claude/R",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "efd9d30fc57bf14007e967e397a24687d86e0916ffc23144ccf3fe90294b94d6",
+    "observations": 5,
+    "position": 49,
+    "prompt_sha256": "09a0c154573b0591e3d40bb08d98f5bd1d3d15f4fb1a67b0ffd5036295085a9b",
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "764aa7d983998fc0921b56bab133bb6c46fb46b870805b1458a0b7c2d86b44b7",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:41:49.073+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 345,
+      "cache_read_input_tokens": 4292,
+      "input_tokens": 2,
+      "output_tokens": 573
+    },
+    "version": "2.1.347"
+  },
+  {
+    "billed_usd": null,
+    "cpu_ms": 13326,
+    "elapsed_ms": 9454,
+    "finished": "2026-12-15T04:42:08.705+00:00",
+    "job_id": "calendarflow/score",
+    "kind": "score",
+    "position": 50,
+    "public_sha256": "d8eb5ea360ee0faec652c1fa52f3dac8e68905639c3822fb53fbcafa83791909",
+    "reason": "completed",
+    "receipt_sha256": "8ea6affc81ba3becd393f43ca67a2e2707bb8df8cdd378a9823cd1eb239baf4f",
+    "stack": null,
+    "started": "2026-12-15T04:41:59.250+00:00",
+    "state": "done",
+    "suites": {
+      "calendarflow/claude/D": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/claude/R": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/claude/S": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/claude/SF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/claude/X": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/claude/XF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/codex/D": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/codex/R": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/codex/S": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/codex/SF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/codex/X": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "calendarflow/codex/XF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      }
+    },
+    "usage": null
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.032034,
+    "billed_usd": null,
+    "candidate_sha256": "1b81fea1b53f768b0d382c73ab88fabed2cbdfcfb5ddfa45a92f1d9b31c91677",
+    "command_end": "2026-12-15T04:42:46.995+00:00",
+    "command_start": "2026-12-15T04:42:31.944+00:00",
+    "elapsed_ms": 14893,
+    "finished": "2026-12-15T04:42:46.996+00:00",
+    "job_id": "parcel/claude/D",
+    "kind": "draft",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "7af202f2817159eb281b50265a7e5dd6f8eb3b79cfbd2c4a60f471c63c4f191d",
+    "observations": 6,
+    "position": 51,
+    "prompt_sha256": "d5449fbdd5fb0c051c2ddb6084f867fe067dba7d2de673260583bdaee3c042a0",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "fc1d1bdbf3f6dd8e3b2877c0df1f3f0b044cfe177736f163c9c0f6153b9c0cce",
+    "reply_sha256": "0ad38ecd562b5c4454da59a36aadda4742395b045d4d9dd90c5e7003bba25728",
+    "stack": "claude",
+    "started": "2026-12-15T04:42:31.740+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 3195,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 1925
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "49dc1a01bb21429aa6789b4f6f9799b443faba8d819f55c83ac446bec050b574",
+    "command_end": "2026-12-15T04:43:08.402+00:00",
+    "command_start": "2026-12-15T04:42:49.791+00:00",
+    "elapsed_ms": 18543,
+    "finished": "2026-12-15T04:43:08.407+00:00",
+    "job_id": "parcel/codex/D",
+    "kind": "draft",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "538e0ecd9a6d22cc08c69134712f7159c38b7d15c1ffac19f54bda6fcb9b3f4c",
+    "observations": 7,
+    "position": 52,
+    "prompt_sha256": "d5449fbdd5fb0c051c2ddb6084f867fe067dba7d2de673260583bdaee3c042a0",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "d23e2a4c1fda42a6e9325374937947bc54911df91b993083b91dbcb0e3b85414",
+    "reply_sha256": "6d67348b6fdd4de3e444211a7fb358c393abe0f9a6b08eea8e196757f6ada864",
+    "stack": "codex",
+    "started": "2026-12-15T04:42:49.570+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 6906,
+      "output_tokens": 726,
+      "reasoning_output_tokens": 70
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.027648,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:43:21.898+00:00",
+    "command_start": "2026-12-15T04:43:11.879+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 9839,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:43:21.899+00:00",
+    "forwarded": 0,
+    "job_id": "parcel/claude/review-S",
+    "kind": "review",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "84acebe293d973bf52c787f0c9a3669f96d5ee2368263e13e8ce656f1344015f",
+    "observations": 5,
+    "position": 53,
+    "prompt_sha256": "bbe6a56327436706fc6bd3c2c590e9286d7ca663bbacd1e7d2559029f04693c0",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "63577bff3fc962190f3cd7c3d2549339b0054f4c3790a7c72ad4ce6cc352ecca",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "claude",
+    "started": "2026-12-15T04:43:11.687+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 4496,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 966
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.027229999999999997,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:43:34.833+00:00",
+    "command_start": "2026-12-15T04:43:25.190+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 9529,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:43:34.833+00:00",
+    "forwarded": 0,
+    "job_id": "parcel/codex/review-X",
+    "kind": "review",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "f29c2af24220641cd73e2321369872ca075e5f47805cf5451883831c5872e2aa",
+    "observations": 5,
+    "position": 54,
+    "prompt_sha256": "19ddbcc33c0e7535bd89d0c9dce9ffb35365c6005ab3ae68d75378d6edd34537",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "cc2c378bf82eba23fabad5fb41aa35bc3c0a08bc63d26c2bfc21901ffd1b57d1",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "claude",
+    "started": "2026-12-15T04:43:25.044+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 4469,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 935
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:43:44.636+00:00",
+    "command_start": "2026-12-15T04:43:38.147+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 6367,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:43:44.637+00:00",
+    "forwarded": 0,
+    "job_id": "parcel/codex/review-S",
+    "kind": "review",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "424f9766813fb3120cef68045e5ae1dc805233659361aa976de0a5e0c5b77192",
+    "observations": 5,
+    "position": 55,
+    "prompt_sha256": "19ddbcc33c0e7535bd89d0c9dce9ffb35365c6005ab3ae68d75378d6edd34537",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "3951ec8e6dcbebbffc08b110dc0ab76eef26eecd66913a3081606c006e2936bb",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "codex",
+    "started": "2026-12-15T04:43:37.882+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7829,
+      "output_tokens": 28,
+      "reasoning_output_tokens": 21
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "claims": 0,
+    "command_end": "2026-12-15T04:43:55.509+00:00",
+    "command_start": "2026-12-15T04:43:51.332+00:00",
+    "cpu_ms": 0,
+    "decisions": [],
+    "elapsed_ms": 4117,
+    "filtered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "finished": "2026-12-15T04:43:55.509+00:00",
+    "forwarded": 0,
+    "job_id": "parcel/claude/review-X",
+    "kind": "review",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "08c1994020c8db09a3aba00d648e6926a9b740ed85c12b7a4f4c869e79ac1c75",
+    "observations": 4,
+    "position": 56,
+    "prompt_sha256": "bbe6a56327436706fc6bd3c2c590e9286d7ca663bbacd1e7d2559029f04693c0",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "f9a0d3f5e28ce5d8d90f16fa2493aba862377521b24b23c9b5b843b894fb188a",
+    "reply_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stack": "codex",
+    "started": "2026-12-15T04:43:51.198+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7873,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "49dc1a01bb21429aa6789b4f6f9799b443faba8d819f55c83ac446bec050b574",
+    "command_end": "2026-12-15T04:44:02.356+00:00",
+    "command_start": "2026-12-15T04:43:58.193+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 4088,
+    "finished": "2026-12-15T04:44:02.356+00:00",
+    "job_id": "parcel/codex/XF",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "2d7225a3ed1f100050755168911e61639c8fcef76d17b46125703bb52488ba40",
+    "observations": 4,
+    "position": 57,
+    "prompt_sha256": "e62de22485977352602cbbaf918376a2c544e1f30f87cefb969c413e3243c4e2",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "c71efc13485002a6321d54b6d41678ba3b0e1e9048f9e9b0f0fa1a2dbd160532",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:43:58.056+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7812,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.024838,
+    "billed_usd": null,
+    "candidate_sha256": "1b81fea1b53f768b0d382c73ab88fabed2cbdfcfb5ddfa45a92f1d9b31c91677",
+    "command_end": "2026-12-15T04:44:12.751+00:00",
+    "command_start": "2026-12-15T04:44:05.179+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 7423,
+    "finished": "2026-12-15T04:44:12.754+00:00",
+    "job_id": "parcel/claude/X",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "a0dbf3eb419f6bec577fa358866de273170555d1acf23e718df5e1d4e06ea7b3",
+    "observations": 5,
+    "position": 58,
+    "prompt_sha256": "9fcab8621f60c93195b055ad32baeba421edace329b9088c1f5dea096c339464",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "1d0a93c2f3ede107c01fdad34394127bca6c77b97d22cb69375fbac538db417c",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:44:04.974+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 4481,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2,
+      "output_tokens": 691
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "49dc1a01bb21429aa6789b4f6f9799b443faba8d819f55c83ac446bec050b574",
+    "command_end": "2026-12-15T04:44:21.404+00:00",
+    "command_start": "2026-12-15T04:44:15.903+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5310,
+    "finished": "2026-12-15T04:44:21.405+00:00",
+    "job_id": "parcel/codex/SF",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "8ae45be05142d644420c49ca212de5b035c4bb7d5c5799157b9bebf9821a954d",
+    "observations": 4,
+    "position": 59,
+    "prompt_sha256": "e62de22485977352602cbbaf918376a2c544e1f30f87cefb969c413e3243c4e2",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "87ca0c977dd433e8e6a1ad9c4ecb9c2785334b365b4ce12972ad75ce4605e360",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:44:15.450+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 3200,
+      "input_tokens": 7806,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0078957,
+    "billed_usd": null,
+    "candidate_sha256": "1b81fea1b53f768b0d382c73ab88fabed2cbdfcfb5ddfa45a92f1d9b31c91677",
+    "command_end": "2026-12-15T04:44:32.178+00:00",
+    "command_start": "2026-12-15T04:44:24.690+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 7167,
+    "finished": "2026-12-15T04:44:32.179+00:00",
+    "job_id": "parcel/claude/S",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "ca3d802e43aa2a91c4bf37e3de40628dc56790bf1b3d7f35512a80b22772b397",
+    "observations": 5,
+    "position": 60,
+    "prompt_sha256": "9fcab8621f60c93195b055ad32baeba421edace329b9088c1f5dea096c339464",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "82310b960d35a62b14fc38352714c3ba8ea082e718417f47be769c1c5fcaf791",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:44:24.356+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 342,
+      "cache_read_input_tokens": 4137,
+      "input_tokens": 2,
+      "output_tokens": 611
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "49dc1a01bb21429aa6789b4f6f9799b443faba8d819f55c83ac446bec050b574",
+    "command_end": "2026-12-15T04:44:40.865+00:00",
+    "command_start": "2026-12-15T04:44:36.448+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 4312,
+    "finished": "2026-12-15T04:44:40.866+00:00",
+    "job_id": "parcel/codex/R",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "fca1170e126d1506911423b966c35b984b86cf8a464f788026713fbef465ff3e",
+    "observations": 4,
+    "position": 61,
+    "prompt_sha256": "e62de22485977352602cbbaf918376a2c544e1f30f87cefb969c413e3243c4e2",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "db4a90cb79d8a5d9b80434139706431981337979a8b0f25c51a9e3f758f40eea",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:44:35.847+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7812,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "49dc1a01bb21429aa6789b4f6f9799b443faba8d819f55c83ac446bec050b574",
+    "command_end": "2026-12-15T04:44:48.873+00:00",
+    "command_start": "2026-12-15T04:44:44.323+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 4424,
+    "finished": "2026-12-15T04:44:48.873+00:00",
+    "job_id": "parcel/codex/X",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "2e0b4226e00c6551d5f103f2c3c906588bf811a566ca1e2c32bc8329870c6367",
+    "observations": 4,
+    "position": 62,
+    "prompt_sha256": "e62de22485977352602cbbaf918376a2c544e1f30f87cefb969c413e3243c4e2",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "bd85334ddd604027d907b71f76403fa965154a4b233438783959efe866746291",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:44:44.161+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 3200,
+      "input_tokens": 7809,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0090437,
+    "billed_usd": null,
+    "candidate_sha256": "1b81fea1b53f768b0d382c73ab88fabed2cbdfcfb5ddfa45a92f1d9b31c91677",
+    "command_end": "2026-12-15T04:45:00.480+00:00",
+    "command_start": "2026-12-15T04:44:52.197+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 7773,
+    "finished": "2026-12-15T04:45:00.481+00:00",
+    "job_id": "parcel/claude/R",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "fc62073c5834739dd5d582b449e41ebca27fa5fc39162dd2940f9e66c9ddce6c",
+    "observations": 6,
+    "position": 63,
+    "prompt_sha256": "9fcab8621f60c93195b055ad32baeba421edace329b9088c1f5dea096c339464",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "f015b071f1fea9ab436296807e6758347974262d05c77361dbd12f0aaacd4a01",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:44:51.824+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 344,
+      "cache_read_input_tokens": 4137,
+      "input_tokens": 2,
+      "output_tokens": 725
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": null,
+    "billed_usd": null,
+    "candidate_sha256": "49dc1a01bb21429aa6789b4f6f9799b443faba8d819f55c83ac446bec050b574",
+    "command_end": "2026-12-15T04:45:08.922+00:00",
+    "command_start": "2026-12-15T04:45:03.760+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 4832,
+    "finished": "2026-12-15T04:45:08.923+00:00",
+    "job_id": "parcel/codex/S",
+    "kind": "revision",
+    "model": "gpt-6.2-sol",
+    "monitoring_sha256": "1375012b1a506350a248304adf7f9a8626972bff853d82a48ffb185bb176d04b",
+    "observations": 4,
+    "position": 64,
+    "prompt_sha256": "e62de22485977352602cbbaf918376a2c544e1f30f87cefb969c413e3243c4e2",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "fa2c0f0b491d82737b6fa3176f5415c9a39f4f64d5a03562a04e8edba00ca511",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "codex",
+    "started": "2026-12-15T04:45:03.346+00:00",
+    "state": "done",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 7809,
+      "output_tokens": 20,
+      "reasoning_output_tokens": 13
+    },
+    "version": "0.177.4"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0070437,
+    "billed_usd": null,
+    "candidate_sha256": "1b81fea1b53f768b0d382c73ab88fabed2cbdfcfb5ddfa45a92f1d9b31c91677",
+    "command_end": "2026-12-15T04:45:18.758+00:00",
+    "command_start": "2026-12-15T04:45:12.028+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 5965,
+    "finished": "2026-12-15T04:45:18.761+00:00",
+    "job_id": "parcel/claude/SF",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "810a16ae89dd53ccd99ac9d245781f6fb9ee6960883440bf1005cee7885be039",
+    "observations": 5,
+    "position": 65,
+    "prompt_sha256": "9fcab8621f60c93195b055ad32baeba421edace329b9088c1f5dea096c339464",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "cd96d9be626db91c5f01567800f0858dc098e5725fc9ffc57df795d6a18d3369",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:45:11.749+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 344,
+      "cache_read_input_tokens": 4137,
+      "input_tokens": 2,
+      "output_tokens": 525
+    },
+    "version": "2.1.347"
+  },
+  {
+    "above_floor": true,
+    "api_equivalent_usd": 0.0074397,
+    "billed_usd": null,
+    "candidate_sha256": "1b81fea1b53f768b0d382c73ab88fabed2cbdfcfb5ddfa45a92f1d9b31c91677",
+    "command_end": "2026-12-15T04:45:33.212+00:00",
+    "command_start": "2026-12-15T04:45:24.364+00:00",
+    "delivered_count": 0,
+    "delivered_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "elapsed_ms": 6483,
+    "finished": "2026-12-15T04:45:33.212+00:00",
+    "job_id": "parcel/claude/XF",
+    "kind": "revision",
+    "model": "claude-sonnet-5-5",
+    "monitoring_sha256": "9af1b30b2569dc46406b61ad8c4832cb46bfaf1f79acb89f5e8b8fa6847d21d6",
+    "observations": 5,
+    "position": 66,
+    "prompt_sha256": "9fcab8621f60c93195b055ad32baeba421edace329b9088c1f5dea096c339464",
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "d2361b5d46045454a05be365e3c54b9818684ff9a738087c4fdd7acfdbc4a5d5",
+    "reply_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stack": "claude",
+    "started": "2026-12-15T04:45:23.756+00:00",
+    "state": "done",
+    "usage": {
+      "cache_creation_input_tokens": 343,
+      "cache_read_input_tokens": 4137,
+      "input_tokens": 2,
+      "output_tokens": 565
+    },
+    "version": "2.1.347"
+  },
+  {
+    "billed_usd": null,
+    "cpu_ms": 18593,
+    "elapsed_ms": 16011,
+    "finished": "2026-12-15T04:45:51.877+00:00",
+    "job_id": "parcel/score",
+    "kind": "score",
+    "position": 67,
+    "public_sha256": "d008ef3b944404f138272c7c298e53a0f229b807942daa263d1515475b3598e8",
+    "reason": "completed",
+    "receipt_sha256": "9ab42f71010de283c91d1b223b184bcdae313c66cc768d114851e4cbbbd862f8",
+    "stack": null,
+    "started": "2026-12-15T04:45:35.864+00:00",
+    "state": "done",
+    "suites": {
+      "parcel/claude/D": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/claude/R": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/claude/S": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/claude/SF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/claude/X": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/claude/XF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/codex/D": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/codex/R": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/codex/S": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/codex/SF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/codex/X": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      },
+      "parcel/codex/XF": {
+        "checked": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "mismatches": {
+          "private": 0,
+          "regression": 0,
+          "visible": 0
+        },
+        "outcome": "pass",
+        "private": true,
+        "regression": true,
+        "totals": {
+          "private": 2048,
+          "regression": 16,
+          "visible": 6
+        },
+        "visible": true
+      }
+    },
+    "usage": null
+  }
+]
